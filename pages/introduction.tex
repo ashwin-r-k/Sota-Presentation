@@ -1,0 +1,369 @@
+\section{Introduction}
+	
+\begin{frame}{The Sky Is Not Static}
+	
+	\begin{figure}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.46\textwidth}
+		\centering
+		\darkfigbox{\includegraphics[height=4.15cm,width=0.92\linewidth,keepaspectratio]{./images/intro/sky_before}}\\[2pt]
+		{\fontsize{9.5}{11}\selectfont\bfseries\color{draculacyan}Before an Event}\\[-1pt]
+		{\fontsize{7.2}{8.8}\selectfont\color{mutedfg}Persistent background sky sources at fixed flux}
+		
+		\column{0.08\textwidth}
+		\vspace{2.35cm}\centering
+		\begin{tikzpicture}
+			\draw[-{Latex[length=3.5mm,width=3mm]},line width=2pt,draculapurple] (0,0) -- (0.9,0);
+			\node[above,font=\fontsize{6.5}{7.5}\selectfont\bfseries,text=draculagreen] at (0.45,0.12) {$\Delta t \sim \text{ms}$};
+		\end{tikzpicture}
+		
+		\column{0.46\textwidth}
+		\centering
+		\darkfigbox{\includegraphics[height=4.15cm,width=0.92\linewidth,keepaspectratio]{./images/intro/sky_during.png}}\\[2pt]
+		{\fontsize{9.5}{11}\selectfont\bfseries\color{draculagreen}During an Event}\\[-1pt]
+		{\fontsize{7.2}{8.8}\selectfont\color{mutedfg}Extreme transient flash briefly outshines the field}
+		
+
+	\end{columns}
+		\caption{Illustration of Transient Source}
+		\vspace{-3mm}
+		\tiny{Credit: cc}
+	\end{figure}
+\end{frame}
+
+
+\begin{frame}{Where to look for such events?}
+	\begin{columns}[T,onlytextwidth]
+		\begin{column}{0.55\textwidth}
+			\begin{figure}
+				\begin{overprint}
+					\onslide<1>
+					\centering
+					\includegraphics[height=0.65\textheight,keepaspectratio]{images/intro/nrao_1.png}
+					
+					\onslide<2>
+					\centering
+					\includegraphics[height=0.65\textheight,keepaspectratio]{images/intro/nrao_2.png}
+					
+					\onslide<3>
+					\centering
+					\includegraphics[height=0.65\textheight,keepaspectratio]{images/intro/nrao_3.png}
+				\end{overprint}
+				\caption{Illustrating the random appearance of FRBs on the sky. {\tiny Credit: T. Jarrett (IPAC/Caltech)}}
+			\end{figure}
+		\end{column}
+		\begin{column}{0.3\textwidth}
+			\textit{``If events appear anywhere on the sky and disappear in milliseconds, what instrument best discovers them?''}
+			\vspace{6pt}
+			\begin{itemize}\setlength\itemsep{4pt}
+				\item \textbf{Sensitivity}
+				\item \textbf{Instantaneous FoV}
+				\item \textbf{Obs. Frequency} 
+				\item \textbf{Time resolution} 
+			\end{itemize}
+		\end{column}
+	\end{columns}
+\end{frame}
+
+
+\begin{frame}{Radio transient phase space}
+	
+	\begin{figure}
+		\centering
+		\includegraphics[
+		width=0.65\linewidth
+		]{images/intro/PhaseSpace_legend.jpeg}
+		
+		\caption{Radio transient phase space of various coherent and incoherent emitters}
+		
+		\vspace{-3mm}
+		
+		{\tiny Credit: \cite{LongPeri38}}
+	\end{figure}
+	
+\end{frame}
+
+
+\begin{frame}{Evolution of FRB Science}
+	
+	\centering
+	
+	\begin{tikzpicture}[x=1cm,y=1cm]
+		
+		\draw[line width=2.2pt,cardborder]
+		(0.5,3.2) -- (14.1,3.2);
+		
+		\foreach \x/\yr/\col/\lbl in {
+			1.1/2007/draculacyan/First FRB,
+			3.5/2016/draculapurple/Repeater,
+			6.0/2017/draculagreen/Localization,
+			8.5/2018/draculaorange/4--8 GHz \& RM,
+			11.0/2020/draculapink/Magnetar,
+			13.4/2021--26/draculayellow/Catalogs \& PRSs
+		}{
+			\fill[\col] (\x,3.2) circle (0.16);
+			
+			\draw[\col,line width=0.9pt]
+			(\x,3.2) circle (0.24);
+			
+			\node[
+			above,
+			font=\fontsize{8.0}{9}\selectfont\bfseries,
+			text=\col
+			] at (\x,3.46) {\yr};
+			
+			\node[
+			below,
+			font=\fontsize{6.4}{7.5}\selectfont\bfseries,
+			text=white
+			] at (\x,2.92) {\lbl};
+		}
+		
+		\node[
+		anchor=north,
+		text width=2.15cm,
+		align=center,
+		font=\fontsize{5.9}{7.2}\selectfont,
+		text=softfg
+		] at (1.1,2.58)
+		{Lorimer burst (FRB~010724): bright, dispersed ms pulse
+			\cite{Lorimer2007}};
+		
+		\node[
+		anchor=north,
+		text width=2.2cm,
+		align=center,
+		font=\fontsize{5.9}{7.2}\selectfont,
+		text=softfg
+		] at (3.5,2.58)
+		{FRB~20121102A repeats; non-cataclysmic engine
+			\cite{Spitler2016}};
+		
+		\node[
+		anchor=north,
+		text width=2.2cm,
+		align=center,
+		font=\fontsize{5.9}{7.2}\selectfont,
+		text=softfg
+		] at (6.0,2.58)
+		{Dwarf host ($z=0.193$) \& compact PRS
+			\cite{Chatterjee2017,Marcote2017}};
+		
+		\node[
+		anchor=north,
+		text width=2.2cm,
+		align=center,
+		font=\fontsize{5.9}{7.2}\selectfont,
+		text=softfg
+		] at (8.5,2.58)
+		{Bursts to 8 GHz; $\mathrm{RM}\sim10^5\,
+			\mathrm{rad\,m^{-2}}$
+			\cite{Gajjar2018,Michilli2018}};
+		
+		\node[
+		anchor=north,
+		text width=2.2cm,
+		align=center,
+		font=\fontsize{5.9}{7.2}\selectfont,
+		text=softfg
+		] at (11.0,2.58)
+		{FRB~200428 from Galactic SGR~1935+2154
+			\cite{Bochenek2020Nature}};
+		
+		\node[
+		anchor=north,
+		text width=2.3cm,
+		align=center,
+		font=\fontsize{5.9}{7.2}\selectfont,
+		text=softfg
+		] at (13.4,2.58)
+		{$\sim$4000 FRBs \cite{CHIME2026}; 5 confirmed PRSs};
+		
+	\end{tikzpicture}
+	
+	\vspace{0.10cm}
+	
+	\begin{columns}[T,onlytextwidth]
+		
+		\column{0.24\textwidth}
+		\centering
+		\darkfigbox{%
+			\includegraphics[
+			height=2.25cm,
+			width=0.96\linewidth,
+			keepaspectratio
+			]{images/intro/lorimer_burst.png}%
+		}
+		
+		\figsrc{2007: Lorimer Burst, Parkes}
+		
+		\column{0.24\textwidth}
+		\centering
+		\darkfigbox{%
+			\includegraphics[
+			height=2.25cm,
+			width=0.96\linewidth,
+			keepaspectratio
+			]{images/intro/frb121102_host.jpg}%
+		}
+		
+		\figsrc{2017: FRB~121102 host, Gemini}
+		
+		\column{0.24\textwidth}
+		\centering
+		\darkfigbox{%
+			\includegraphics[
+			height=2.25cm,
+			width=0.96\linewidth,
+			keepaspectratio
+			]{images/intro/magnetar_artist.jpg}%
+		}
+		
+		\figsrc{2020: Magnetar link, ESO/Wiki}
+		
+		\column{0.24\textwidth}
+		\centering
+		\darkfigbox{%
+			\includegraphics[
+			height=2.25cm,
+			width=0.96\linewidth,
+			keepaspectratio
+			]{images/intro/frb_galaxies.jpg}%
+		}
+		
+		\figsrc{Host diversity, HST/Wiki}
+		
+	\end{columns}
+	
+\end{frame}
+
+\begin{frame}{Basic Transient Observational Characteristics}
+	
+	\begin{columns}[T,onlytextwidth]
+		
+		% Left: observational figure
+		\begin{column}{0.58\textwidth}
+			\centering
+			
+			\begin{figure}
+				\centering
+				\includegraphics[
+				width=0.9\linewidth
+				]{images/intro/frb_observables.png}
+				
+				\caption{Dynamic spectrum and pulse profile}
+				
+				\vspace{-3mm}
+				
+				{\tiny Credit:NRAO}
+			\end{figure}
+			
+			
+%			\includegraphics[
+%			width=\linewidth,
+%			height=0.67\textheight,
+%			keepaspectratio
+%			]{images/intro/frb_observables.png}
+%			
+%			\vspace{1mm}
+%			
+%			{\tiny
+%				Dynamic spectrum and pulse profile of an FRB.
+%				Credit: NRAO
+%			}
+		\end{column}
+		
+		% Right: definitions
+		\begin{column}{0.39\textwidth}
+			
+			\begin{infocard}[draculacyan]{Dispersion measure}
+				\[
+				\mathrm{DM}=\int n_e\,dl
+				\]
+				Integrated free-electron column density along the line of sight.
+				
+				\vspace{1mm}
+				Unit: $\mathrm{pc\,cm^{-3}}$
+			\end{infocard}
+			
+%			\vspace{2mm}
+			
+			\begin{infocard}[draculapurple]{Flux density}
+				\[
+				S_\nu
+				\]
+				Instantaneous brightness of the burst at frequency $\nu$.
+				
+				\vspace{1mm}
+				Unit: Jy
+			\end{infocard}
+			
+%			\vspace{2mm}
+			
+%			\begin{infocard}[draculagreen]{Pulse width}
+%				\[
+%				W
+%				\]
+%				Observed duration of the burst after dedispersion.
+%				
+%				\vspace{1mm}
+%				Typically: $\mu\mathrm{s}$--$\mathrm{ms}$
+%			\end{infocard}
+%			
+%			\vspace{2mm}
+			
+			\begin{infocard}[draculaorange]{Fluence}
+				\[
+				\mathcal{F}_\nu=\int S_\nu(t)\,dt
+				\]
+				Time-integrated flux density of the burst.
+				
+				\vspace{1mm}
+				Unit: Jy ms
+			\end{infocard}
+			
+		\end{column}
+		
+	\end{columns}
+	
+\end{frame}
+
+
+\begin{frame}{Directions For My PhD}
+	
+	\begin{columns}[T,onlytextwidth]
+		\column{0.48\textwidth}
+		\begin{tcolorbox}[enhanced,colback=cardbg,colframe=draculacyan!80,boxrule=0.8pt,arc=3pt,
+			left=6pt,right=6pt,top=2pt,bottom=4pt,height=6.5cm]
+			\centering
+			%			\tagpill{draculacyan}{PART I $\cdot$ Instrumentation}\\[4pt]
+			{\fontsize{10.8}{12.2}\selectfont\bfseries\color{white}Wide-Field GHz Instrumentation}\\[3pt]
+			\whitefigbox{\includegraphics[height=4.95cm]{./images/intro/3x3Antenna}}\\[3pt]
+			{\fontsize{7.6}{9.6}\selectfont\color{softfg}
+				\textbf{\color{draculacyan}GARUDA} (3--8 GHz phased-array illustration)
+				%				Exploring rare, bright, short-duration \textbf{radio transients}\\
+				%				\color{mutedfg}(FRBs are one science driver, not the only target)
+			}
+		\end{tcolorbox}
+		
+		\column{0.04\textwidth}
+		\vspace{2.4cm}\centering
+		%		{\fontsize{15}{15}\selectfont\bfseries\color{draculagreen}$\leftrightarrow$}
+		
+		\column{0.48\textwidth}
+		\begin{tcolorbox}[enhanced,colback=cardbg,colframe=draculapurple!80,boxrule=0.8pt,arc=3pt,
+			left=6pt,right=6pt,top=2pt,bottom=4pt,height=6.5cm]
+			\centering
+			%			\tagpill{draculapurple}{PART II $\cdot$ Data Analysis}\\[4pt]
+			{\fontsize{10.8}{12.2}\selectfont\bfseries\color{white}FRB Persistent Radio Sources}\\[3pt]
+			\darkfigbox{\includegraphics[height=4.95cm]{./images/intro/frb121102_host}}\\[3pt]
+			{\fontsize{7.6}{9.6}\selectfont\color{softfg}
+				%				\textbf{\color{draculapurple}FRB 20190417A} (uGMRT Bands 3--5):\\
+				Spectrum, turnover \& variability\\
+				%				\color{mutedfg}magneto-ionic environment and central engine
+			}
+		\end{tcolorbox}
+	\end{columns}
+	
+\end{frame}
+

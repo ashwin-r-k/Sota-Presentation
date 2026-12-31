@@ -1,0 +1,61 @@
+
+% --- SLIDE 1: Title Slide (Full-bleed astronomical hero background) -----------
+{
+	\setbeamertemplate{headline}{}
+	\setbeamertemplate{footline}{}
+	\begin{frame}[plain]
+		\begin{tikzpicture}[remember picture,overlay]
+			% Full-screen VLA night sky photo
+			\node[anchor=center,inner sep=0] at (current page.center) {%
+				\includegraphics[width=\paperwidth,height=\paperheight]{vla_night.jpg}%
+			};
+			% Translucent dark gradient scrim for razor-sharp text legibility
+			\shade[top color=scrimtop,bottom color=scrimbot,opacity=0.4]
+			(current page.south west) rectangle (current page.north east);
+%			\fill[scrimmid,opacity=0.2]
+			(current page.south west) rectangle ([yshift=5.6cm]current page.south east);
+			% Left vertical cyan-purple accent bar
+			\shade[top color=draculacyan,bottom color=draculapurple]
+			([xshift=0.95cm,yshift=1.55cm]current page.south west)
+			rectangle ([xshift=1.08cm,yshift=6.55cm]current page.south west);
+			
+			% Top badge
+			\node[anchor=north west,rounded corners=3pt,fill=draculabg!85,draw=draculacyan!70,
+			line width=0.6pt,inner xsep=8pt,inner ysep=3.5pt,
+			font=\fontsize{7.5}{9}\selectfont\bfseries,text=draculacyan]
+			at ([xshift=1.0cm,yshift=-0.8cm]current page.north west)
+			{PhD STATE OF THE ART (SOTA) SEMINAR};
+			
+			% Title & Subtitle
+			\node[anchor=west,text width=12.8cm,align=left]
+			at ([xshift=1.40cm,yshift=5.10cm]current page.south west) {%
+				{\fontsize{25}{29}\selectfont\bfseries\color{white}Exploring the Transient\\[2pt]Radio Universe}\\[6pt]
+				{\fontsize{13.5}{16}\selectfont\color{draculacyan}From Wide-Field Instrumentation to FRB Astrophysics}
+			};
+			
+			% Part I / Part II mini pills
+			\node[anchor=west,rounded corners=3pt,fill=draculabg!90,draw=draculacyan!65,
+			inner xsep=7pt,inner ysep=3pt,font=\fontsize{7.2}{8.4}\selectfont,text=draculafg]
+			at ([xshift=1.40cm,yshift=3.45cm]current page.south west)
+			{\textbf{\color{draculacyan}Part I :}\; Wide-field GHz instrumentation \& GARUDA};
+			\node[anchor=west,rounded corners=3pt,fill=draculabg!90,draw=draculapurple!65,
+			inner xsep=7pt,inner ysep=3pt,font=\fontsize{7.2}{8.4}\selectfont,text=draculafg]
+			at ([xshift=1.40cm,yshift=2.82cm]current page.south west)
+			{\textbf{\color{draculapurple}Part II :}\; FRB persistent radio sources \& FRB 20190417A};
+			
+			% Author / Supervisor / Institute block
+			
+			\node[anchor=west,text width=13.2cm,align=left,font=\fontsize{8.8}{12}\selectfont,text=softfg]
+			at ([xshift=1.40cm,yshift=1.2cm]current page.south west) {%
+				\textbf{\color{white}Ashwin Raju Kharat}\quad $\vert$\quad
+				Supervisor: \textbf{\color{draculapurple!90}Prof.\ Mohit Bhardwaj}\\
+				{\fontsize{7.8}{10}\selectfont Department of Space, Planetary and Astronomical Sciences and Engineering (SPASE), IIT Kanpur}
+			};
+			
+			% Bottom credit & date
+			\node[anchor=south east,font=\fontsize{6.2}{7.5}\selectfont,text=mutedfg]
+			at ([xshift=-0.7cm,yshift=0.35cm]current page.south east)
+			{SOTA Seminar $\cdot$ 4th January 2027 $\cdot$ Image: VLA };
+		\end{tikzpicture}
+	\end{frame}
+}
