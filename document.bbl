@@ -20,8 +20,8 @@
 \refsection{0}
   \datalist[entry]{none/global//global/global/global}
     \entry{LongPeri38:online}{misc}{}{}
-      \field{sortinit}{9}
-      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labeltitlesource}{title}
       \field{note}{[Online; accessed 2026-12-31]}
       \field{title}{Long-Period Transients as a new frontier in time-domain astronomy}
@@ -34,8 +34,8 @@
       \endverb
     \endentry
     \entry{ashwin}{misc}{}{}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labeltitlesource}{title}
       \field{note}{Original figure created by the author}
       \field{title}{{Ashwin K}}
@@ -48,6 +48,42 @@
       \verb https://ashwinrk.com
       \endverb
       \keyw{skip}
+    \endentry
+    \entry{Kellermann1999May}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=cf368aac5f4b72ed1a4ce277ed0556c2}{%
+           family={Kellermann},
+           familyi={K\bibinitperiod},
+           given={Kenneth\bibnamedelima I.},
+           giveni={K\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Encyclopedia Britannica}%
+      }
+      \strng{namehash}{cf368aac5f4b72ed1a4ce277ed0556c2}
+      \strng{fullhash}{cf368aac5f4b72ed1a4ce277ed0556c2}
+      \strng{fullhashraw}{cf368aac5f4b72ed1a4ce277ed0556c2}
+      \strng{bibnamehash}{cf368aac5f4b72ed1a4ce277ed0556c2}
+      \strng{authorbibnamehash}{cf368aac5f4b72ed1a4ce277ed0556c2}
+      \strng{authornamehash}{cf368aac5f4b72ed1a4ce277ed0556c2}
+      \strng{authorfullhash}{cf368aac5f4b72ed1a4ce277ed0556c2}
+      \strng{authorfullhashraw}{cf368aac5f4b72ed1a4ce277ed0556c2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Encyclopedia Britannica}
+      \field{month}{5}
+      \field{title}{{Radio telescope {$\vert$} Images, Definition, {\&} Facts}}
+      \field{year}{1999}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.britannica.com/science/radio-telescope
+      \endverb
+      \verb{url}
+      \verb https://www.britannica.com/science/radio-telescope
+      \endverb
     \endentry
   \enddatalist
 \endrefsection

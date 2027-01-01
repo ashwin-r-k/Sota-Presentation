@@ -1,0 +1,635 @@
+\section{Motivation}
+
+% ---------------------------------------------------------
+\begin{frame}{Single Dish Radio Telescope}
+	
+	\begin{minipage}{0.42\textwidth}
+		
+		\begin{itemize}
+			\item Large parabolic reflector collects radio waves
+			\item Feed or feed array is placed near the focus
+			\item The reflector converts the sky signal into a focused voltage
+			\item A cryogenic or low-noise receiver amplifies weak signals
+			\item Digitized data are processed to search for transient events
+		\end{itemize}
+		
+		\vspace{3mm}
+		
+%		\begin{infocard}[draculacyan]{Basic idea}
+%			A single dish measures the radio power received from one direction on the sky.
+%		\end{infocard}
+		
+	\end{minipage}
+	\hfill
+	\begin{minipage}{0.52\textwidth}
+		
+		\begin{figure}
+			\centering
+			\includegraphics[
+			height=0.64\textheight,
+			keepaspectratio
+			]{./images/motivation/single_dish.png}
+			
+			\caption{Single-dish radio telescope}
+			\vspace{-2mm}
+			
+			{\tiny Credit: \cite{Kellermann1999May}}
+		\end{figure}
+		
+	\end{minipage}
+	
+\end{frame}
+
+% ---------------------------------------------------------
+\begin{frame}{Receiver Chain and Telescope Sensitivity}
+	
+	\centering
+	\begin{circuitikz}[american]
+		
+		% --------------------------------------------------
+		% Antenna and feed
+		% --------------------------------------------------
+		\draw
+		(0,0) node[left] {Feed}
+		to[sV, l_=$V_{\mathrm{RF}}$] (0,-2)
+		to[short] (0.8,-2);
+		
+		% --------------------------------------------------
+		% LNA 1
+		% --------------------------------------------------
+		\coordinate (lna1_top) at (1.2,-1.5);
+		\coordinate (lna1_bot) at (1.2,-2.5);
+		\coordinate (lna1_tip) at (2.2,-2);
+		
+		\draw
+		(lna1_top) -- (lna1_tip) -- (lna1_bot) -- cycle;
+		
+		\draw (0.8,-2) -- (1.2,-2);
+		\draw (2.2,-2) -- (2.7,-2);
+		
+		\node at (1.7,-2.8) {\scriptsize LNA 1};
+		
+		% --------------------------------------------------
+		% Band-pass filter: 3--8 GHz
+		% --------------------------------------------------
+		\draw
+		(2.7,-2)
+		node[
+		draw,
+		minimum width=1.55cm,
+		minimum height=0.85cm,
+		anchor=west
+		] (bpf) {BPF};
+		
+%		\node at (3.45,-2.75) {\scriptsize 3--8 GHz};
+		
+		% --------------------------------------------------
+		% LNA 2 / driver amplifier
+		% --------------------------------------------------
+		\coordinate (lna2_in) at (4.35,-2);
+		\coordinate (lna2_top) at (4.65,-1.5);
+		\coordinate (lna2_bot) at (4.65,-2.5);
+		\coordinate (lna2_tip) at (5.65,-2);
+		
+		\draw
+		(lna2_top) -- (lna2_tip) -- (lna2_bot) -- cycle;
+		
+		\draw (4.25,-2) -- (4.65,-2);
+		\draw (5.65,-2) -- (6.15,-2);
+		
+		\node at (5.15,-2.8) {\scriptsize LNA 2};
+		
+		% --------------------------------------------------
+		% Mixer
+		% --------------------------------------------------
+		\coordinate (mix_center) at (6.65,-2);
+		
+		\draw (mix_center) circle (0.4);
+		\draw
+		(mix_center) ++(-0.25,0.25)
+		-- ++(0.5,-0.5);
+		
+		\draw
+		(mix_center) ++(-0.25,-0.25)
+		-- ++(0.5,0.5);
+		
+		\draw (6.15,-2) -- (6.25,-2);
+		\draw (7.05,-2) -- (7.45,-2);
+		
+		\node at (6.65,-2.8) {\scriptsize Mixer};
+		
+		% --------------------------------------------------
+		% Local oscillator input
+		% --------------------------------------------------
+		\draw
+		(6.65,-1.6)
+		-- (6.65,-0.8)
+		node[above] {\scriptsize LO};
+		
+		% --------------------------------------------------
+		% IF filter
+		% --------------------------------------------------
+		\draw
+		(7.45,-2)
+		node[
+		draw,
+		minimum width=1.35cm,
+		minimum height=0.85cm,
+		anchor=west
+		] (if_filter) {BPF};
+		
+%		\node at (8.12,-2.75) {\scriptsize IF};
+		
+		% --------------------------------------------------
+		% ADC / digitizer
+		% --------------------------------------------------
+		\draw
+		(9.5,-2)
+		node[
+		draw,
+		minimum width=1.35cm,
+		minimum height=0.85cm,
+		anchor=west
+		] (adc) {ADC};
+		
+		\node at (10.47,-2.75) {\scriptsize Digitizer};
+		
+		% --------------------------------------------------
+		% Digital processing stage
+		% --------------------------------------------------
+		\draw
+		(11.25,-2)
+		node[
+		draw,
+		minimum width=1.6cm,
+		minimum height=0.85cm,
+		anchor=west
+		] (processing) {FPGA};
+		
+		\node at (12.12,-2.75)
+		{\scriptsize Channelizer};
+		
+		% --------------------------------------------------
+		% Connections
+		% --------------------------------------------------
+		\draw[->] (bpf.east) -- (4.35,-2);
+		\draw[->] (lna2_tip) -- (6.15,-2);
+		\draw[->] (7.05,-2) -- (if_filter.west);
+		\draw[->] (if_filter.east) -- (adc.west);
+		\draw[->] (adc.east) -- (processing.west);
+		
+		% --------------------------------------------------
+		% Signal labels
+		% --------------------------------------------------
+		\node at (2.35,-1.65) {\scriptsize RF};
+		\node at (5.9,-1.65) {\scriptsize RF};
+		\node at (7.35,-1.65) {\scriptsize IF};
+%		\node at (10.0,-1.65) {\scriptsize sampled data};
+		
+	\end{circuitikz}
+	\vspace{3mm}
+	
+	\begin{columns}[T,onlytextwidth]
+		
+		\column{0.32\textwidth}
+		
+		\begin{infocard}[draculacyan]{System temperature}
+			
+			\[
+			T_{\rm sys}
+			=
+			T_{\rm rec}+T_{\rm sky}+T_{\rm spill}
+			\]
+			
+			Lower $T_{\rm sys}$ improves sensitivity.
+			
+		\end{infocard}
+		
+		\column{0.32\textwidth}
+		
+		\begin{infocard}[draculapurple]{SEFD}
+			
+			\[
+			\mathrm{SEFD}
+			=
+			\frac{2k_{\rm B}T_{\rm sys}}{A_{\rm eff}}
+			\]
+			
+			It expresses the effective noise level of the telescope.
+			
+		\end{infocard}
+		
+		\column{0.32\textwidth}
+		
+%		\begin{infocard}[draculaorange]{Sensitivity and FoV}
+%			
+%			\[
+%			\sigma_S
+%			=
+%			\frac{\mathrm{SEFD}}
+%			{\sqrt{n_{\rm pol}\,\Delta\nu\,t}}
+%			\]
+%			
+%			\[
+%			\Omega_{\rm FoV}\sim
+%			\left(\frac{\lambda}{D}\right)^2
+%			\]
+%			
+%		\end{infocard}
+		
+		\begin{infocard}[draculacyan]{Survey speed}
+			
+			\[
+			\mathrm{SS}
+			\propto
+			\Omega_{\mathrm{FoV}}\,
+			n_{\mathrm{pol}}\,
+			\Delta\nu
+			\left(\frac{A_{\mathrm{eff}}}{T_{\mathrm{sys}}}\right)^2
+			\]
+			
+%			\[
+%			\mathrm{SS}
+%			\propto
+%			\frac{\Omega_{\mathrm{FoV}}\,
+%				n_{\mathrm{pol}}\,
+%				\Delta\nu}
+%			{\mathrm{SEFD}^{\,2}}
+%			\]
+			Survey speed measures how efficiently a telescope can search the sky for sources.
+		\end{infocard}
+		
+	\end{columns}
+	
+	\vspace{1mm}
+	
+%	{\fontsize{5.8}{6.8}\selectfont\color{mutedfg}
+%		The 3--8 GHz front end preserves a wide instantaneous bandwidth for
+%		sensitive and spectrally resolved transient searches.}
+\end{frame}
+
+\begin{frame}{Radio Telescope Architectures}
+	
+	\begin{columns}[T,onlytextwidth]
+		
+		% Single dish
+		\column{0.23\textwidth}
+		\centering
+		
+		\darkfigbox{%
+			\includegraphics[
+			height=2.35cm,
+			width=0.96\linewidth,
+			keepaspectratio
+			]{gbt_telescope}%
+		}
+		
+		\\[2pt]
+		
+		{\fontsize{8.2}{9.5}\selectfont
+			\bfseries\color{draculapurple}Single-Dish}
+		
+		\\[-1pt]
+		
+		{\fontsize{6.4}{8.0}\selectfont
+			\color{softfg}
+			\textbf{+} High $A_{\rm eff}$ and sensitivity\\
+			\textbf{--} Narrow beam $\sim\lambda/D$\\
+			\textbf{--} Limited instantaneous FoV\\
+			\color{mutedfg}GBT, Effelsberg
+		}
+		
+		% Transit instrument
+		\column{0.23\textwidth}
+		\centering
+		
+		\darkfigbox{%
+			\includegraphics[
+			height=2.35cm,
+			width=0.96\linewidth,
+			keepaspectratio
+			]{chime_telescope}%
+		}
+		
+		\\[2pt]
+		
+		{\fontsize{8.2}{9.5}\selectfont
+			\bfseries\color{draculacyan}Transit Instrument}
+		
+		\\[-1pt]
+		
+		{\fontsize{6.4}{8.0}\selectfont
+			\color{softfg}
+			\textbf{+} Wide drift-scan survey\\
+			\textbf{+} Digital beamforming\\
+			\textbf{--} No mechanical tracking\\
+			\color{mutedfg}CHIME, UTMOST
+		}
+		
+		% PAF
+		\column{0.23\textwidth}
+		\centering
+		
+		\darkfigbox{%
+			\includegraphics[
+			height=2.35cm,
+			width=0.96\linewidth,
+			keepaspectratio
+			]{askap_dishes.jpg}%
+		}
+		
+		\\[2pt]
+		
+		{\fontsize{8.2}{9.5}\selectfont
+			\bfseries\color{draculagreen}Dish + PAF}
+		
+		\\[-1pt]
+		
+		{\fontsize{6.4}{8.0}\selectfont
+			\color{softfg}
+			\textbf{+} Many simultaneous beams\\
+			\textbf{+} Larger FoV per dish\\
+			\textbf{--} Complex calibration\\
+			\color{mutedfg}ASKAP, Apertif
+		}
+		
+		% Aperture array
+		\column{0.23\textwidth}
+		\centering
+		
+		\darkfigbox{%
+			\includegraphics[
+			height=2.35cm,
+			width=0.96\linewidth,
+			keepaspectratio
+			]{mwa_tile.jpg}%
+		}
+		
+		\\[2pt]
+		
+		{\fontsize{8.2}{9.5}\selectfont
+			\bfseries\color{draculaorange}Aperture Array}
+		
+		\\[-1pt]
+		
+		{\fontsize{6.4}{8.0}\selectfont
+			\color{softfg}
+			\textbf{+} Electronic beam steering\\
+			\textbf{+} Very wide survey FoV\\
+			\textbf{--} High DSP and calibration load\\
+			\color{mutedfg}MWA, LOFAR, BURSTT
+		}
+		
+	\end{columns}
+	
+		
+	\vspace{0.12cm}
+	
+	\begin{center}
+		
+		{\fontsize{6.6}{7.4}\selectfont
+			
+			\resizebox{0.98\textwidth}{!}{%
+				\begin{tabular}{|l|c|c|c|c|}
+					\hline
+					
+					
+					\textcolor{white}{\textbf{Property}}
+					&
+
+					\textcolor{draculapurple}{\textbf{Single-Dish}}
+					&
+
+					\textcolor{draculacyan}{\textbf{Transit Instrument}}
+					&
+
+					\textcolor{draculagreen}{\textbf{Dish + PAF}}
+					&
+
+					\textcolor{draculaorange}{\textbf{Aperture Array}}
+					\\
+					\hline
+					
+
+					\textcolor{white}{Instantaneous FoV}
+					&
+					Very small
+					&
+					Large drift-scan strip
+					&
+					Medium to wide
+					&
+					Very wide
+					\\
+
+					
+
+					\textcolor{white}{Beam steering}
+					&
+					Mechanical
+					&
+					Digital
+					&
+					Mechanical + digital
+					&
+					Fully electronic
+					\\
+%					\hline
+					
+
+					\textcolor{white}{Digital processing}
+					&
+					Low
+					&
+					High
+					&
+					High
+					&
+					Very high
+					\\
+					\hline
+					
+
+					\textcolor{white}{Modularity and scaling}
+					&
+					Low
+					&
+					Moderate
+					&
+					Moderate
+					&
+					
+					\textcolor{draculagreen}{\textbf{High}}
+					\\
+					\hline
+					
+				\end{tabular}%
+			}
+			
+		}
+		
+	\end{center}
+		
+		\vspace{1mm}
+	
+		\figsrc{Images: Wikimedia Commons and observatory websites.}
+\end{frame}
+
+
+
+
+% --- SLIDE 12: STARE2 and GReX ------------------------------------------------
+\begin{frame}{STARE2 and GReX: Capturing Rare Bright Events}
+	\framesubtitle{Closest scientific precedents to GARUDA — modest wide-field systems can achieve landmark discoveries}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.48\textwidth}
+		\centering
+		\darkfigbox{\includegraphics[height=2.55cm,width=0.96\linewidth,keepaspectratio]{stare2_sky.jpg}}
+		\figsrc{STARE2 terminal under the sky with SGR~1935+2154 position (Caltech / OVRO).}
+		\begin{infocard}[draculagreen]{STARE2 \hfill\color{mutedfg}1.28--1.53 GHz}
+			\fontsize{7.0}{9.1}\selectfont
+			\begin{itemize}\setlength\itemsep{2pt}
+				\item Cake-pan waveguide horn: \textbf{$\Omega \approx 3.6$ sr} ($\sim$11{,}800 deg$^2$)
+				\item $\mathcal{F}_{\min} \sim 1.5$ MJy ms — built for Galactic FRBs \cite{Bochenek2020PASP}
+				\item \textbf{2020 breakthrough:} detected FRB~200428 from magnetar SGR~1935+2154 \cite{Bochenek2020Nature}
+			\end{itemize}
+		\end{infocard}
+		
+		\column{0.48\textwidth}
+		\centering
+		\darkfigbox{\includegraphics[height=2.55cm,width=0.96\linewidth,keepaspectratio]{grex_terminals.jpg}}
+		\figsrc{Global GReX terminals deployed across multiple sites (\cite{Shila2025GReX}, arXiv:2504.18680).}
+		\begin{infocard}[draculaorange]{GReX \hfill\color{mutedfg}0.7--2.0 GHz}
+			\fontsize{7.0}{9.1}\selectfont
+			\begin{itemize}\setlength\itemsep{2pt}
+				\item Successor to STARE2 with \textbf{ultra-wide 0.7--2 GHz} feed
+				\item Multi-station network targeting near-$4\pi$ sr monitoring
+				\item Low-cost, room-temp / low-NF LNA front ends; $\mu$s timing for super-giant pulses \cite{Connor2021GReX}
+			\end{itemize}
+		\end{infocard}
+	\end{columns}
+	\vspace{0.08cm}
+	\centering
+	\tagpill{draculayellow}{Core lesson: Matching FoV, cost, and simplicity to rare bright populations beats raw dish size}
+\end{frame}
+
+% --- SLIDE 13: BURSTT ---------------------------------------------------------
+\begin{frame}{BURSTT: Wide-Field Aperture Arrays}
+	\framesubtitle{Commissioned LPDA interferometer targeting rare, bright, nearby FRBs with outrigger VLBI localization}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.52\textwidth}
+		\centering
+		\darkfigbox{\includegraphics[width=0.98\linewidth]{burstt_array.jpg}}
+		\figsrc{BURSTT-256 main antenna array at Fushan, Taiwan (\scite{Wang2026BURSTT}, arXiv:2611.07832).}
+		
+		\column{0.45\textwidth}
+		\begin{infocard}[draculacyan]{BURSTT-256 (Commissioned) \hfill\color{mutedfg}400--800 MHz}
+			\fontsize{7.1}{9.3}\selectfont
+			\begin{itemize}\setlength\itemsep{2pt}
+				\item 256 log-periodic dipole antennas (LPDAs)
+				\item Instantaneous FoV: $\sim$3{,}200--6{,}000 deg$^2$
+				\item Real-time digital beamforming + \texttt{bonsai} search
+				\item Distributed outriggers (10$^2$--10$^3$ km) for sub-arcsec VLBI
+			\end{itemize}
+		\end{infocard}
+		\vspace{0.08cm}
+		\begin{infocard}[draculapurple]{Proposed Expansion vs.\ Operational}
+			\fontsize{7.0}{9.1}\selectfont
+			\begin{itemize}\setlength\itemsep{2pt}
+				\item \textbf{Operational / commissioning:} BURSTT-256 (400--800 MHz) \cite{Wang2026BURSTT}
+				\item \textbf{Planned future:} BURSTT-2048 (300--700 MHz, $\sim10^4\,\mathrm{deg^2}$) \cite{Lin2022BURSTT}
+				\item \textbf{\color{draculagreen}Key contrast:} GARUDA targets \textbf{3--8 GHz} — nearly 10$\times$ higher frequency!
+			\end{itemize}
+		\end{infocard}
+	\end{columns}
+\end{frame}
+
+
+\begin{frame}{Transient Surveys: Frequency Versus Sky Coverage}
+	\centering
+	{\fontsize{7}{8.5}\selectfont\color{softfg}
+		Representative operating bands and nominal instantaneous FoV (not sensitivity limits)}
+	\vspace{1mm}
+
+	\begin{tikzpicture}
+		\begin{axis}[
+			width=0.92\linewidth,
+			height=5.0cm,
+			xmin=0.2,xmax=8.5,
+			ymin=10,ymax=50000,
+			ymode=log,
+			xtick={0.4,1,2,3,4,5,6,7,8},
+			xticklabels={0.4,1,2,3,4,5,6,7,8},
+			ytick={100,1000,10000},
+			yminorticks=false,
+			grid=major,
+			grid style={draw=cardborder,line width=0.35pt},
+			axis line style={draw=softfg},
+			tick style={draw=softfg},
+			tick label style={font=\fontsize{6.3}{7.2}\selectfont,text=softfg},
+			label style={font=\fontsize{6.8}{8}\selectfont,text=softfg},
+			xlabel={Frequency (GHz)},
+			ylabel={Nominal instantaneous FoV (deg$^2$)},
+			clip=false
+		]
+			\path[fill=draculayellow,opacity=0.12]
+				(axis cs:3,10) rectangle (axis cs:8,50000);
+			\node[anchor=south,font=\fontsize{6.1}{7}\selectfont\bfseries,
+				text=draculayellow] at (axis cs:5.5,50000) {GARUDA target band};
+
+			\addplot[draculagreen,line width=2.4pt]
+				coordinates {(0.3,10000) (0.8,10000)};
+			\node[anchor=west,font=\fontsize{6.5}{7.4}\selectfont\bfseries,
+				text=draculagreen] at (axis cs:0.82,10000) {BURSTT};
+
+			\addplot[draculacyan,line width=2.4pt]
+				coordinates {(0.4,200) (0.8,200)};
+			\node[anchor=west,font=\fontsize{6.5}{7.4}\selectfont\bfseries,
+				text=draculacyan] at (axis cs:0.82,200) {CHIME};
+
+			\addplot[draculaorange,line width=2.4pt]
+				coordinates {(1.1,30) (1.5,30)};
+			\node[anchor=west,font=\fontsize{6.5}{7.4}\selectfont\bfseries,
+				text=draculaorange] at (axis cs:1.52,30) {ASKAP/CRAFT};
+
+			\addplot[draculapink,only marks,mark=*,mark size=2.7pt]
+				coordinates {(1.4,40000)};
+			\node[anchor=west,font=\fontsize{6.5}{7.4}\selectfont\bfseries,
+				text=draculapink] at (axis cs:1.55,40000) {STARE2};
+		\end{axis}
+	\end{tikzpicture}
+
+	\vspace{-1mm}
+	{\fontsize{5.8}{7}\selectfont\color{mutedfg}
+		Approximate survey/design FoV: BURSTT $\sim10^4$ deg$^2$; CHIME $\sim200$ deg$^2$;
+		ASKAP/CRAFT $\sim30$ deg$^2$; STARE2 is an all-sky bright-burst monitor.
+		Effective coverage depends on beam shape, observing strategy and sensitivity.}
+\end{frame}
+
+\begin{frame}{Why Wide-Field Observations at 3--8 GHz?}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.61\textwidth}
+		\centering
+		\whitefigbox{\includegraphics[width=0.90\linewidth]{images/motivation/transients_3_8GHz_literature_map.png}}\\[2pt]
+		{\fontsize{6.4}{7.5}\selectfont\color{softfg}
+			Known transient emission reaches into the 3--8 GHz band.}
+
+		\column{0.37\textwidth}
+		\centering
+		\darkfigbox{\includegraphics[height=2.65cm,width=0.95\linewidth,keepaspectratio]{images/motivation/garuda_3x3_concept.png}}\\[2pt]
+		{\fontsize{9.2}{10.5}\selectfont\bfseries\color{draculacyan}GARUDA}\\[2pt]
+		{\fontsize{6.6}{8}\selectfont\color{softfg}
+			A wide-field 3--8 GHz phased-array effort: develop and characterize
+			the antenna/beam, then enable searches for FRBs and other short-duration
+			radio transients.}
+	\end{columns}
+
+	\vfill
+	\begin{tcolorbox}[enhanced,colback=greeninner,colframe=draculagreen!70!cardborder,
+		boxrule=0.6pt,arc=2.5pt,left=6pt,right=6pt,top=3pt,bottom=3pt]
+		\centering
+		{\fontsize{7.3}{8.6}\selectfont\bfseries\color{draculagreen}
+			The opportunity: combine high-frequency access with a large instantaneous
+			FoV to catch rare, bright bursts and measure how transient emission changes with frequency.}
+	\end{tcolorbox}
+\end{frame}
