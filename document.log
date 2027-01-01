@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.6.22)  1 JAN 2027 22:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.6.22)  1 JAN 2027 23:03
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -988,7 +988,7 @@ Package biblatex Info: ... file 'blx-dm.def' found.
 File: blx-dm.def 2025/07/10 v3.21 biblatex datamodel (PK/MW)
 )
 Package biblatex Info: Trying to load biblatex style data model...
-Package biblatex Info: ... file 'authortitle.dbx' not found.
+Package biblatex Info: ... file 'authoryear.dbx' not found.
 Package biblatex Info: Trying to load biblatex custom data model...
 Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
 \c@afterword=\count422
@@ -1098,11 +1098,11 @@ File: biblatex.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
 \biburllcskip=\muskip22
 \c@smartand=\count498
 )
-Package biblatex Info: Trying to load bibliography style 'authortitle'...
-Package biblatex Info: ... file 'authortitle.bbx' found.
+Package biblatex Info: Trying to load bibliography style 'authoryear'...
+Package biblatex Info: ... file 'authoryear.bbx' found.
 
-(/usr/share/texlive/texmf-dist/tex/latex/biblatex/bbx/authortitle.bbx
-File: authortitle.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/bbx/authoryear.bbx
+File: authoryear.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
 Package biblatex Info: Trying to load bibliography style 'standard'...
 Package biblatex Info: ... file 'standard.bbx' found.
 
@@ -1111,11 +1111,11 @@ File: standard.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
 \c@bbx:relatedcount=\count499
 \c@bbx:relatedtotal=\count500
 ))
-Package biblatex Info: Trying to load citation style 'authortitle'...
-Package biblatex Info: ... file 'authortitle.cbx' found.
+Package biblatex Info: Trying to load citation style 'authoryear'...
+Package biblatex Info: ... file 'authoryear.cbx' found.
 
-(/usr/share/texlive/texmf-dist/tex/latex/biblatex/cbx/authortitle.cbx
-File: authortitle.cbx 2025/07/10 v3.21 biblatex citation style (PK/MW)
+(/usr/share/texlive/texmf-dist/tex/latex/biblatex/cbx/authoryear.cbx
+File: authoryear.cbx 2025/07/10 v3.21 biblatex citation style (PK/MW)
 Package biblatex Info: Redefining '\cite'.
 Package biblatex Info: Redefining '\parencite'.
 Package biblatex Info: Redefining '\footcite'.
@@ -1464,32 +1464,32 @@ Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
 \@quotelevel=\count527
 \@quotereset=\count528
 LaTeX Font Info:    Trying to load font information for T1+lmss on input line 2
-07.
+15.
 
 (/usr/share/texmf/tex/latex/lm/t1lmss.fd
 File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-) (./document.aux
-(./pages/motivation.aux))
+) (./document.aux (./pages/title.aux)
+(./pages/introduction.aux) (./pages/motivation.aux))
 \openout1 = `document.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 207.
-LaTeX Font Info:    ... okay on input line 207.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 207.
-LaTeX Font Info:    ... okay on input line 207.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 207.
-LaTeX Font Info:    ... okay on input line 207.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 207.
-LaTeX Font Info:    ... okay on input line 207.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 207.
-LaTeX Font Info:    ... okay on input line 207.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 207.
-LaTeX Font Info:    ... okay on input line 207.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 207.
-LaTeX Font Info:    ... okay on input line 207.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 207.
-LaTeX Font Info:    ... okay on input line 207.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 207.
-LaTeX Font Info:    ... okay on input line 207.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 215.
+LaTeX Font Info:    ... okay on input line 215.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 215.
+LaTeX Font Info:    ... okay on input line 215.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 215.
+LaTeX Font Info:    ... okay on input line 215.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 215.
+LaTeX Font Info:    ... okay on input line 215.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 215.
+LaTeX Font Info:    ... okay on input line 215.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 215.
+LaTeX Font Info:    ... okay on input line 215.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 215.
+LaTeX Font Info:    ... okay on input line 215.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 215.
+LaTeX Font Info:    ... okay on input line 215.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 215.
+LaTeX Font Info:    ... okay on input line 215.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -1547,58 +1547,58 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-Package hyperref Info: Link coloring OFF on input line 207.
+Package hyperref Info: Link coloring OFF on input line 215.
 
 (./document.out) (./document.out)
 \@outlinefile=\write6
 \openout6 = `document.out'.
 
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/lmr/m/n --> OT1/cmss/m/n on input line 207.
+(Font)                  OT1/lmr/m/n --> OT1/cmss/m/n on input line 215.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/lmr/bx/n --> OT1/cmss/b/n on input line 207.
+(Font)                  OT1/lmr/bx/n --> OT1/cmss/b/n on input line 215.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmss/m/n --> OT1/lmss/m/n on input line 207.
+(Font)                  OT1/cmss/m/n --> OT1/lmss/m/n on input line 215.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmss/b/n --> OT1/lmss/b/n on input line 207.
+(Font)                  OT1/cmss/b/n --> OT1/lmss/b/n on input line 215.
 \symnumbers=\mathgroup6
 \sympureletters=\mathgroup7
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `normal'
-(Font)                  OT1/lmss/m/n --> T1/lmr/m/n on input line 207.
-LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 207.
+(Font)                  OT1/lmss/m/n --> T1/lmr/m/n on input line 215.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 215.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/lmr/bx/n --> T1/lmss/b/n on input line 207.
+(Font)                  OT1/lmr/bx/n --> T1/lmss/b/n on input line 215.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/lmr/bx/n --> T1/lmss/b/n on input line 207.
-LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 207.
+(Font)                  OT1/lmr/bx/n --> T1/lmss/b/n on input line 215.
+LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 215.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/lmss/m/n --> T1/lmss/m/n on input line 207.
+(Font)                  OT1/lmss/m/n --> T1/lmss/m/n on input line 215.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/lmss/bx/n --> T1/lmss/m/n on input line 207.
-LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 207.
+(Font)                  OT1/lmss/bx/n --> T1/lmss/m/n on input line 215.
+LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 215.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/lmr/m/it --> T1/lmss/m/it on input line 207.
+(Font)                  OT1/lmr/m/it --> T1/lmss/m/it on input line 215.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/lmr/bx/it --> T1/lmss/m/it on input line 207.
-LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 207.
+(Font)                  OT1/lmr/bx/it --> T1/lmss/m/it on input line 215.
+LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 215.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/lmtt/m/n --> T1/lmtt/m/n on input line 207.
+(Font)                  OT1/lmtt/m/n --> T1/lmtt/m/n on input line 215.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/lmtt/m/n --> T1/lmtt/m/n on input line 207.
+(Font)                  OT1/lmtt/m/n --> T1/lmtt/m/n on input line 215.
 LaTeX Font Info:    Overwriting symbol font `numbers' in version `bold'
-(Font)                  T1/lmss/m/n --> T1/lmss/b/n on input line 207.
+(Font)                  T1/lmss/m/n --> T1/lmss/b/n on input line 215.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
-(Font)                  T1/lmss/m/it --> T1/lmss/b/it on input line 207.
+(Font)                  T1/lmss/m/it --> T1/lmss/b/it on input line 215.
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `bold'
-(Font)                  OT1/lmss/b/n --> T1/lmr/b/n on input line 207.
+(Font)                  OT1/lmss/b/n --> T1/lmr/b/n on input line 215.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  T1/lmss/b/n --> T1/lmss/b/n on input line 207.
+(Font)                  T1/lmss/b/n --> T1/lmss/b/n on input line 215.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  T1/lmss/m/n --> T1/lmss/b/n on input line 207.
+(Font)                  T1/lmss/m/n --> T1/lmss/b/n on input line 215.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  T1/lmss/m/it --> T1/lmss/b/it on input line 207.
+(Font)                  T1/lmss/m/it --> T1/lmss/b/it on input line 215.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  T1/lmtt/m/n --> T1/lmtt/b/n on input line 207.
+(Font)                  T1/lmtt/m/n --> T1/lmtt/b/n on input line 215.
 
 (/usr/share/texlive/texmf-dist/tex/latex/translator/translator-basic-dictionary
 -English.dict
@@ -1642,8 +1642,8 @@ Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'document.bbl' found.
 
 (./document.bbl)
-Package biblatex Info: Reference section=0 on input line 207.
-Package biblatex Info: Reference segment=0 on input line 207.
+Package biblatex Info: Reference section=0 on input line 215.
+Package biblatex Info: Reference segment=0 on input line 215.
 
 Package pgfplots notification 'compat/show suggested version=true': document ha
 s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
@@ -1654,447 +1654,662 @@ Package: inputenc 2024/02/08 v1.3d Input encoding file
 \inpenc@prehook=\toks59
 \inpenc@posthook=\toks60
 ) (./document.nav)
-\openout2 = `pages/motivation.aux'.
+\openout2 = `pages/title.aux'.
 
 
-(./pages/motivation.tex
+(./pages/title.tex
+<./images/vla_night.jpg, id=78, 1284.8pt x 856.19875pt>
+File: ./images/vla_night.jpg Graphic file (type jpg)
+<use ./images/vla_night.jpg>
+Package pdftex.def Info: ./images/vla_night.jpg  used on input line 61.
+(pdftex.def)             Requested size: 455.2348pt x 256.06467pt.
+
+Missing character: There is no ( in font nullfont!
+Missing character: There is no c in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no p in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no g in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no . in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no h in font nullfont!
+Missing character: There is no w in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no ) in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no c in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no g in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no ( in font nullfont!
+Missing character: There is no [ in font nullfont!
+Missing character: There is no y in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no h in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no f in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no = in font nullfont!
+Missing character: There is no 5 in font nullfont!
+Missing character: There is no . in font nullfont!
+Missing character: There is no 6 in font nullfont!
+Missing character: There is no c in font nullfont!
+Missing character: There is no m in font nullfont!
+Missing character: There is no ] in font nullfont!
+Missing character: There is no c in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no p in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no g in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no . in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no h in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no ) in font nullfont!
+Missing character: There is no ; in font nullfont!
+LaTeX Font Info:    Calculating math sizes for size <8.8> on input line 61.
 LaTeX Font Info:    Trying to load font information for OT1+lmss on input line 
-41.
- (/usr/share/texmf/tex/latex/lm/ot1lmss.fd
+61.
+(/usr/share/texmf/tex/latex/lm/ot1lmss.fd
 File: ot1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 4
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 6
 1.
 
 (/usr/share/texmf/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
-41.
+61.
 
 (/usr/share/texmf/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
-41.
+61.
 
 (/usr/share/texmf/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10.95> on input line 41.
+(Font)              <8.8> on input line 61.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 41.
+(Font)              <6.15997> on input line 61.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 41.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 41.
+(Font)              <4.4> on input line 61.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 61.
 
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 41.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 61.
 
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <10.95> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 41.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <8> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 41.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <6> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 41.
-<./images/motivation/single_dish.png, id=79, 1204.5pt x 769.37437pt>
-File: ./images/motivation/single_dish.png Graphic file (type png)
-<use ./images/motivation/single_dish.png>
-Package pdftex.def Info: ./images/motivation/single_dish.png  used on input lin
-e 41.
-(pdftex.def)             Requested size: 237.7529pt x 151.8633pt.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <8.8> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 61.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <6.15997> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 61.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <4.4> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 61.
+LaTeX Font Info:    Calculating math sizes for size <6.2> on input line 61.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <6.2> on input line 61.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <4.33997> on input line 61.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <3.09999> on input line 61.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <6.2> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 61.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <4.33997> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 61.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <3.09999> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 61.
+ [1
 
-Overfull \hbox (30.61514pt too wide) in paragraph at lines 41--41
- [] 
+
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/
+dvips/lm/lm-ec.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc} <./image
+s/vla_night.jpg>])
+\openout2 = `pages/introduction.aux'.
+
+(./pages/introduction.tex
+<./images/intro/sky_before.png, id=112, 421.575pt x 421.575pt>
+File: ./images/intro/sky_before.png Graphic file (type png)
+<use ./images/intro/sky_before.png>
+Package pdftex.def Info: ./images/intro/sky_before.png  used on input line 33.
+(pdftex.def)             Requested size: 118.07878pt x 118.07878pt.
+LaTeX Font Info:    Calculating math sizes for size <6.5> on input line 33.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <6.5> on input line 33.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <4.54997> on input line 33.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <3.25> on input line 33.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <6.5> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 33.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <4.54997> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 33.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <3.25> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 33.
+
+Overfull \hbox (2.56279pt too wide) in paragraph at lines 33--33
+ [][] 
  []
 
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 41.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <5> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 41.
-<./images/iitk_logo_w.png, id=81, 165.61874pt x 165.61874pt>
+<./images/intro/sky_during.png, id=113, 421.575pt x 421.575pt>
+File: ./images/intro/sky_during.png Graphic file (type png)
+<use ./images/intro/sky_during.png>
+Package pdftex.def Info: ./images/intro/sky_during.png  used on input line 33.
+(pdftex.def)             Requested size: 118.07878pt x 118.07878pt.
+<./images/iitk_logo_w.png, id=114, 165.61874pt x 165.61874pt>
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 41.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 33.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
-[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/en
-c/dvips/lm/lm-ec.enc}
+[2
 
 
-{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc} <./images/iitk_logo_w.png> 
-<./images/motivation/single_dish.png (PNG copy)>]
-LaTeX Font Info:    Trying to load font information for T1+lmr on input line 26
+
+
+{/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc} <./images/iitk_logo_w.png> <./i
+mages/intro/sky_before.png (PNG copy)> <./images/intro/sky_during.png (PNG copy
+)>]
+<images/intro/nrao_1.png, id=172, 1927.2pt x 1084.05pt>
+File: images/intro/nrao_1.png Graphic file (type png)
+<use images/intro/nrao_1.png>
+Package pdftex.def Info: images/intro/nrao_1.png  used on input line 67.
+(pdftex.def)             Requested size: 274.18776pt x 154.23486pt.
+
+Overfull \hbox (55.10033pt too wide) in paragraph at lines 67--67
+ [][] 
+ []
+
+<images/intro/nrao_2.png, id=173, 1927.2pt x 1084.05pt>
+File: images/intro/nrao_2.png Graphic file (type png)
+<use images/intro/nrao_2.png>
+Package pdftex.def Info: images/intro/nrao_2.png  used on input line 67.
+(pdftex.def)             Requested size: 274.18776pt x 154.23486pt.
+
+Overfull \hbox (55.10033pt too wide) in paragraph at lines 67--67
+ [][] 
+ []
+
+<images/intro/nrao_3.png, id=174, 1927.2pt x 1084.05pt>
+File: images/intro/nrao_3.png Graphic file (type png)
+<use images/intro/nrao_3.png>
+Package pdftex.def Info: images/intro/nrao_3.png  used on input line 67.
+(pdftex.def)             Requested size: 274.18776pt x 154.23486pt.
+
+Overfull \hbox (55.10033pt too wide) in paragraph at lines 67--67
+ [][] 
+ []
+
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <10.95> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 67.
+File: ./images/iitk_logo_w.png Graphic file (type png)
+<use ./images/iitk_logo_w.png>
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 67.
+(pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
+[3
+
+ <./images/intro/nrao_1.png>]
+File: images/intro/nrao_1.png Graphic file (type png)
+<use images/intro/nrao_1.png>
+Package pdftex.def Info: images/intro/nrao_1.png  used on input line 67.
+(pdftex.def)             Requested size: 274.18776pt x 154.23486pt.
+
+Overfull \hbox (55.10033pt too wide) in paragraph at lines 67--67
+ [][] 
+ []
+
+File: images/intro/nrao_2.png Graphic file (type png)
+<use images/intro/nrao_2.png>
+Package pdftex.def Info: images/intro/nrao_2.png  used on input line 67.
+(pdftex.def)             Requested size: 274.18776pt x 154.23486pt.
+
+Overfull \hbox (55.10033pt too wide) in paragraph at lines 67--67
+ [][] 
+ []
+
+File: images/intro/nrao_3.png Graphic file (type png)
+<use images/intro/nrao_3.png>
+Package pdftex.def Info: images/intro/nrao_3.png  used on input line 67.
+(pdftex.def)             Requested size: 274.18776pt x 154.23486pt.
+
+Overfull \hbox (55.10033pt too wide) in paragraph at lines 67--67
+ [][] 
+ []
+
+File: ./images/iitk_logo_w.png Graphic file (type png)
+<use ./images/iitk_logo_w.png>
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 67.
+(pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
+[4
+
+ <./images/intro/nrao_2.png>]
+File: images/intro/nrao_1.png Graphic file (type png)
+<use images/intro/nrao_1.png>
+Package pdftex.def Info: images/intro/nrao_1.png  used on input line 67.
+(pdftex.def)             Requested size: 274.18776pt x 154.23486pt.
+
+Overfull \hbox (55.10033pt too wide) in paragraph at lines 67--67
+ [][] 
+ []
+
+File: images/intro/nrao_2.png Graphic file (type png)
+<use images/intro/nrao_2.png>
+Package pdftex.def Info: images/intro/nrao_2.png  used on input line 67.
+(pdftex.def)             Requested size: 274.18776pt x 154.23486pt.
+
+Overfull \hbox (55.10033pt too wide) in paragraph at lines 67--67
+ [][] 
+ []
+
+File: images/intro/nrao_3.png Graphic file (type png)
+<use images/intro/nrao_3.png>
+Package pdftex.def Info: images/intro/nrao_3.png  used on input line 67.
+(pdftex.def)             Requested size: 274.18776pt x 154.23486pt.
+
+Overfull \hbox (55.10033pt too wide) in paragraph at lines 67--67
+ [][] 
+ []
+
+File: ./images/iitk_logo_w.png Graphic file (type png)
+<use ./images/iitk_logo_w.png>
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 67.
+(pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
+[5
+
+ <./images/intro/nrao_3.png>]
+<images/intro/PhaseSpace_legend.jpeg, id=264, 581.6499pt x 407.15492pt>
+File: images/intro/PhaseSpace_legend.jpeg Graphic file (type jpg)
+<use images/intro/PhaseSpace_legend.jpeg>
+Package pdftex.def Info: images/intro/PhaseSpace_legend.jpeg  used on input lin
+e 85.
+(pdftex.def)             Requested size: 258.91765pt x 181.2486pt.
+
+
+LaTeX Warning: Citation 'LongPeri38' on page 6 undefined on input line 85.
+
+File: ./images/iitk_logo_w.png Graphic file (type png)
+<use ./images/iitk_logo_w.png>
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 85.
+(pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
+
+Overfull \vbox (7.03018pt too high) detected at line 85
+ []
+
+[6
+
+ <./images/intro/PhaseSpace_legend.jpeg>]
+LaTeX Font Info:    Calculating math sizes for size <5.9> on input line 239.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5.9> on input line 239.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <4.12997> on input line 239.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <2.95> on input line 239.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <5.9> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 239.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <4.12997> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 239.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <2.95> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 239.
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 23
 9.
 
 (/usr/share/texmf/tex/latex/lm/t1lmr.fd
 File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-Overfull \hbox (6.99623pt too wide) in paragraph at lines 269--269
+Overfull \hbox (22.23633pt too wide) in paragraph at lines 239--239
  [][] 
  []
 
-LaTeX Font Info:    Calculating math sizes for size <5.8> on input line 269.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5.8> on input line 269.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <4.05998> on input line 269.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <2.9> on input line 269.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <5.8> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 269.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <4.05998> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 269.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <2.9> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 269.
+<images/intro/lorimer_burst.png, id=311, 1284.8pt x 949.5475pt>
+File: images/intro/lorimer_burst.png Graphic file (type png)
+<use images/intro/lorimer_burst.png>
+Package pdftex.def Info: images/intro/lorimer_burst.png  used on input line 239
+.
+(pdftex.def)             Requested size: 86.61243pt x 64.012pt.
+<images/intro/frb121102_host.jpg, id=312, 1606.0pt x 1421.31pt>
+File: images/intro/frb121102_host.jpg Graphic file (type jpg)
+<use images/intro/frb121102_host.jpg>
+Package pdftex.def Info: images/intro/frb121102_host.jpg  used on input line 23
+9.
+(pdftex.def)             Requested size: 72.31589pt x 63.99956pt.
+<images/intro/magnetar_artist.jpg, id=313, 1027.84pt x 1027.84pt>
+File: images/intro/magnetar_artist.jpg Graphic file (type jpg)
+<use images/intro/magnetar_artist.jpg>
+Package pdftex.def Info: images/intro/magnetar_artist.jpg  used on input line 2
+39.
+(pdftex.def)             Requested size: 64.00458pt x 64.00458pt.
+<images/intro/frb_galaxies.jpg, id=314, 803.0pt x 803.0pt>
+File: images/intro/frb_galaxies.jpg Graphic file (type jpg)
+<use images/intro/frb_galaxies.jpg>
+Package pdftex.def Info: images/intro/frb_galaxies.jpg  used on input line 239.
+
+(pdftex.def)             Requested size: 64.0085pt x 64.0085pt.
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 269.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 239.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
-[2
+[7
 
-{/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share/texmf/fonts/enc/dvip
-s/lm/lm-mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc}]
-<./images/motivation/gbt_telescope.jpg, id=156, 1285.80376pt x 1285.80376pt>
+{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathit.enc} <./images/intro/lorimer_bur
+st.png (PNG copy)> <./images/intro/frb121102_host.jpg> <./images/intro/magnetar
+_artist.jpg> <./images/intro/frb_galaxies.jpg>]
+<images/intro/frb_observables.png, id=366, 983.675pt x 832.10875pt>
+File: images/intro/frb_observables.png Graphic file (type png)
+<use images/intro/frb_observables.png>
+Package pdftex.def Info: images/intro/frb_observables.png  used on input line 3
+30.
+(pdftex.def)             Requested size: 207.93198pt x 175.89072pt.
+LaTeX Font Info:    Calculating math sizes for size <5.8> on input line 330.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5.8> on input line 330.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <4.05998> on input line 330.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <2.9> on input line 330.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <5.8> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 330.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <4.05998> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 330.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <2.9> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 330.
+File: ./images/iitk_logo_w.png Graphic file (type png)
+<use ./images/iitk_logo_w.png>
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 330.
+(pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
+
+Overfull \vbox (9.23892pt too high) detected at line 330
+ []
+
+[8
+
+{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc} <./images/intro/frb_observa
+bles.png>]
+<./images/intro/3x3Antenna.png, id=408, 813.0375pt x 813.0375pt>
+File: ./images/intro/3x3Antenna.png Graphic file (type png)
+<use ./images/intro/3x3Antenna.png>
+Package pdftex.def Info: ./images/intro/3x3Antenna.png  used on input line 369.
+
+(pdftex.def)             Requested size: 140.8322pt x 140.84105pt.
+<./images/intro/frb121102_host.jpg, id=409, 1606.0pt x 1421.31pt>
+File: ./images/intro/frb121102_host.jpg Graphic file (type jpg)
+<use ./images/intro/frb121102_host.jpg>
+Package pdftex.def Info: ./images/intro/frb121102_host.jpg  used on input line 
+369.
+(pdftex.def)             Requested size: 159.13907pt x 140.84105pt.
+File: ./images/iitk_logo_w.png Graphic file (type png)
+<use ./images/iitk_logo_w.png>
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 369.
+(pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
+ [9
+
+ <./images/intro/3x3Antenna.png (PNG copy)> <./images/intro/frb121102_host.jpg>
+])
+\openout2 = `pages/motivation.aux'.
+
+ (./pages/motivation.tex
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10.95> on input line 44.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <8> on input line 44.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <6> on input line 44.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <8> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 44.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <6> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 44.
+<./images/motivation/single_dish.png, id=449, 1204.5pt x 769.37437pt>
+File: ./images/motivation/single_dish.png Graphic file (type png)
+<use ./images/motivation/single_dish.png>
+Package pdftex.def Info: ./images/motivation/single_dish.png  used on input lin
+e 44.
+(pdftex.def)             Requested size: 237.7529pt x 151.8633pt.
+
+Overfull \hbox (30.61514pt too wide) in paragraph at lines 44--44
+ [] 
+ []
+
+File: ./images/iitk_logo_w.png Graphic file (type png)
+<use ./images/iitk_logo_w.png>
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 44.
+(pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
+[10
+
+
+
+
+ <./images/motivation/single_dish.png (PNG copy)>]
+Overfull \hbox (6.99623pt too wide) in paragraph at lines 272--272
+ [][] 
+ []
+
+File: ./images/iitk_logo_w.png Graphic file (type png)
+<use ./images/iitk_logo_w.png>
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 272.
+(pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
+[11
+
+]
+<./images/motivation/gbt_telescope.jpg, id=530, 1285.80376pt x 1285.80376pt>
 File: ./images/motivation/gbt_telescope.jpg Graphic file (type jpg)
 <use ./images/motivation/gbt_telescope.jpg>
 Package pdftex.def Info: ./images/motivation/gbt_telescope.jpg  used on input l
-ine 476.
+ine 479.
 (pdftex.def)             Requested size: 66.86414pt x 66.86414pt.
-
-
-! LaTeX Error: There's no line here to end.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.476 \end{frame}
-                 
-Your command was ignored.
-Type  I <command> <return>  to replace it with another command,
-or  <return>  to continue without it.
-
-
-! LaTeX Error: There's no line here to end.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.476 \end{frame}
-                 
-Your command was ignored.
-Type  I <command> <return>  to replace it with another command,
-or  <return>  to continue without it.
-
-LaTeX Font Info:    Calculating math sizes for size <6.4> on input line 476.
+LaTeX Font Info:    Calculating math sizes for size <6.4> on input line 479.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6.4> on input line 476.
+(Font)              <6.4> on input line 479.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <4.47997> on input line 476.
+(Font)              <4.47997> on input line 479.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <3.2> on input line 476.
+(Font)              <3.2> on input line 479.
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <6.4> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 476.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 479.
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <4.47997> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 476.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 479.
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <3.2> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 476.
-<./images/motivation/chime_telescope.jpg, id=157, 1606.0pt x 1069.9975pt>
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 479.
+<./images/motivation/chime_telescope.jpg, id=531, 1606.0pt x 1069.9975pt>
 File: ./images/motivation/chime_telescope.jpg Graphic file (type jpg)
 <use ./images/motivation/chime_telescope.jpg>
 Package pdftex.def Info: ./images/motivation/chime_telescope.jpg  used on input
- line 476.
+ line 479.
 (pdftex.def)             Requested size: 87.95044pt x 58.59697pt.
 
-Overfull \hbox (3.22481pt too wide) in paragraph at lines 476--476
+Overfull \hbox (3.22481pt too wide) in paragraph at lines 479--479
  [][] 
  []
 
-
-! LaTeX Error: There's no line here to end.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.476 \end{frame}
-                 
-Your command was ignored.
-Type  I <command> <return>  to replace it with another command,
-or  <return>  to continue without it.
-
-
-! LaTeX Error: There's no line here to end.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.476 \end{frame}
-                 
-Your command was ignored.
-Type  I <command> <return>  to replace it with another command,
-or  <return>  to continue without it.
-
-<./images/motivation/askap_dishes.jpg, id=158, 991.705pt x 702.625pt>
+<./images/motivation/askap_dishes.jpg, id=532, 991.705pt x 702.625pt>
 File: ./images/motivation/askap_dishes.jpg Graphic file (type jpg)
 <use ./images/motivation/askap_dishes.jpg>
 Package pdftex.def Info: ./images/motivation/askap_dishes.jpg  used on input li
-ne 476.
+ne 479.
 (pdftex.def)             Requested size: 87.94823pt x 62.3115pt.
 
-Overfull \hbox (3.2226pt too wide) in paragraph at lines 476--476
+Overfull \hbox (3.2226pt too wide) in paragraph at lines 479--479
  [][] 
  []
 
-
-! LaTeX Error: There's no line here to end.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.476 \end{frame}
-                 
-Your command was ignored.
-Type  I <command> <return>  to replace it with another command,
-or  <return>  to continue without it.
-
-
-! LaTeX Error: There's no line here to end.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.476 \end{frame}
-                 
-Your command was ignored.
-Type  I <command> <return>  to replace it with another command,
-or  <return>  to continue without it.
-
-<./images/motivation/mwa_tile.jpg, id=159, 1606.0pt x 1205.50375pt>
+<./images/motivation/mwa_tile.jpg, id=533, 1606.0pt x 1205.50375pt>
 File: ./images/motivation/mwa_tile.jpg Graphic file (type jpg)
 <use ./images/motivation/mwa_tile.jpg>
 Package pdftex.def Info: ./images/motivation/mwa_tile.jpg  used on input line 4
-76.
+79.
 (pdftex.def)             Requested size: 87.95044pt x 66.01779pt.
 
-Overfull \hbox (3.22481pt too wide) in paragraph at lines 476--476
+Overfull \hbox (3.22481pt too wide) in paragraph at lines 479--479
  [][] 
  []
 
-
-! LaTeX Error: There's no line here to end.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.476 \end{frame}
-                 
-Your command was ignored.
-Type  I <command> <return>  to replace it with another command,
-or  <return>  to continue without it.
-
-
-! LaTeX Error: There's no line here to end.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.476 \end{frame}
-                 
-Your command was ignored.
-Type  I <command> <return>  to replace it with another command,
-or  <return>  to continue without it.
-
-LaTeX Font Info:    Calculating math sizes for size <6.6> on input line 476.
+LaTeX Font Info:    Calculating math sizes for size <6.6> on input line 479.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6.6> on input line 476.
+(Font)              <6.6> on input line 479.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <4.61998> on input line 476.
+(Font)              <4.61998> on input line 479.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <3.3> on input line 476.
+(Font)              <3.3> on input line 479.
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <6.6> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 476.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 479.
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <4.61998> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 476.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 479.
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <3.3> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 476.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 479.
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 476.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 479.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
-[3
+[12
 
  <./images/motivation/gbt_telescope.jpg> <./images/motivation/chime_telescope.j
 pg> <./images/motivation/askap_dishes.jpg> <./images/motivation/mwa_tile.jpg>]
-<./images/motivation/stare2_sky.jpg, id=184, 1606.0pt x 813.0375pt>
+<./images/motivation/stare2_sky.jpg, id=572, 1606.0pt x 813.0375pt>
 File: ./images/motivation/stare2_sky.jpg Graphic file (type jpg)
 <use ./images/motivation/stare2_sky.jpg>
 Package pdftex.def Info: ./images/motivation/stare2_sky.jpg  used on input line
- 514.
+ 517.
 (pdftex.def)             Requested size: 143.30849pt x 72.54991pt.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 514.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <7> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 514.
-
-
-LaTeX Warning: Citation 'Bochenek2020PASP' on page 4 undefined on input line 51
-4.
-
-
-LaTeX Warning: Citation 'Bochenek2020Nature' on page 4 undefined on input line 
-514.
-
-<./images/motivation/grex_terminals.jpg, id=185, 1405.25pt x 437.635pt>
+(Font)              <5> on input line 517.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <5> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 517.
+<./images/motivation/grex_terminals.jpg, id=575, 1405.25pt x 437.635pt>
 File: ./images/motivation/grex_terminals.jpg Graphic file (type jpg)
 <use ./images/motivation/grex_terminals.jpg>
 Package pdftex.def Info: ./images/motivation/grex_terminals.jpg  used on input 
-line 514.
+line 517.
 (pdftex.def)             Requested size: 183.5466pt x 57.16165pt.
-
-LaTeX Warning: Citation 'Shila2025GReX' on page 4 undefined on input line 514.
-
-
-LaTeX Warning: Citation 'Connor2021GReX' on page 4 undefined on input line 514.
-
-
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 514.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 517.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
-[4
+ [13
 
  <./images/motivation/stare2_sky.jpg> <./images/motivation/grex_terminals.jpg>]
-<./images/motivation/burstt_array.jpg, id=212, 1405.25pt x 1053.9375pt>
+<./images/motivation/burstt_array.jpg, id=620, 1405.25pt x 1053.9375pt>
 File: ./images/motivation/burstt_array.jpg Graphic file (type jpg)
 <use ./images/motivation/burstt_array.jpg>
 Package pdftex.def Info: ./images/motivation/burstt_array.jpg  used on input li
-ne 545.
+ne 548.
 (pdftex.def)             Requested size: 202.99411pt x 152.24612pt.
 
-Overfull \hbox (2.74689pt too wide) in paragraph at lines 545--545
+Overfull \hbox (2.74689pt too wide) in paragraph at lines 548--548
  [][] 
  []
 
-! Undefined control sequence.
-<argument> ...nna array at Fushan, Taiwan (\scite 
-                                                  {Wang2026BURSTT}, arXiv:26...
-l.545 \end{frame}
-                 
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-LaTeX Font Info:    Calculating math sizes for size <7.1> on input line 545.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7.1> on input line 545.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <4.96997> on input line 545.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <3.55> on input line 545.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <7.1> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 545.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <4.96997> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 545.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <3.55> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 545.
 LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 5
-45.
+48.
 (/usr/share/texmf/tex/latex/lm/t1lmtt.fd
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-
-LaTeX Warning: Citation 'Wang2026BURSTT' on page 5 undefined on input line 545.
-
-
-
-LaTeX Warning: Citation 'Lin2022BURSTT' on page 5 undefined on input line 545.
-
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 545.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 548.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
-[5
+ [14
 
  <./images/motivation/burstt_array.jpg>]
-Package pgfplots info on input line 607: Using 'lua backend=false' for axis: ym
+Package pgfplots info on input line 610: Using 'lua backend=false' for axis: ym
 ode=log unsupported (yet).
-LaTeX Font Info:    Calculating math sizes for size <6.3> on input line 607.
+LaTeX Font Info:    Calculating math sizes for size <6.3> on input line 610.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6.3> on input line 607.
+(Font)              <6.3> on input line 610.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <4.40997> on input line 607.
+(Font)              <4.40997> on input line 610.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <3.15> on input line 607.
+(Font)              <3.15> on input line 610.
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <6.3> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 607.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 610.
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <4.40997> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 607.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 610.
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <3.15> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 607.
-LaTeX Font Info:    Calculating math sizes for size <6.8> on input line 607.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 610.
+LaTeX Font Info:    Calculating math sizes for size <6.8> on input line 610.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6.8> on input line 607.
+(Font)              <6.8> on input line 610.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <4.75998> on input line 607.
+(Font)              <4.75998> on input line 610.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <3.4> on input line 607.
+(Font)              <3.4> on input line 610.
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <6.8> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 607.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 610.
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <4.75998> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 607.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 610.
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <3.4> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 607.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 610.
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 607.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 610.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
- [6
+ [15
 
 ]
-<images/motivation/transients_3_8GHz_literature_map.png, id=264, 939.51pt x 505
+<images/motivation/transients_3_8GHz_literature_map.png, id=704, 939.51pt x 505
 .89pt>
 File: images/motivation/transients_3_8GHz_literature_map.png Graphic file (type
  png)
 <use images/motivation/transients_3_8GHz_literature_map.png>
 Package pdftex.def Info: images/motivation/transients_3_8GHz_literature_map.png
-  used on input line 635.
+  used on input line 638.
 (pdftex.def)             Requested size: 218.6866pt x 117.74942pt.
-<images/motivation/garuda_3x3_concept.png, id=265, 857.2025pt x 876.27374pt>
+<images/motivation/garuda_3x3_concept.png, id=705, 857.2025pt x 876.27374pt>
 File: images/motivation/garuda_3x3_concept.png Graphic file (type png)
 <use images/motivation/garuda_3x3_concept.png>
 Package pdftex.def Info: images/motivation/garuda_3x3_concept.png  used on inpu
-t line 635.
+t line 638.
 (pdftex.def)             Requested size: 73.75722pt x 75.39818pt.
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 635.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 638.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
- [7
+ [16
 
  <./images/motivation/transients_3_8GHz_literature_map.png> <./images/motivatio
 n/garuda_3x3_concept.png (PNG copy)>])
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 231.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 239.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
- [8
+
+Overfull \vbox (1113.48055pt too high) detected at line 239
+ []
+
+[17
 
 
 
@@ -2108,7 +2323,9 @@ Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 231.
 \tf@snm=\write9
 \openout9 = `document.snm'.
 
- (./document.aux (./pages/motivation.aux))
+
+(./document.aux (./pages/title.aux) (./pages/introduction.aux)
+(./pages/motivation.aux))
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -2118,7 +2335,7 @@ L3 programming layer <2026-01-19>
 LaTeX Warning: There were undefined references.
 
 Package rerunfilecheck Info: File `document.out' has not changed.
-(rerunfilecheck)             Checksum: B7559FFE914E12544701D220A6B508C8;245.
+(rerunfilecheck)             Checksum: 876829DF47E8DF9AB6D0B4B687C16F4A;348.
 
 Package biblatex Warning: Please (re)run Biber on the file:
 (biblatex)                document
@@ -2129,28 +2346,29 @@ Package logreq Info: Writing requests to 'document.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 71353 strings out of 467533
- 1805721 string characters out of 5422138
- 2999740 words of memory out of 5000000
- 99300 multiletter control sequences out of 15000+600000
- 969188 words of font info for 249 fonts, out of 8000000 for 9000
+ 72087 strings out of 467533
+ 1826964 string characters out of 5422138
+ 3058356 words of memory out of 5000000
+ 99932 multiletter control sequences out of 15000+600000
+ 1091020 words of font info for 322 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,19n,123p,729b,2013s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/type1/public/lm/lmex10.pfb></usr/share/texmf/fonts/ty
-pe1/public/lm/lmmi6.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi7.pfb></usr
+pe1/public/lm/lmmi5.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi6.pfb></usr
 /share/texmf/fonts/type1/public/lm/lmr5.pfb></usr/share/texmf/fonts/type1/publi
-c/lm/lmr6.pfb></usr/share/texmf/fonts/type1/public/lm/lmr7.pfb></usr/share/texm
-f/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1/public/lm/lmss10
-.pfb></usr/share/texmf/fonts/type1/public/lm/lmss12.pfb></usr/share/texmf/fonts
-/type1/public/lm/lmss8.pfb></usr/share/texmf/fonts/type1/public/lm/lmss9.pfb></
-usr/share/texmf/fonts/type1/public/lm/lmssbx10.pfb></usr/share/texmf/fonts/type
-1/public/lm/lmsso10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsso8.pfb></us
-r/share/texmf/fonts/type1/public/lm/lmsy6.pfb></usr/share/texmf/fonts/type1/pub
-lic/lm/lmsy7.pfb></usr/share/texmf/fonts/type1/public/lm/lmtt8.pfb>
-Output written on document.pdf (8 pages, 4607618 bytes).
+c/lm/lmr6.pfb></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texm
+f/fonts/type1/public/lm/lmss10.pfb></usr/share/texmf/fonts/type1/public/lm/lmss
+12.pfb></usr/share/texmf/fonts/type1/public/lm/lmss8.pfb></usr/share/texmf/font
+s/type1/public/lm/lmss9.pfb></usr/share/texmf/fonts/type1/public/lm/lmssbx10.pf
+b></usr/share/texmf/fonts/type1/public/lm/lmsso10.pfb></usr/share/texmf/fonts/t
+ype1/public/lm/lmsso8.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy5.pfb></u
+sr/share/texmf/fonts/type1/public/lm/lmsy6.pfb></usr/share/texmf/fonts/type1/pu
+blic/lm/lmsy7.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy9.pfb></usr/share
+/texmf/fonts/type1/public/lm/lmtt8.pfb>
+Output written on document.pdf (17 pages, 18113642 bytes).
 PDF statistics:
- 400 PDF objects out of 1000 (max. 8388607)
- 215 compressed objects within 3 object streams
- 21 named destinations out of 1000 (max. 500000)
- 264 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 945 PDF objects out of 1000 (max. 8388607)
+ 561 compressed objects within 6 object streams
+ 105 named destinations out of 1000 (max. 500000)
+ 354 words of extra memory for PDF output out of 10000 (max. 10000000)
 

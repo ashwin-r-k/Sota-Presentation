@@ -1,15 +1,15 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
 [0] Config.pm:331> INFO - Logfile is 'document.blg'
-[70] biber:342> INFO - === Fri Jan  1, 2027, 19:01:52
+[69] biber:342> INFO - === Fri Jan  1, 2027, 22:59:45
 [85] Biber.pm:421> INFO - Reading 'document.bcf'
-[155] Biber.pm:999> INFO - Using all citekeys in bib section 0
-[172] Biber.pm:4487> INFO - Processing section 0
-[182] Biber.pm:4678> INFO - Looking for bibtex file 'references.bib' for section 0
-[183] bibtex.pm:1713> INFO - LaTeX decoding ...
-[186] bibtex.pm:1519> INFO - Found BibTeX data source 'references.bib'
-[221] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[221] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[221] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'en-US'
-[221] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[278] bbl.pm:676> INFO - Writing 'document.bbl' with encoding 'UTF-8'
-[279] bbl.pm:779> INFO - Output to document.bbl
+[153] Biber.pm:999> INFO - Using all citekeys in bib section 0
+[170] Biber.pm:4487> INFO - Processing section 0
+[180] Biber.pm:4678> INFO - Looking for bibtex file 'references.bib' for section 0
+[181] bibtex.pm:1713> INFO - LaTeX decoding ...
+[235] bibtex.pm:1519> INFO - Found BibTeX data source 'references.bib'
+[1055] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1055] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1056] Biber.pm:4307> INFO - Sorting list 'none/global//global/global/global' of type 'entry' with template 'none' and locale 'en-US'
+[1056] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[1106] bbl.pm:676> INFO - Writing 'document.bbl' with encoding 'UTF-8'
+[1159] bbl.pm:779> INFO - Output to document.bbl

@@ -31,7 +31,15 @@
 
 %\usepackage[backend=biber,style=numeric,sorting=none,url=false,isbn=false,doi=false]{biblatex}
 %\usepackage[backend=biber,url=false,doi=false, style=authortitle, sorting=none]{biblatex}
-\usepackage[backend=biber,url=false,doi=false, style=authortitle, sorting=none]{biblatex}
+%\usepackage[backend=biber,url=false,doi=false, style=authortitle, sorting=none]{biblatex}
+\usepackage[
+backend=biber,
+style=authoryear,
+sorting=none,
+url=false,
+doi=false
+]{biblatex}
+
 \addbibresource{references.bib} % Link your .bib file
 \renewcommand*{\bibfont}{\tiny} % Globally set reference text size
 \defbibheading{bibliography}{} % disables the automatic heading
@@ -206,12 +214,12 @@
 	
 \begin{document}
 	
-%	\include{pages/title}
+	\include{pages/title}
 
 	
 %--------------------------------
 
-%	\include{pages/introduction}
+	\include{pages/introduction}
 	
 	\include{pages/motivation}
 

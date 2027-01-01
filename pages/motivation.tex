@@ -1,3 +1,6 @@
+% !TeX root = ../document.tex
+
+
 \section{Motivation}
 
 % ---------------------------------------------------------
@@ -284,12 +287,12 @@
 			]{gbt_telescope}%
 		}
 		
-		\\[2pt]
+		\par\vspace{2pt}
 		
 		{\fontsize{8.2}{9.5}\selectfont
 			\bfseries\color{draculapurple}Single-Dish}
 		
-		\\[-1pt]
+		\par\vspace{-1pt}
 		
 		{\fontsize{6.4}{8.0}\selectfont
 			\color{softfg}
@@ -311,12 +314,12 @@
 			]{chime_telescope}%
 		}
 		
-		\\[2pt]
+		\par\vspace{2pt}
 		
 		{\fontsize{8.2}{9.5}\selectfont
 			\bfseries\color{draculacyan}Transit Instrument}
 		
-		\\[-1pt]
+		\par\vspace{-1pt}
 		
 		{\fontsize{6.4}{8.0}\selectfont
 			\color{softfg}
@@ -338,12 +341,12 @@
 			]{askap_dishes.jpg}%
 		}
 		
-		\\[2pt]
+		\par\vspace{2pt}
 		
 		{\fontsize{8.2}{9.5}\selectfont
 			\bfseries\color{draculagreen}Dish + PAF}
 		
-		\\[-1pt]
+		\par\vspace{-1pt}
 		
 		{\fontsize{6.4}{8.0}\selectfont
 			\color{softfg}
@@ -365,12 +368,12 @@
 			]{mwa_tile.jpg}%
 		}
 		
-		\\[2pt]
+		\par\vspace{2pt}
 		
 		{\fontsize{8.2}{9.5}\selectfont
 			\bfseries\color{draculaorange}Aperture Array}
 		
-		\\[-1pt]
+		\par\vspace{-1pt}
 		
 		{\fontsize{6.4}{8.0}\selectfont
 			\color{softfg}
@@ -487,7 +490,7 @@
 		\darkfigbox{\includegraphics[height=2.55cm,width=0.96\linewidth,keepaspectratio]{stare2_sky.jpg}}
 		\figsrc{STARE2 terminal under the sky with SGR~1935+2154 position (Caltech / OVRO).}
 		\begin{infocard}[draculagreen]{STARE2 \hfill\color{mutedfg}1.28--1.53 GHz}
-			\fontsize{7.0}{9.1}\selectfont
+			\fontsize{6.0}{6.1}\selectfont
 			\begin{itemize}\setlength\itemsep{2pt}
 				\item Cake-pan waveguide horn: \textbf{$\Omega \approx 3.6$ sr} ($\sim$11{,}800 deg$^2$)
 				\item $\mathcal{F}_{\min} \sim 1.5$ MJy ms — built for Galactic FRBs \cite{Bochenek2020PASP}
@@ -498,9 +501,9 @@
 		\column{0.48\textwidth}
 		\centering
 		\darkfigbox{\includegraphics[height=2.55cm,width=0.96\linewidth,keepaspectratio]{grex_terminals.jpg}}
-		\figsrc{Global GReX terminals deployed across multiple sites (\cite{Shila2025GReX}, arXiv:2504.18680).}
+		\figsrc{Global GReX terminals deployed across multiple sites (\cite{Shila2025GReX}).}
 		\begin{infocard}[draculaorange]{GReX \hfill\color{mutedfg}0.7--2.0 GHz}
-			\fontsize{7.0}{9.1}\selectfont
+			\fontsize{6.0}{6.1}\selectfont
 			\begin{itemize}\setlength\itemsep{2pt}
 				\item Successor to STARE2 with \textbf{ultra-wide 0.7--2 GHz} feed
 				\item Multi-station network targeting near-$4\pi$ sr monitoring
@@ -520,11 +523,11 @@
 		\column{0.52\textwidth}
 		\centering
 		\darkfigbox{\includegraphics[width=0.98\linewidth]{burstt_array.jpg}}
-		\figsrc{BURSTT-256 main antenna array at Fushan, Taiwan (\scite{Wang2026BURSTT}, arXiv:2611.07832).}
+	\figsrc{BURSTT-256 main antenna array at Fushan, Taiwan (\cite{Wang2026BURSTT}).}
 		
 		\column{0.45\textwidth}
 		\begin{infocard}[draculacyan]{BURSTT-256 (Commissioned) \hfill\color{mutedfg}400--800 MHz}
-			\fontsize{7.1}{9.3}\selectfont
+			\fontsize{6.0}{6.1}\selectfont
 			\begin{itemize}\setlength\itemsep{2pt}
 				\item 256 log-periodic dipole antennas (LPDAs)
 				\item Instantaneous FoV: $\sim$3{,}200--6{,}000 deg$^2$
@@ -534,7 +537,7 @@
 		\end{infocard}
 		\vspace{0.08cm}
 		\begin{infocard}[draculapurple]{Proposed Expansion vs.\ Operational}
-			\fontsize{7.0}{9.1}\selectfont
+			\fontsize{6.0}{6.1}\selectfont
 			\begin{itemize}\setlength\itemsep{2pt}
 				\item \textbf{Operational / commissioning:} BURSTT-256 (400--800 MHz) \cite{Wang2026BURSTT}
 				\item \textbf{Planned future:} BURSTT-2048 (300--700 MHz, $\sim10^4\,\mathrm{deg^2}$) \cite{Lin2022BURSTT}
@@ -610,14 +613,14 @@
 	\begin{columns}[T,onlytextwidth]
 		\column{0.61\textwidth}
 		\centering
-		\whitefigbox{\includegraphics[width=0.90\linewidth]{images/motivation/transients_3_8GHz_literature_map.png}}\\[2pt]
+	\whitefigbox{\includegraphics[width=0.90\linewidth]{images/motivation/transients_3_8GHz_literature_map.png}}\par\vspace{2pt}
 		{\fontsize{6.4}{7.5}\selectfont\color{softfg}
 			Known transient emission reaches into the 3--8 GHz band.}
 
 		\column{0.37\textwidth}
 		\centering
-		\darkfigbox{\includegraphics[height=2.65cm,width=0.95\linewidth,keepaspectratio]{images/motivation/garuda_3x3_concept.png}}\\[2pt]
-		{\fontsize{9.2}{10.5}\selectfont\bfseries\color{draculacyan}GARUDA}\\[2pt]
+	\darkfigbox{\includegraphics[height=2.65cm,width=0.95\linewidth,keepaspectratio]{images/motivation/garuda_3x3_concept.png}}\par\vspace{2pt}
+	{\fontsize{9.2}{10.5}\selectfont\bfseries\color{draculacyan}GARUDA}\par\vspace{2pt}
 		{\fontsize{6.6}{8}\selectfont\color{softfg}
 			A wide-field 3--8 GHz phased-array effort: develop and characterize
 			the antenna/beam, then enable searches for FRBs and other short-duration

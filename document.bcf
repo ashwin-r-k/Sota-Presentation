@@ -71,7 +71,7 @@
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>labeldateparts</bcf:key>
-      <bcf:value>0</bcf:value>
+      <bcf:value>1</bcf:value>
     </bcf:option>
     <bcf:option type="multivalued">
       <bcf:key>labeldatespec</bcf:key>
@@ -314,7 +314,7 @@
     </bcf:option>
     <bcf:option type="singlevalued">
       <bcf:key>labeldateparts</bcf:key>
-      <bcf:value>0</bcf:value>
+      <bcf:value>1</bcf:value>
     </bcf:option>
     <bcf:option type="multivalued">
       <bcf:key>labeldatespec</bcf:key>
@@ -560,6 +560,7 @@
     <bcf:option datatype="string">datelabel</bcf:option>
     <bcf:option datatype="string">backrefstyle</bcf:option>
     <bcf:option datatype="string">arxiv</bcf:option>
+    <bcf:option datatype="string">mergedate</bcf:option>
     <bcf:option datatype="boolean">familyinits</bcf:option>
     <bcf:option datatype="boolean">giveninits</bcf:option>
     <bcf:option datatype="boolean">prefixinits</bcf:option>
@@ -674,6 +675,7 @@
     <bcf:option datatype="string">loccittracker</bcf:option>
     <bcf:option datatype="string">uniquelist</bcf:option>
     <bcf:option datatype="string">uniquename</bcf:option>
+    <bcf:option datatype="string">mergedate</bcf:option>
     <bcf:option datatype="boolean">familyinits</bcf:option>
     <bcf:option datatype="boolean">giveninits</bcf:option>
     <bcf:option datatype="boolean">prefixinits</bcf:option>
@@ -763,6 +765,7 @@
     <bcf:option datatype="string" backendout="1">loccittracker</bcf:option>
     <bcf:option datatype="string">uniquelist</bcf:option>
     <bcf:option datatype="string">uniquename</bcf:option>
+    <bcf:option datatype="string" backendout="1">mergedate</bcf:option>
     <bcf:option datatype="boolean" backendout="1">familyinits</bcf:option>
     <bcf:option datatype="boolean" backendout="1">giveninits</bcf:option>
     <bcf:option datatype="boolean" backendout="1">prefixinits</bcf:option>
@@ -2371,14 +2374,24 @@
     <bcf:datasource type="file" datatype="bibtex" glob="false">references.bib</bcf:datasource>
   </bcf:bibdata>
   <bcf:section number="0">
-    <bcf:citekey order="1" intorder="1">Kellermann1999May</bcf:citekey>
-    <bcf:citekey order="2" intorder="1">Bochenek2020PASP</bcf:citekey>
-    <bcf:citekey order="3" intorder="1">Bochenek2020Nature</bcf:citekey>
-    <bcf:citekey order="4" intorder="1">Shila2025GReX</bcf:citekey>
-    <bcf:citekey order="5" intorder="1">Connor2021GReX</bcf:citekey>
-    <bcf:citekey order="6" intorder="1">Wang2026BURSTT</bcf:citekey>
-    <bcf:citekey order="7" intorder="1">Lin2022BURSTT</bcf:citekey>
-    <bcf:citekey order="8" intorder="1" nocite="1">*</bcf:citekey>
+    <bcf:citekey order="1" intorder="1">LongPeri38</bcf:citekey>
+    <bcf:citekey order="2" intorder="1">Lorimer2007</bcf:citekey>
+    <bcf:citekey order="3" intorder="1">Spitler2016</bcf:citekey>
+    <bcf:citekey order="4" intorder="1">Chatterjee2017</bcf:citekey>
+    <bcf:citekey order="4" intorder="2">Marcote2017</bcf:citekey>
+    <bcf:citekey order="5" intorder="1">Gajjar2018</bcf:citekey>
+    <bcf:citekey order="5" intorder="2">Michilli2018</bcf:citekey>
+    <bcf:citekey order="6" intorder="1">Bochenek2020Nature</bcf:citekey>
+    <bcf:citekey order="7" intorder="1">CHIME2026</bcf:citekey>
+    <bcf:citekey order="8" intorder="1">Kellermann1999May</bcf:citekey>
+    <bcf:citekey order="9" intorder="1">Bochenek2020PASP</bcf:citekey>
+    <bcf:citekey order="10" intorder="1">Bochenek2020Nature</bcf:citekey>
+    <bcf:citekey order="11" intorder="1">Shila2025GReX</bcf:citekey>
+    <bcf:citekey order="12" intorder="1">Connor2021GReX</bcf:citekey>
+    <bcf:citekey order="13" intorder="1">Wang2026BURSTT</bcf:citekey>
+    <bcf:citekey order="14" intorder="1">Wang2026BURSTT</bcf:citekey>
+    <bcf:citekey order="15" intorder="1">Lin2022BURSTT</bcf:citekey>
+    <bcf:citekey order="16" intorder="1" nocite="1">*</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="none">

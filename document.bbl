@@ -19,36 +19,6 @@
 
 \refsection{0}
   \datalist[entry]{none/global//global/global/global}
-    \entry{LongPeri38:online}{misc}{}{}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
-      \field{labeltitlesource}{title}
-      \field{note}{[Online; accessed 2026-12-31]}
-      \field{title}{Long-Period Transients as a new frontier in time-domain astronomy}
-      \true{nocite}
-      \verb{urlraw}
-      \verb https://arxiv.org/html/2606.26572v1
-      \endverb
-      \verb{url}
-      \verb https://arxiv.org/html/2606.26572v1
-      \endverb
-    \endentry
-    \entry{ashwin}{misc}{}{}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
-      \field{labeltitlesource}{title}
-      \field{note}{Original figure created by the author}
-      \field{title}{{Ashwin K}}
-      \field{year}{2025}
-      \true{nocite}
-      \verb{urlraw}
-      \verb https://ashwinrk.com
-      \endverb
-      \verb{url}
-      \verb https://ashwinrk.com
-      \endverb
-      \keyw{skip}
-    \endentry
     \entry{Kellermann1999May}{article}{}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=cf368aac5f4b72ed1a4ce277ed0556c2}{%
@@ -69,20 +39,4044 @@
       \strng{authornamehash}{cf368aac5f4b72ed1a4ce277ed0556c2}
       \strng{authorfullhash}{cf368aac5f4b72ed1a4ce277ed0556c2}
       \strng{authorfullhashraw}{cf368aac5f4b72ed1a4ce277ed0556c2}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Encyclopedia Britannica}
       \field{month}{5}
       \field{title}{{Radio telescope {$\vert$} Images, Definition, {\&} Facts}}
       \field{year}{1999}
-      \true{nocite}
       \verb{urlraw}
       \verb https://www.britannica.com/science/radio-telescope
       \endverb
       \verb{url}
       \verb https://www.britannica.com/science/radio-telescope
+      \endverb
+    \endentry
+    \entry{Bochenek2020PASP}{article}{}{}
+      \name{author}{8}{}{%
+        {{un=2,uniquepart=given,hash=86573ed922a1da16c541b718f441256a}{%
+           family={Bochenek},
+           familyi={B\bibinitperiod},
+           given={Christopher\bibnamedelima D.},
+           giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=49dc886212376e9143b20f9dee1cee06}{%
+           family={McKenna},
+           familyi={M\bibinitperiod},
+           given={Daniel\bibnamedelima L.},
+           giveni={D\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=842bb09ecc192f5d242e5c2fccf37c33}{%
+           family={Belov},
+           familyi={B\bibinitperiod},
+           given={Konstantin\bibnamedelima V.},
+           giveni={K\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8bb2417d8f84a18b71cd9d75d5ca8cb0}{%
+           family={Kocz},
+           familyi={K\bibinitperiod},
+           given={Jonathon},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0f72313e4eb4812ca8483160749dd217}{%
+           family={Kulkarni},
+           familyi={K\bibinitperiod},
+           given={S.\bibnamedelimi R.},
+           giveni={S\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1442c45506c1316abe4eb9ffc24b1f91}{%
+           family={Lamb},
+           familyi={L\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f12e5f18b0a1f44f0a7ea6ade185a1c}{%
+           family={Ravi},
+           familyi={R\bibinitperiod},
+           given={Vikram},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2a2fb39c520bb24a524f59b082054747}{%
+           family={Woody},
+           familyi={W\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{65e101898095048285c75623448729e4}
+      \strng{fullhash}{667c6998314e4e7cd40a29e156d0983a}
+      \strng{fullhashraw}{667c6998314e4e7cd40a29e156d0983a}
+      \strng{bibnamehash}{65e101898095048285c75623448729e4}
+      \strng{authorbibnamehash}{65e101898095048285c75623448729e4}
+      \strng{authornamehash}{65e101898095048285c75623448729e4}
+      \strng{authorfullhash}{667c6998314e4e7cd40a29e156d0983a}
+      \strng{authorfullhashraw}{667c6998314e4e7cd40a29e156d0983a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Publications of the Astronomical Society of the Pacific}
+      \field{number}{1009}
+      \field{title}{STARE2: Detecting Fast Radio Bursts in the Milky Way}
+      \field{volume}{132}
+      \field{year}{2020}
+      \field{pages}{034202}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1538-3873/ab63b3
+      \endverb
+    \endentry
+    \entry{Bochenek2020Nature}{article}{}{}
+      \name{author}{7}{}{%
+        {{un=2,uniquepart=given,hash=3ea755008fc13d04169f4b3b4b683479}{%
+           family={Bochenek},
+           familyi={B\bibinitperiod},
+           given={C.\bibnamedelimi D.},
+           giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=65b3338352a86cb928faa47577973ed3}{%
+           family={Ravi},
+           familyi={R\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d5f0e6ffda49de6bea9996e0a48aca54}{%
+           family={Belov},
+           familyi={B\bibinitperiod},
+           given={K.\bibnamedelimi V.},
+           giveni={K\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d3640ea4e786607df689cc445b577612}{%
+           family={Hallinan},
+           familyi={H\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=007a3091517a8e0cb22e7d792ac43ba2}{%
+           family={Kocz},
+           familyi={K\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0f72313e4eb4812ca8483160749dd217}{%
+           family={Kulkarni},
+           familyi={K\bibinitperiod},
+           given={S.\bibnamedelimi R.},
+           giveni={S\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1b80effc05ac9e5bff1cfd372f0230c7}{%
+           family={McKenna},
+           familyi={M\bibinitperiod},
+           given={D.\bibnamedelimi L.},
+           giveni={D\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{76a3921406cc4b5dd3780dc45bc94e1d}
+      \strng{fullhash}{889227451275653dad0241ff2dc5425e}
+      \strng{fullhashraw}{889227451275653dad0241ff2dc5425e}
+      \strng{bibnamehash}{76a3921406cc4b5dd3780dc45bc94e1d}
+      \strng{authorbibnamehash}{76a3921406cc4b5dd3780dc45bc94e1d}
+      \strng{authornamehash}{76a3921406cc4b5dd3780dc45bc94e1d}
+      \strng{authorfullhash}{889227451275653dad0241ff2dc5425e}
+      \strng{authorfullhashraw}{889227451275653dad0241ff2dc5425e}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{title}{A Fast Radio Burst Associated with a Galactic Magnetar}
+      \field{volume}{587}
+      \field{year}{2020}
+      \field{pages}{59\bibrangedash 62}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1038/s41586-020-2872-x
+      \endverb
+    \endentry
+    \entry{Shila2025GReX}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=ffaaaee3355097ac3be8556ad947694d}{%
+           family={Shila},
+           familyi={S\bibinitperiod},
+           given={K.\bibnamedelimi A.},
+           giveni={K\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=09a43725262a50bfaeab243adfd56c0a}{%
+           family={Niedbalski},
+           familyi={N\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=92477c49111067683732d8dfc987d006}{%
+           family={Connor},
+           familyi={C\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=0f72313e4eb4812ca8483160749dd217}{%
+           family={Kulkarni},
+           familyi={K\bibinitperiod},
+           given={S.\bibnamedelimi R.},
+           giveni={S\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6882676bf7d85879a54ebc176b881fc9}
+      \strng{fullhash}{cdba4eb757f31d3d1bf2bd9d81a19102}
+      \strng{fullhashraw}{cdba4eb757f31d3d1bf2bd9d81a19102}
+      \strng{bibnamehash}{6882676bf7d85879a54ebc176b881fc9}
+      \strng{authorbibnamehash}{6882676bf7d85879a54ebc176b881fc9}
+      \strng{authornamehash}{6882676bf7d85879a54ebc176b881fc9}
+      \strng{authorfullhash}{cdba4eb757f31d3d1bf2bd9d81a19102}
+      \strng{authorfullhashraw}{cdba4eb757f31d3d1bf2bd9d81a19102}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{arXiv e-prints}
+      \field{title}{GReX: An Instrument Overview and New Upper Limits on the Galactic FRB Population}
+      \field{year}{2025}
+      \verb{eprint}
+      \verb 2504.18680
+      \endverb
+    \endentry
+    \entry{Connor2021GReX}{article}{}{}
+      \name{author}{9}{}{%
+        {{un=2,uniquepart=given,hash=e478db859e7c491c9944e4ebc802a7ea}{%
+           family={Connor},
+           familyi={C\bibinitperiod},
+           given={Liam},
+           giveni={L\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=707a1c722465c34b7152d4ca4e6296ef}{%
+           family={Shila},
+           familyi={S\bibinitperiod},
+           given={Kiran\bibnamedelima A.},
+           giveni={K\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f361f3dca1ff584a77dba03497ecc963}{%
+           family={Kulkarni},
+           familyi={K\bibinitperiod},
+           given={Shrinivas\bibnamedelima R.},
+           giveni={S\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4793e2877f530b61620033689d6729fa}{%
+           family={Flygare},
+           familyi={F\bibinitperiod},
+           given={Jonas},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ad5d48aa7900f456be7b5b2441e4565c}{%
+           family={Hallinan},
+           familyi={H\bibinitperiod},
+           given={Gregg},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c4d5fc097e0b709146f8db7ff029ef8f}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Dongzi},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a205db9c436a2ef1be4fd90e48aeb0a7}{%
+           family={Lu},
+           familyi={L\bibinitperiod},
+           given={Wenbin},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f12e5f18b0a1f44f0a7ea6ade185a1c}{%
+           family={Ravi},
+           familyi={R\bibinitperiod},
+           given={Vikram},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=33a3c3795d670ae466982b164c1aa844}{%
+           family={Weinreb},
+           familyi={W\bibinitperiod},
+           given={Sander},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{22aa84fce3afbf3497ea60b281548066}
+      \strng{fullhash}{0e8adc968fc1ca64df3caa1b556f1879}
+      \strng{fullhashraw}{0e8adc968fc1ca64df3caa1b556f1879}
+      \strng{bibnamehash}{22aa84fce3afbf3497ea60b281548066}
+      \strng{authorbibnamehash}{22aa84fce3afbf3497ea60b281548066}
+      \strng{authornamehash}{22aa84fce3afbf3497ea60b281548066}
+      \strng{authorfullhash}{0e8adc968fc1ca64df3caa1b556f1879}
+      \strng{authorfullhashraw}{0e8adc968fc1ca64df3caa1b556f1879}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Publications of the Astronomical Society of the Pacific}
+      \field{title}{Galactic Radio Explorer: An All-Sky Monitor for Bright Radio Bursts}
+      \field{volume}{133}
+      \field{year}{2021}
+      \field{pages}{074202}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1538-3873/ac0bcc
+      \endverb
+      \verb{eprint}
+      \verb 2101.09905
+      \endverb
+    \endentry
+    \entry{Wang2026BURSTT}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{4}{}{%
+        {{un=1,uniquepart=given,hash=ecb7660b351c696e317f5068dff43999}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Shih-Hao},
+           giveni={S\bibinithyphendelim H\bibinitperiod},
+           givenun=1}}%
+        {{un=1,uniquepart=given,hash=01a9744375a3c6f3cc2f95393fee486d}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Kai-Yang},
+           giveni={K\bibinithyphendelim Y\bibinitperiod},
+           givenun=1}}%
+        {{un=1,uniquepart=given,hash=7e6cfdfcdd16e300035a2e3ed0478e78}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Chao-Te},
+           giveni={C\bibinithyphendelim T\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=bea2d79e5b71104d7aec89f985de5ae0}{%
+           family={Chiong},
+           familyi={C\bibinitperiod},
+           given={Chau-Ching},
+           giveni={C\bibinithyphendelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8b0eacd1146cacb352d5487cf9131ba0}
+      \strng{fullhash}{534b78aa7982956f354e0c77705c986f}
+      \strng{fullhashraw}{534b78aa7982956f354e0c77705c986f}
+      \strng{bibnamehash}{8b0eacd1146cacb352d5487cf9131ba0}
+      \strng{authorbibnamehash}{8b0eacd1146cacb352d5487cf9131ba0}
+      \strng{authornamehash}{8b0eacd1146cacb352d5487cf9131ba0}
+      \strng{authorfullhash}{534b78aa7982956f354e0c77705c986f}
+      \strng{authorfullhashraw}{534b78aa7982956f354e0c77705c986f}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{arXiv e-prints}
+      \field{title}{Design and Commissioning of the BURSTT-256 Main Antenna Array for the Fast Radio Burst Survey in the Local Universe}
+      \field{year}{2026}
+      \verb{eprint}
+      \verb 2611.07832
+      \endverb
+    \endentry
+    \entry{Lin2022BURSTT}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{un=1,uniquepart=given,hash=6f50ec4e7a1273e36e10e0e75f14615a}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Hsiu-Hsien},
+           giveni={H\bibinithyphendelim H\bibinitperiod},
+           givenun=1}}%
+        {{un=1,uniquepart=given,hash=01a9744375a3c6f3cc2f95393fee486d}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Kai-Yang},
+           giveni={K\bibinithyphendelim Y\bibinitperiod},
+           givenun=1}}%
+        {{un=1,uniquepart=given,hash=7e6cfdfcdd16e300035a2e3ed0478e78}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Chao-Te},
+           giveni={C\bibinithyphendelim T\bibinitperiod},
+           givenun=1}}%
+      }
+      \strng{namehash}{5f3eb7504ddfcdc3e3eb7a66e9d415c1}
+      \strng{fullhash}{5f3eb7504ddfcdc3e3eb7a66e9d415c1}
+      \strng{fullhashraw}{5f3eb7504ddfcdc3e3eb7a66e9d415c1}
+      \strng{bibnamehash}{5f3eb7504ddfcdc3e3eb7a66e9d415c1}
+      \strng{authorbibnamehash}{5f3eb7504ddfcdc3e3eb7a66e9d415c1}
+      \strng{authornamehash}{5f3eb7504ddfcdc3e3eb7a66e9d415c1}
+      \strng{authorfullhash}{5f3eb7504ddfcdc3e3eb7a66e9d415c1}
+      \strng{authorfullhashraw}{5f3eb7504ddfcdc3e3eb7a66e9d415c1}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Publications of the Astronomical Society of the Pacific}
+      \field{number}{1039}
+      \field{title}{BURSTT: Bustling Universe Radio Survey Telescope in Taiwan}
+      \field{volume}{134}
+      \field{year}{2022}
+      \field{pages}{094106}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1538-3873/ac8f71
+      \endverb
+      \verb{eprint}
+      \verb 2206.08983
+      \endverb
+    \endentry
+    \entry{LongPeri38:online}{misc}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labeldatesource}{nodate}
+      \field{labeltitlesource}{title}
+      \field{note}{[Online; accessed 2026-12-31]}
+      \field{title}{Long-Period Transients as a new frontier in time-domain astronomy}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://arxiv.org/html/2606.26572v1
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/html/2606.26572v1
+      \endverb
+    \endentry
+    \entry{ashwin}{misc}{}{}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labeltitlesource}{title}
+      \field{note}{Original figure created by the author}
+      \field{title}{{Ashwin K}}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://ashwinrk.com
+      \endverb
+      \verb{url}
+      \verb https://ashwinrk.com
+      \endverb
+      \keyw{skip}
+    \endentry
+    \entry{Lorimer2007}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=859a8fc5c728f68c05d89179c322831a}{%
+           family={Lorimer},
+           familyi={L\bibinitperiod},
+           given={D.\bibnamedelimi R.},
+           giveni={D\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ed16a4888c46d57e0e575f8fd38cf7e1}{%
+           family={Bailes},
+           familyi={B\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=98c1b166f08906f231ea99a291460671}{%
+           family={McLaughlin},
+           familyi={M\bibinitperiod},
+           given={M.\bibnamedelimi A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a580baa30ea36db4c72aa18ff98842b3}{%
+           family={Narkevic},
+           familyi={N\bibinitperiod},
+           given={D.\bibnamedelimi J.},
+           giveni={D\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ab6e2643a7848d97c6b2b160665e8434}{%
+           family={Crawford},
+           familyi={C\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c98df55982f1cc8e98469d30f17ed44a}
+      \strng{fullhash}{8896e715d95177a569a5661f951acf2e}
+      \strng{fullhashraw}{8896e715d95177a569a5661f951acf2e}
+      \strng{bibnamehash}{c98df55982f1cc8e98469d30f17ed44a}
+      \strng{authorbibnamehash}{c98df55982f1cc8e98469d30f17ed44a}
+      \strng{authornamehash}{c98df55982f1cc8e98469d30f17ed44a}
+      \strng{authorfullhash}{8896e715d95177a569a5661f951acf2e}
+      \strng{authorfullhashraw}{8896e715d95177a569a5661f951acf2e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Science}
+      \field{number}{5851}
+      \field{title}{A Bright Millisecond Radio Burst of Extragalactic Origin}
+      \field{volume}{318}
+      \field{year}{2007}
+      \true{nocite}
+      \field{pages}{777\bibrangedash 780}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1126/science.1147532
+      \endverb
+      \verb{eprint}
+      \verb 0709.4301
+      \endverb
+    \endentry
+    \entry{Spitler2016}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{un=0,uniquepart=base,hash=925b31f8aeabb8469dfc0dbdac0c408d}{%
+           family={Spitler},
+           familyi={S\bibinitperiod},
+           given={L.\bibnamedelimi G.},
+           giveni={L\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b743eb146af48e94c1f40533d74add49}{%
+           family={Scholz},
+           familyi={S\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=47acc75e6f673f64c986129fa131bf2d}{%
+           family={Hessels},
+           familyi={H\bibinitperiod},
+           given={J.\bibnamedelimi W.\bibnamedelimi T.},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=34569b4d68abcfd8cb8b3b9a15de269a}{%
+           family={Bogdanov},
+           familyi={B\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9b069aa31de96194f864a62b15f0ffb5}{%
+           family={Brazier},
+           familyi={B\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=75eb20939091f27f77f824bd1bac97dc}{%
+           family={Camilo},
+           familyi={C\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=69636b5f582dddc21efa3a5f503faa71}{%
+           family={Chatterjee},
+           familyi={C\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=4d9999dc349f301b37f10c00bcb252d9}{%
+           family={Cordes},
+           familyi={C\bibinitperiod},
+           given={J.\bibnamedelimi M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=ab6e2643a7848d97c6b2b160665e8434}{%
+           family={Crawford},
+           familyi={C\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=84f177ee238bbbf1d23637f892307f4f}{%
+           family={Deneva},
+           familyi={D\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{05adad6d13cabb97051c379b7bdc74ad}
+      \strng{fullhash}{bfd5359833063a9ee692668ff03e3ed4}
+      \strng{fullhashraw}{bfd5359833063a9ee692668ff03e3ed4}
+      \strng{bibnamehash}{05adad6d13cabb97051c379b7bdc74ad}
+      \strng{authorbibnamehash}{05adad6d13cabb97051c379b7bdc74ad}
+      \strng{authornamehash}{05adad6d13cabb97051c379b7bdc74ad}
+      \strng{authorfullhash}{bfd5359833063a9ee692668ff03e3ed4}
+      \strng{authorfullhashraw}{bfd5359833063a9ee692668ff03e3ed4}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{number}{7593}
+      \field{title}{A Repeating Fast Radio Burst}
+      \field{volume}{531}
+      \field{year}{2016}
+      \true{nocite}
+      \field{pages}{202\bibrangedash 205}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1038/nature17168
+      \endverb
+    \endentry
+    \entry{Chatterjee2017}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{un=2,uniquepart=given,hash=69636b5f582dddc21efa3a5f503faa71}{%
+           family={Chatterjee},
+           familyi={C\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=26f6211ffee094ff16f65a1cf69dda42}{%
+           family={Law},
+           familyi={L\bibinitperiod},
+           given={C.\bibnamedelimi J.},
+           giveni={C\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=2d27c7555a8f428eacc58c7d2a41a5ab}{%
+           family={Wharton},
+           familyi={W\bibinitperiod},
+           given={R.\bibnamedelimi S.},
+           giveni={R\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fef3845190e471483d26054d38fe56f6}{%
+           family={Burke-Spolaor},
+           familyi={B\bibinithyphendelim S\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=47acc75e6f673f64c986129fa131bf2d}{%
+           family={Hessels},
+           familyi={H\bibinitperiod},
+           given={J.\bibnamedelimi W.\bibnamedelimi T.},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=983e94f1f29f9f3906a278f06aa5f4f1}{%
+           family={Bower},
+           familyi={B\bibinitperiod},
+           given={G.\bibnamedelimi C.},
+           giveni={G\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=4d9999dc349f301b37f10c00bcb252d9}{%
+           family={Cordes},
+           familyi={C\bibinitperiod},
+           given={J.\bibnamedelimi M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=b8c199249a08a9de141807b9fa294990}{%
+           family={Tendulkar},
+           familyi={T\bibinitperiod},
+           given={S.\bibnamedelimi P.},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5c2b9abab747726b4252f76b24e24788}{%
+           family={Bassa},
+           familyi={B\bibinitperiod},
+           given={C.\bibnamedelimi G.},
+           giveni={C\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0323014fa9b6415930d8c0456255ca2f}{%
+           family={Demorest},
+           familyi={D\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{56375706e064d07f1a4e60e94c192270}
+      \strng{fullhash}{27451e508b7b279ce629b736e3c2fa20}
+      \strng{fullhashraw}{27451e508b7b279ce629b736e3c2fa20}
+      \strng{bibnamehash}{56375706e064d07f1a4e60e94c192270}
+      \strng{authorbibnamehash}{56375706e064d07f1a4e60e94c192270}
+      \strng{authornamehash}{56375706e064d07f1a4e60e94c192270}
+      \strng{authorfullhash}{27451e508b7b279ce629b736e3c2fa20}
+      \strng{authorfullhashraw}{27451e508b7b279ce629b736e3c2fa20}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{number}{7635}
+      \field{title}{A Direct Localization of a Fast Radio Burst and Its Host}
+      \field{volume}{541}
+      \field{year}{2017}
+      \true{nocite}
+      \field{pages}{58\bibrangedash 61}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1038/nature20797
+      \endverb
+    \endentry
+    \entry{Marcote2017}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{un=0,uniquepart=base,hash=876abac61644f08a5607376f82b98de1}{%
+           family={Marcote},
+           familyi={M\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d917f6ef8e5862f457c84af7252098a9}{%
+           family={Paragi},
+           familyi={P\bibinitperiod},
+           given={Z.},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=47acc75e6f673f64c986129fa131bf2d}{%
+           family={Hessels},
+           familyi={H\bibinitperiod},
+           given={J.\bibnamedelimi W.\bibnamedelimi T.},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=da9882281f3a30efe7c4072fa222fe69}{%
+           family={Keimpema},
+           familyi={K\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=906ea21735ee6fc976c1c35582961067}{%
+           family={Langevelde},
+           familyi={L\bibinitperiod},
+           given={H.\bibnamedelimi J.},
+           giveni={H\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0,
+           prefix={van},
+           prefixi={v\bibinitperiod},
+           prefixun=0}}%
+        {{un=0,uniquepart=base,hash=cae9da35ae12a6cbd407d07b86b4e18c}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5c2b9abab747726b4252f76b24e24788}{%
+           family={Bassa},
+           familyi={B\bibinitperiod},
+           given={C.\bibnamedelimi G.},
+           giveni={C\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=34569b4d68abcfd8cb8b3b9a15de269a}{%
+           family={Bogdanov},
+           familyi={B\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=983e94f1f29f9f3906a278f06aa5f4f1}{%
+           family={Bower},
+           familyi={B\bibinitperiod},
+           given={G.\bibnamedelimi C.},
+           giveni={G\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fef3845190e471483d26054d38fe56f6}{%
+           family={Burke-Spolaor},
+           familyi={B\bibinithyphendelim S\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1ad06db6e10bee72dd664f5dccbc8929}
+      \strng{fullhash}{57e0357f92df491fcabc163e12669bbd}
+      \strng{fullhashraw}{57e0357f92df491fcabc163e12669bbd}
+      \strng{bibnamehash}{1ad06db6e10bee72dd664f5dccbc8929}
+      \strng{authorbibnamehash}{1ad06db6e10bee72dd664f5dccbc8929}
+      \strng{authornamehash}{1ad06db6e10bee72dd664f5dccbc8929}
+      \strng{authorfullhash}{57e0357f92df491fcabc163e12669bbd}
+      \strng{authorfullhashraw}{57e0357f92df491fcabc163e12669bbd}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astrophysical Journal Letters}
+      \field{number}{2}
+      \field{title}{The Repeating Fast Radio Burst FRB 121102 as Seen on Milliarcsecond Angular Scales}
+      \field{volume}{834}
+      \field{year}{2017}
+      \true{nocite}
+      \field{pages}{L8}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3847/2041-8213/834/2/L8
+      \endverb
+    \endentry
+    \entry{Michilli2018}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{un=0,uniquepart=base,hash=203892fc8323433114ba9b702f837296}{%
+           family={Michilli},
+           familyi={M\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7e598dad0cb155175ca5c57345834ea2}{%
+           family={Seymour},
+           familyi={S\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=47acc75e6f673f64c986129fa131bf2d}{%
+           family={Hessels},
+           familyi={H\bibinitperiod},
+           given={J.\bibnamedelimi W.\bibnamedelimi T.},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=925b31f8aeabb8469dfc0dbdac0c408d}{%
+           family={Spitler},
+           familyi={S\bibinitperiod},
+           given={L.\bibnamedelimi G.},
+           giveni={L\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b917e2d34cb306f3a312fd70b2e7efa0}{%
+           family={Gajjar},
+           familyi={G\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6a1e929978e76c46bda3edd70a25d81d}{%
+           family={Archibald},
+           familyi={A\bibinitperiod},
+           given={A.\bibnamedelimi M.},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=983e94f1f29f9f3906a278f06aa5f4f1}{%
+           family={Bower},
+           familyi={B\bibinitperiod},
+           given={G.\bibnamedelimi C.},
+           giveni={G\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=69636b5f582dddc21efa3a5f503faa71}{%
+           family={Chatterjee},
+           familyi={C\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=4d9999dc349f301b37f10c00bcb252d9}{%
+           family={Cordes},
+           familyi={C\bibinitperiod},
+           given={J.\bibnamedelimi M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=c53a744e0a9016b06724da2df055c606}{%
+           family={Gourdji},
+           familyi={G\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{44bac2c34eac8997f031145f85ea62df}
+      \strng{fullhash}{d9d787fea50969a6f85d20fe2a13de47}
+      \strng{fullhashraw}{d9d787fea50969a6f85d20fe2a13de47}
+      \strng{bibnamehash}{44bac2c34eac8997f031145f85ea62df}
+      \strng{authorbibnamehash}{44bac2c34eac8997f031145f85ea62df}
+      \strng{authornamehash}{44bac2c34eac8997f031145f85ea62df}
+      \strng{authorfullhash}{d9d787fea50969a6f85d20fe2a13de47}
+      \strng{authorfullhashraw}{d9d787fea50969a6f85d20fe2a13de47}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{title}{An Extreme Magneto-Ionic Environment Associated with the Fast Radio Burst Source FRB 121102}
+      \field{volume}{553}
+      \field{year}{2018}
+      \true{nocite}
+      \field{pages}{182\bibrangedash 185}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1038/nature25149
+      \endverb
+    \endentry
+    \entry{Gajjar2018}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{un=0,uniquepart=base,hash=b917e2d34cb306f3a312fd70b2e7efa0}{%
+           family={Gajjar},
+           familyi={G\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=565764dc1800d265afa80e72b55e3394}{%
+           family={Siemion},
+           familyi={S\bibinitperiod},
+           given={A.\bibnamedelimi P.\bibnamedelimi V.},
+           giveni={A\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=30f9d3f6008cb31471d373ecbc1004be}{%
+           family={Price},
+           familyi={P\bibinitperiod},
+           given={D.\bibnamedelimi C.},
+           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=26f6211ffee094ff16f65a1cf69dda42}{%
+           family={Law},
+           familyi={L\bibinitperiod},
+           given={C.\bibnamedelimi J.},
+           giveni={C\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=203892fc8323433114ba9b702f837296}{%
+           family={Michilli},
+           familyi={M\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=47acc75e6f673f64c986129fa131bf2d}{%
+           family={Hessels},
+           familyi={H\bibinitperiod},
+           given={J.\bibnamedelimi W.\bibnamedelimi T.},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=69636b5f582dddc21efa3a5f503faa71}{%
+           family={Chatterjee},
+           familyi={C\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=6a1e929978e76c46bda3edd70a25d81d}{%
+           family={Archibald},
+           familyi={A\bibinitperiod},
+           given={A.\bibnamedelimi M.},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=983e94f1f29f9f3906a278f06aa5f4f1}{%
+           family={Bower},
+           familyi={B\bibinitperiod},
+           given={G.\bibnamedelimi C.},
+           giveni={G\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=703ec82b23ee69054e6eef83836c730d}{%
+           family={Brinkman},
+           familyi={B\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{31ed2212ffa96eb38e77f84c5a1f0f42}
+      \strng{fullhash}{dec692d0b2d4732ce82d121c90b5b858}
+      \strng{fullhashraw}{dec692d0b2d4732ce82d121c90b5b858}
+      \strng{bibnamehash}{31ed2212ffa96eb38e77f84c5a1f0f42}
+      \strng{authorbibnamehash}{31ed2212ffa96eb38e77f84c5a1f0f42}
+      \strng{authornamehash}{31ed2212ffa96eb38e77f84c5a1f0f42}
+      \strng{authorfullhash}{dec692d0b2d4732ce82d121c90b5b858}
+      \strng{authorfullhashraw}{dec692d0b2d4732ce82d121c90b5b858}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astrophysical Journal}
+      \field{number}{1}
+      \field{title}{Highest-Frequency Detection of FRB 121102 at 4--8 GHz Using the Breakthrough Listen Digital Backend at the Green Bank Telescope}
+      \field{volume}{863}
+      \field{year}{2018}
+      \true{nocite}
+      \field{pages}{2}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3847/1538-4357/aad005
+      \endverb
+    \endentry
+    \entry{Shannon2018}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{un=0,uniquepart=base,hash=0f008567724ecff0e663d2fdd197e333}{%
+           family={Shannon},
+           familyi={S\bibinitperiod},
+           given={R.\bibnamedelimi M.},
+           giveni={R\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=562861376024ac373649331790dcc2fd}{%
+           family={Macquart},
+           familyi={M\bibinitperiod},
+           given={J.-P.},
+           giveni={J\bibinithyphendelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=35d4c6237d09f485f58c0446541d584f}{%
+           family={Bannister},
+           familyi={B\bibinitperiod},
+           given={K.\bibnamedelimi W.},
+           giveni={K\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eb8c368e6f9b6ad9dd19a308ddf15f2d}{%
+           family={Ekers},
+           familyi={E\bibinitperiod},
+           given={R.\bibnamedelimi D.},
+           giveni={R\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2b2605a87ac923f20b3bf937d2ae5779}{%
+           family={James},
+           familyi={J\bibinitperiod},
+           given={C.\bibnamedelimi W.},
+           giveni={C\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9db0c8d26241c849b99de8aa0c79a12b}{%
+           family={Os{ł}owski},
+           familyi={O\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb6aa9c4664587daa411e8ec503ebe29}{%
+           family={Qiu},
+           familyi={Q\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7269436a5391c8deb93fcaa6bb18dca2}{%
+           family={Sammons},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=591ca94615b5f354bf48d49858a45d39}{%
+           family={Hotan},
+           familyi={H\bibinitperiod},
+           given={A.\bibnamedelimi W.},
+           giveni={A\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=316de68aa3a507a74de2303b47f393b3}{%
+           family={Voronkov},
+           familyi={V\bibinitperiod},
+           given={M.\bibnamedelimi A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7b25f4bccaa29ce6f1efb3b4afcb9999}
+      \strng{fullhash}{c078722c7a118cb158bf802cabda0e62}
+      \strng{fullhashraw}{c078722c7a118cb158bf802cabda0e62}
+      \strng{bibnamehash}{7b25f4bccaa29ce6f1efb3b4afcb9999}
+      \strng{authorbibnamehash}{7b25f4bccaa29ce6f1efb3b4afcb9999}
+      \strng{authornamehash}{7b25f4bccaa29ce6f1efb3b4afcb9999}
+      \strng{authorfullhash}{c078722c7a118cb158bf802cabda0e62}
+      \strng{authorfullhashraw}{c078722c7a118cb158bf802cabda0e62}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{title}{The Dispersion--Brightness Relation for Fast Radio Bursts from a Wide-Field Survey}
+      \field{volume}{562}
+      \field{year}{2018}
+      \true{nocite}
+      \field{pages}{386\bibrangedash 390}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1038/s41586-018-0588-y
+      \endverb
+    \endentry
+    \entry{CHIME2018}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{ul=3}{%
+        {{un=0,uniquepart=base,hash=131ac2eaa30680fe265772954caff8f3}{%
+           family={{CHIME/FRB Collaboration}},
+           familyi={C\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=ec127a5f6702732ebce6d8d4563b144f}{%
+           family={Amiri},
+           familyi={A\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=56a8f632e014c81ec55e098380615dc0}{%
+           family={Bandura},
+           familyi={B\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=1,uniquepart=given,hash=cf1346a2643ebcba5e5b7732195cfb21}{%
+           family={Berger},
+           familyi={B\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=1}}%
+        {{un=2,uniquepart=given,hash=9da862499abe540bdfbba39dc3c85488}{%
+           family={Bhardwaj},
+           familyi={B\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=cd619b177b6915a19a06fafac94a96f8}{%
+           family={Boyce},
+           familyi={B\bibinitperiod},
+           given={M.\bibnamedelimi M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3148e09a76929e98eace2c15f8d8e5a1}{%
+           family={Boyle},
+           familyi={B\bibinitperiod},
+           given={P.\bibnamedelimi J.},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bea4069f21be56ddeda6bc9935bd46a9}{%
+           family={Brar},
+           familyi={B\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1fe9ef699bef07c06e2c7ee118d55e56}{%
+           family={Burhanpurkar},
+           familyi={B\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7507e2af75bc8995a33449d02f47d9a9}{%
+           family={Chawla},
+           familyi={C\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{cfa466a118b17637b30fd3e0db86675b}
+      \strng{fullhash}{502d670a68888af3e4225ee832328d7c}
+      \strng{fullhashraw}{502d670a68888af3e4225ee832328d7c}
+      \strng{bibnamehash}{cfa466a118b17637b30fd3e0db86675b}
+      \strng{authorbibnamehash}{cfa466a118b17637b30fd3e0db86675b}
+      \strng{authornamehash}{cfa466a118b17637b30fd3e0db86675b}
+      \strng{authorfullhash}{502d670a68888af3e4225ee832328d7c}
+      \strng{authorfullhashraw}{502d670a68888af3e4225ee832328d7c}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astrophysical Journal}
+      \field{number}{1}
+      \field{title}{The CHIME Fast Radio Burst Project: System Overview}
+      \field{volume}{863}
+      \field{year}{2018}
+      \true{nocite}
+      \field{pages}{48}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3847/1538-4357/aad188
+      \endverb
+    \endentry
+    \entry{CHIME2021}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{ul=3}{%
+        {{un=0,uniquepart=base,hash=131ac2eaa30680fe265772954caff8f3}{%
+           family={{CHIME/FRB Collaboration}},
+           familyi={C\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=ec127a5f6702732ebce6d8d4563b144f}{%
+           family={Amiri},
+           familyi={A\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a7df6a7dbd72963cc04b83aa3bb0ffad}{%
+           family={Andersen},
+           familyi={A\bibinitperiod},
+           given={B.\bibnamedelimi C.},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=56a8f632e014c81ec55e098380615dc0}{%
+           family={Bandura},
+           familyi={B\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=1,uniquepart=given,hash=8f23d1e458061338a4b3850c212d4de2}{%
+           family={Berger},
+           familyi={B\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=1}}%
+        {{un=2,uniquepart=given,hash=9da862499abe540bdfbba39dc3c85488}{%
+           family={Bhardwaj},
+           familyi={B\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=cd619b177b6915a19a06fafac94a96f8}{%
+           family={Boyce},
+           familyi={B\bibinitperiod},
+           given={M.\bibnamedelimi M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3148e09a76929e98eace2c15f8d8e5a1}{%
+           family={Boyle},
+           familyi={B\bibinitperiod},
+           given={P.\bibnamedelimi J.},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bea4069f21be56ddeda6bc9935bd46a9}{%
+           family={Brar},
+           familyi={B\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=65746ee78a2c5d0390ba8a303c774935}{%
+           family={Breitman},
+           familyi={B\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{552df2e9a6ba874cb6bd1582a518f42b}
+      \strng{fullhash}{1ab72f71c6f1c1741838b0f0b61c3920}
+      \strng{fullhashraw}{1ab72f71c6f1c1741838b0f0b61c3920}
+      \strng{bibnamehash}{552df2e9a6ba874cb6bd1582a518f42b}
+      \strng{authorbibnamehash}{552df2e9a6ba874cb6bd1582a518f42b}
+      \strng{authornamehash}{552df2e9a6ba874cb6bd1582a518f42b}
+      \strng{authorfullhash}{1ab72f71c6f1c1741838b0f0b61c3920}
+      \strng{authorfullhashraw}{1ab72f71c6f1c1741838b0f0b61c3920}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astrophysical Journal Supplement Series}
+      \field{number}{2}
+      \field{title}{The First CHIME/FRB Fast Radio Burst Catalog}
+      \field{volume}{257}
+      \field{year}{2021}
+      \true{nocite}
+      \field{pages}{59}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3847/1538-4365/ac33ab
+      \endverb
+    \endentry
+    \entry{CHIME2026}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=131ac2eaa30680fe265772954caff8f3}{%
+           family={{CHIME/FRB Collaboration}},
+           familyi={C\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=5711fab481a1456fd89ef4b6c4fd289e}{%
+           family={Abbott},
+           familyi={A\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a7df6a7dbd72963cc04b83aa3bb0ffad}{%
+           family={Andersen},
+           familyi={A\bibinitperiod},
+           given={B.\bibnamedelimi C.},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bc997173d3df868738dd8129294d0220}
+      \strng{fullhash}{bc997173d3df868738dd8129294d0220}
+      \strng{fullhashraw}{bc997173d3df868738dd8129294d0220}
+      \strng{bibnamehash}{bc997173d3df868738dd8129294d0220}
+      \strng{authorbibnamehash}{bc997173d3df868738dd8129294d0220}
+      \strng{authornamehash}{bc997173d3df868738dd8129294d0220}
+      \strng{authorfullhash}{bc997173d3df868738dd8129294d0220}
+      \strng{authorfullhashraw}{bc997173d3df868738dd8129294d0220}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astrophysical Journal Supplement Series}
+      \field{title}{The Second CHIME/FRB Catalog}
+      \field{volume}{283}
+      \field{year}{2026}
+      \true{nocite}
+      \field{pages}{34}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3847/1538-4365/ae3828
+      \endverb
+    \endentry
+    \entry{Cordes2019}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=2,uniquepart=given,hash=88a545db2f03ac6761861927241318ac}{%
+           family={Cordes},
+           familyi={C\bibinitperiod},
+           given={James\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=9fbe0cdd23f1c838d6e4514207937708}{%
+           family={Chatterjee},
+           familyi={C\bibinitperiod},
+           given={Shami},
+           giveni={S\bibinitperiod},
+           givenun=2}}%
+      }
+      \strng{namehash}{dbbc22b5c6679177d8fd971eee939858}
+      \strng{fullhash}{dbbc22b5c6679177d8fd971eee939858}
+      \strng{fullhashraw}{dbbc22b5c6679177d8fd971eee939858}
+      \strng{bibnamehash}{dbbc22b5c6679177d8fd971eee939858}
+      \strng{authorbibnamehash}{dbbc22b5c6679177d8fd971eee939858}
+      \strng{authornamehash}{dbbc22b5c6679177d8fd971eee939858}
+      \strng{authorfullhash}{dbbc22b5c6679177d8fd971eee939858}
+      \strng{authorfullhashraw}{dbbc22b5c6679177d8fd971eee939858}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Astronomy and Astrophysics}
+      \field{title}{Fast Radio Bursts: An Extragalactic Enigma}
+      \field{volume}{57}
+      \field{year}{2019}
+      \true{nocite}
+      \field{pages}{417\bibrangedash 465}
+      \range{pages}{49}
+      \verb{doi}
+      \verb 10.1146/annurev-astro-091918-104501
+      \endverb
+    \endentry
+    \entry{Petroff2019}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=2,uniquepart=given,hash=1bc3af5da6507fa42c3f1ec8a292b3ca}{%
+           family={Petroff},
+           familyi={P\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=47acc75e6f673f64c986129fa131bf2d}{%
+           family={Hessels},
+           familyi={H\bibinitperiod},
+           given={J.\bibnamedelimi W.\bibnamedelimi T.},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=859a8fc5c728f68c05d89179c322831a}{%
+           family={Lorimer},
+           familyi={L\bibinitperiod},
+           given={D.\bibnamedelimi R.},
+           giveni={D\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{339dce7ccbdfbb3796c73cd72b00538f}
+      \strng{fullhash}{339dce7ccbdfbb3796c73cd72b00538f}
+      \strng{fullhashraw}{339dce7ccbdfbb3796c73cd72b00538f}
+      \strng{bibnamehash}{339dce7ccbdfbb3796c73cd72b00538f}
+      \strng{authorbibnamehash}{339dce7ccbdfbb3796c73cd72b00538f}
+      \strng{authornamehash}{339dce7ccbdfbb3796c73cd72b00538f}
+      \strng{authorfullhash}{339dce7ccbdfbb3796c73cd72b00538f}
+      \strng{authorfullhashraw}{339dce7ccbdfbb3796c73cd72b00538f}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astronomy and Astrophysics Review}
+      \field{number}{1}
+      \field{title}{Fast Radio Bursts}
+      \field{volume}{27}
+      \field{year}{2019}
+      \true{nocite}
+      \field{pages}{4}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/s00159-019-0116-6
+      \endverb
+    \endentry
+    \entry{Petroff2022}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=2,uniquepart=given,hash=1bc3af5da6507fa42c3f1ec8a292b3ca}{%
+           family={Petroff},
+           familyi={P\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=47acc75e6f673f64c986129fa131bf2d}{%
+           family={Hessels},
+           familyi={H\bibinitperiod},
+           given={J.\bibnamedelimi W.\bibnamedelimi T.},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=859a8fc5c728f68c05d89179c322831a}{%
+           family={Lorimer},
+           familyi={L\bibinitperiod},
+           given={D.\bibnamedelimi R.},
+           giveni={D\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{339dce7ccbdfbb3796c73cd72b00538f}
+      \strng{fullhash}{339dce7ccbdfbb3796c73cd72b00538f}
+      \strng{fullhashraw}{339dce7ccbdfbb3796c73cd72b00538f}
+      \strng{bibnamehash}{339dce7ccbdfbb3796c73cd72b00538f}
+      \strng{authorbibnamehash}{339dce7ccbdfbb3796c73cd72b00538f}
+      \strng{authornamehash}{339dce7ccbdfbb3796c73cd72b00538f}
+      \strng{authorfullhash}{339dce7ccbdfbb3796c73cd72b00538f}
+      \strng{authorfullhashraw}{339dce7ccbdfbb3796c73cd72b00538f}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astronomy and Astrophysics Review}
+      \field{title}{Fast Radio Bursts at the Dawn of the 2020s}
+      \field{volume}{30}
+      \field{year}{2022}
+      \true{nocite}
+      \field{pages}{2}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1007/s00159-022-00139-w
+      \endverb
+    \endentry
+    \entry{Pietka2015}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=ca549121562e64de0b41ff87dc2d8ce7}{%
+           family={Pietka},
+           familyi={P\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=25e75bf0504a8f06d3c567f0b9d1f4fb}{%
+           family={Fender},
+           familyi={F\bibinitperiod},
+           given={R.\bibnamedelimi P.},
+           giveni={R\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=0a72d1e20d355f2de1e922a8087cbfde}{%
+           family={Keane},
+           familyi={K\bibinitperiod},
+           given={E.\bibnamedelimi F.},
+           giveni={E\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=2}}%
+      }
+      \strng{namehash}{0ebf93f23863bdf8eb5aec191e0f7987}
+      \strng{fullhash}{0ebf93f23863bdf8eb5aec191e0f7987}
+      \strng{fullhashraw}{0ebf93f23863bdf8eb5aec191e0f7987}
+      \strng{bibnamehash}{0ebf93f23863bdf8eb5aec191e0f7987}
+      \strng{authorbibnamehash}{0ebf93f23863bdf8eb5aec191e0f7987}
+      \strng{authornamehash}{0ebf93f23863bdf8eb5aec191e0f7987}
+      \strng{authorfullhash}{0ebf93f23863bdf8eb5aec191e0f7987}
+      \strng{authorfullhashraw}{0ebf93f23863bdf8eb5aec191e0f7987}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Monthly Notices of the Royal Astronomical Society}
+      \field{number}{4}
+      \field{title}{The Variability Time-Scales and Brightness Temperatures of Radio Flares from Stars to Supermassive Black Holes}
+      \field{volume}{446}
+      \field{year}{2015}
+      \true{nocite}
+      \field{pages}{3687\bibrangedash 3696}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1093/mnras/stu2335
+      \endverb
+    \endentry
+    \entry{Keane2018}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=2,uniquepart=given,hash=2fdb53a72f9b6318fb96c9a33d87c97e}{%
+           family={Keane},
+           familyi={K\bibinitperiod},
+           given={Evan\bibnamedelima F.},
+           giveni={E\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=2}}%
+      }
+      \strng{namehash}{2fdb53a72f9b6318fb96c9a33d87c97e}
+      \strng{fullhash}{2fdb53a72f9b6318fb96c9a33d87c97e}
+      \strng{fullhashraw}{2fdb53a72f9b6318fb96c9a33d87c97e}
+      \strng{bibnamehash}{2fdb53a72f9b6318fb96c9a33d87c97e}
+      \strng{authorbibnamehash}{2fdb53a72f9b6318fb96c9a33d87c97e}
+      \strng{authornamehash}{2fdb53a72f9b6318fb96c9a33d87c97e}
+      \strng{authorfullhash}{2fdb53a72f9b6318fb96c9a33d87c97e}
+      \strng{authorfullhashraw}{2fdb53a72f9b6318fb96c9a33d87c97e}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Astronomy}
+      \field{title}{The Future of Fast Radio Burst Science}
+      \field{volume}{2}
+      \field{year}{2018}
+      \true{nocite}
+      \field{pages}{865\bibrangedash 872}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1038/s41550-018-0603-0
+      \endverb
+    \endentry
+    \entry{Andersson2026}{article}{}{}
+      \name{author}{13}{}{%
+        {{un=0,uniquepart=base,hash=4b173268c41cc7fb58e95d6e5c83c953}{%
+           family={Andersson},
+           familyi={A\bibinitperiod},
+           given={Alex},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f1d9fe944778239704408023725447e}{%
+           family={Caleb},
+           familyi={C\bibinitperiod},
+           given={Manisha},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2ff7aa238a711c2a644df7c8ff48cfeb}{%
+           family={Callingham},
+           familyi={C\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d306db04e675508a4479ff5930f40d90}{%
+           family={Deller},
+           familyi={D\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6665e702b66d5e6a78e58e4d276f0dad}{%
+           family={Dobie},
+           familyi={D\bibinitperiod},
+           given={Dougal},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1742542cc1fc6d818ebffa807f10ed7d}{%
+           family={Hurley-Walker},
+           familyi={H\bibinithyphendelim W\bibinitperiod},
+           given={Natasha},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3c9afd67b6d37faa08f020e10985d944}{%
+           family={Marcote},
+           familyi={M\bibinitperiod},
+           given={Benito},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=951e8e70d0a1f3cde48de49fc9375aac}{%
+           family={Rajwade},
+           familyi={R\bibinitperiod},
+           given={Kaustubh},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c62ad421010b32555de83a13d855d03d}{%
+           family={Rowlinson},
+           familyi={R\bibinitperiod},
+           given={Antonia},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a3632586c4625689dfd411323e822edb}{%
+           family={Stappers},
+           familyi={S\bibinitperiod},
+           given={Benjamin},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d6a0955d20a8e7d3de927476e56ffacc}{%
+           family={Trudu},
+           familyi={T\bibinitperiod},
+           given={Matteo},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a10b34636ce7062e3cf58c3f1a7f3c00}{%
+           family={Vedantham},
+           familyi={V\bibinitperiod},
+           given={Harish},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=28d7313f91136b6a1a043e0516535c5f}{%
+           family={Weltman},
+           familyi={W\bibinitperiod},
+           given={Amanda},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1966142f714c0c0735e1b36abb2bef01}
+      \strng{fullhash}{93e94d57f026a8a03721cb5c81c13fe5}
+      \strng{fullhashraw}{93e94d57f026a8a03721cb5c81c13fe5}
+      \strng{bibnamehash}{1966142f714c0c0735e1b36abb2bef01}
+      \strng{authorbibnamehash}{1966142f714c0c0735e1b36abb2bef01}
+      \strng{authornamehash}{1966142f714c0c0735e1b36abb2bef01}
+      \strng{authorfullhash}{93e94d57f026a8a03721cb5c81c13fe5}
+      \strng{authorfullhashraw}{93e94d57f026a8a03721cb5c81c13fe5}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{arXiv e-prints (Advancing Astrophysics with the SKA -- II)}
+      \field{title}{Revisiting the Unknown Unknowns in Transient Astrophysics with the SKA Telescopes}
+      \field{year}{2026}
+      \true{nocite}
+      \verb{eprint}
+      \verb 2610.28347
+      \endverb
+    \endentry
+    \entry{Hotan2021ASKAP}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{un=0,uniquepart=base,hash=591ca94615b5f354bf48d49858a45d39}{%
+           family={Hotan},
+           familyi={H\bibinitperiod},
+           given={A.\bibnamedelimi W.},
+           giveni={A\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=39e739c67574f5a4143aabf332a3a8b7}{%
+           family={Bunton},
+           familyi={B\bibinitperiod},
+           given={J.\bibnamedelimi D.},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5abf90afd1bcd75f3dacc2dd6acab107}{%
+           family={Chippendale},
+           familyi={C\bibinitperiod},
+           given={A.\bibnamedelimi P.},
+           giveni={A\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a6eab709a2f685d94db6850131e3b8bd}{%
+           family={Whiting},
+           familyi={W\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3c73e8f9ffac5566b53d0c12bae8c3bf}{%
+           family={Tuthill},
+           familyi={T\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=031f79c3c55480a91f345272eaae3e23}{%
+           family={Moss},
+           familyi={M\bibinitperiod},
+           given={V.\bibnamedelimi A.},
+           giveni={V\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f160ab6f854ddd5c28b46abbd5e2f308}{%
+           family={McConnell},
+           familyi={M\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f78bab6ff1002f941a13d224f8f8a096}{%
+           family={Amy},
+           familyi={A\bibinitperiod},
+           given={S.\bibnamedelimi W.},
+           giveni={S\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b4563303a09d4ec741d4ec2f15d33aad}{%
+           family={Huynh},
+           familyi={H\bibinitperiod},
+           given={M.\bibnamedelimi T.},
+           giveni={M\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ece5ae658c485412ee611e2d0219a998}{%
+           family={Allison},
+           familyi={A\bibinitperiod},
+           given={J.\bibnamedelimi R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e080bf8110d44dc2038e300061a8bd4c}
+      \strng{fullhash}{526771d1079759aa56d1f6ff97390a45}
+      \strng{fullhashraw}{526771d1079759aa56d1f6ff97390a45}
+      \strng{bibnamehash}{e080bf8110d44dc2038e300061a8bd4c}
+      \strng{authorbibnamehash}{e080bf8110d44dc2038e300061a8bd4c}
+      \strng{authornamehash}{e080bf8110d44dc2038e300061a8bd4c}
+      \strng{authorfullhash}{526771d1079759aa56d1f6ff97390a45}
+      \strng{authorfullhashraw}{526771d1079759aa56d1f6ff97390a45}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Publications of the Astronomical Society of Australia}
+      \field{title}{Australian Square Kilometre Array Pathfinder: I. System Description}
+      \field{volume}{38}
+      \field{year}{2021}
+      \true{nocite}
+      \field{pages}{e009}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1017/pasa.2021.1
+      \endverb
+    \endentry
+    \entry{Law2024DSA}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{un=2,uniquepart=given,hash=26f6211ffee094ff16f65a1cf69dda42}{%
+           family={Law},
+           familyi={L\bibinitperiod},
+           given={C.\bibnamedelimi J.},
+           giveni={C\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=c6e24a16bcf28037a99a7fdaf9ba29a9}{%
+           family={Sharma},
+           familyi={S\bibinitperiod},
+           given={Kritti},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f12e5f18b0a1f44f0a7ea6ade185a1c}{%
+           family={Ravi},
+           familyi={R\bibinitperiod},
+           given={Vikram},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f2f850762ea7d71ba8f39cd3153ca1f1}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Ge},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=57668416e7aec965b087baf8b3f2667e}{%
+           family={Catha},
+           familyi={C\bibinitperiod},
+           given={Morgan},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=e478db859e7c491c9944e4ebc802a7ea}{%
+           family={Connor},
+           familyi={C\bibinitperiod},
+           given={Liam},
+           giveni={L\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=537abdf3d2e52a71734b951148cff8e9}{%
+           family={Faber},
+           familyi={F\bibinitperiod},
+           given={Jakob\bibnamedelima T.},
+           giveni={J\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ad5d48aa7900f456be7b5b2441e4565c}{%
+           family={Hallinan},
+           familyi={H\bibinitperiod},
+           given={Gregg},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ef73477ba92f8d4a14d78c5a128114fc}{%
+           family={Harnach},
+           familyi={H\bibinitperiod},
+           given={Charlie},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f549ed33b7428544fddae99d133dcee}{%
+           family={Hellbourg},
+           familyi={H\bibinitperiod},
+           given={Greg},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{566398915551117168bd987b4c1df827}
+      \strng{fullhash}{783778ca63374b9afd49fc35386edb34}
+      \strng{fullhashraw}{783778ca63374b9afd49fc35386edb34}
+      \strng{bibnamehash}{566398915551117168bd987b4c1df827}
+      \strng{authorbibnamehash}{566398915551117168bd987b4c1df827}
+      \strng{authornamehash}{566398915551117168bd987b4c1df827}
+      \strng{authorfullhash}{783778ca63374b9afd49fc35386edb34}
+      \strng{authorfullhashraw}{783778ca63374b9afd49fc35386edb34}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{The Astrophysical Journal}
+      \field{number}{1}
+      \field{title}{Deep Synoptic Array Science: First FRB and Host Galaxy Catalog}
+      \field{volume}{967}
+      \field{year}{2024}
+      \true{nocite}
+      \field{pages}{29}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3847/1538-4357/ad3736
+      \endverb
+      \verb{eprint}
+      \verb 2307.03344
+      \endverb
+    \endentry
+    \entry{Gupta2017uGMRT}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{un=0,uniquepart=base,hash=ae85f765c29b2b8d77d77f7b399b48f7}{%
+           family={Gupta},
+           familyi={G\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2bde9ae49b1c11d7fb81860b4a384bad}{%
+           family={Ajithkumar},
+           familyi={A\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6c2a14a0503e48e8b05ae2872cdcf7eb}{%
+           family={Kale},
+           familyi={K\bibinitperiod},
+           given={H.\bibnamedelimi S.},
+           giveni={H\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=16fdda61cc8b2112646603c9b452013d}{%
+           family={Nayak},
+           familyi={N\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0324c91a63431e2505ad3492c5a2bd59}{%
+           family={Sabhapathy},
+           familyi={S\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3e552204de7f09e159a314b3fb80fd12}{%
+           family={Sureshkumar},
+           familyi={S\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7d0515cd217fe21a6b967b25128704b9}{%
+           family={Swami},
+           familyi={S\bibinitperiod},
+           given={R.\bibnamedelimi V.},
+           giveni={R\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=74a750292877804fc7f79496c45e9826}{%
+           family={Chengalur},
+           familyi={C\bibinitperiod},
+           given={J.\bibnamedelimi N.},
+           giveni={J\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bb892ec56fbe49149493c518f217aee7}{%
+           family={Ghosh},
+           familyi={G\bibinitperiod},
+           given={S.\bibnamedelimi K.},
+           giveni={S\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7bf115612ea9ef6f5d7128e5798975f4}{%
+           family={Ishwara-Chandra},
+           familyi={I\bibinithyphendelim C\bibinitperiod},
+           given={C.\bibnamedelimi H.},
+           giveni={C\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{64cdeb5c48ca7dad30a05da51c384760}
+      \strng{fullhash}{bc037395fb88e3ddfafb0215496b7a02}
+      \strng{fullhashraw}{bc037395fb88e3ddfafb0215496b7a02}
+      \strng{bibnamehash}{64cdeb5c48ca7dad30a05da51c384760}
+      \strng{authorbibnamehash}{64cdeb5c48ca7dad30a05da51c384760}
+      \strng{authornamehash}{64cdeb5c48ca7dad30a05da51c384760}
+      \strng{authorfullhash}{bc037395fb88e3ddfafb0215496b7a02}
+      \strng{authorfullhashraw}{bc037395fb88e3ddfafb0215496b7a02}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Current Science}
+      \field{number}{4}
+      \field{title}{The Upgraded GMRT: Opening New Windows on the Radio Universe}
+      \field{volume}{113}
+      \field{year}{2017}
+      \true{nocite}
+      \field{pages}{707\bibrangedash 714}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.18520/cs/v113/i04/707-714
+      \endverb
+    \endentry
+    \entry{PastorMarazuela2021}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{un=0,uniquepart=base,hash=e547abb16369b00dcc01b35b2368bc35}{%
+           family={Pastor-Marazuela},
+           familyi={P\bibinithyphendelim M\bibinitperiod},
+           given={Inés},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=e478db859e7c491c9944e4ebc802a7ea}{%
+           family={Connor},
+           familyi={C\bibinitperiod},
+           given={Liam},
+           giveni={L\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=43ada3ed5d480330105fdedc34869f0b}{%
+           family={Leeuwen},
+           familyi={L\bibinitperiod},
+           given={Joeri},
+           giveni={J\bibinitperiod},
+           givenun=0,
+           prefix={van},
+           prefixi={v\bibinitperiod},
+           prefixun=0}}%
+        {{un=0,uniquepart=base,hash=8d5e2854a001ead5aae1d72dc04681f0}{%
+           family={Maan},
+           familyi={M\bibinitperiod},
+           given={Yogesh},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=acf0f79ea45ac195ef974f57e2abaaab}{%
+           family={Veen},
+           familyi={V\bibinitperiod},
+           given={Sander},
+           giveni={S\bibinitperiod},
+           givenun=0,
+           prefix={ter},
+           prefixi={t\bibinitperiod},
+           prefixun=0}}%
+        {{un=0,uniquepart=base,hash=2ffdd794df670267a93b2f9df2cba765}{%
+           family={Bilous},
+           familyi={B\bibinitperiod},
+           given={Anna},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=74ec0ffd95fbad2bd5c527ef95c20c30}{%
+           family={Oostrum},
+           familyi={O\bibinitperiod},
+           given={Leon},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=fa880a1cad93c44a4d048dd636ba1055}{%
+           family={Petroff},
+           familyi={P\bibinitperiod},
+           given={Emily},
+           giveni={E\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=5d99df5ad652ae387d86b8c892fa3470}{%
+           family={Straal},
+           familyi={S\bibinitperiod},
+           given={Samayra},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3d5d800de253343cb3842bca1340e7d8}{%
+           family={Vohl},
+           familyi={V\bibinitperiod},
+           given={Dany},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{cec35e9ca9d44f2e3eee16033cc7058d}
+      \strng{fullhash}{f6e2c9af3622b62bf90dd8c2b1a95177}
+      \strng{fullhashraw}{f6e2c9af3622b62bf90dd8c2b1a95177}
+      \strng{bibnamehash}{cec35e9ca9d44f2e3eee16033cc7058d}
+      \strng{authorbibnamehash}{cec35e9ca9d44f2e3eee16033cc7058d}
+      \strng{authornamehash}{cec35e9ca9d44f2e3eee16033cc7058d}
+      \strng{authorfullhash}{f6e2c9af3622b62bf90dd8c2b1a95177}
+      \strng{authorfullhashraw}{f6e2c9af3622b62bf90dd8c2b1a95177}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{title}{Chromatic Periodic Activity Down to 120 MHz in a Fast Radio Burst}
+      \field{volume}{596}
+      \field{year}{2021}
+      \true{nocite}
+      \field{pages}{505\bibrangedash 508}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1038/s41586-021-03724-8
+      \endverb
+    \endentry
+    \entry{Bethapudi2023}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=3eb6759fed5b0322fdbc31817bd70a60}{%
+           family={Bethapudi},
+           familyi={B\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=925b31f8aeabb8469dfc0dbdac0c408d}{%
+           family={Spitler},
+           familyi={S\bibinitperiod},
+           given={L.\bibnamedelimi G.},
+           giveni={L\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8a00376438dbd91f82136be326f7053c}{%
+           family={Main},
+           familyi={M\bibinitperiod},
+           given={R.\bibnamedelimi A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2dc31b83d1b9254d9386301a9e56b6b2}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={D.\bibnamedelimi Z.},
+           giveni={D\bibinitperiod\bibinitdelim Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2d27c7555a8f428eacc58c7d2a41a5ab}{%
+           family={Wharton},
+           familyi={W\bibinitperiod},
+           given={R.\bibnamedelimi S.},
+           giveni={R\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{dbf4e57c625778057226c1d08281c1aa}
+      \strng{fullhash}{e9524e0083752d351be701ae56df9061}
+      \strng{fullhashraw}{e9524e0083752d351be701ae56df9061}
+      \strng{bibnamehash}{dbf4e57c625778057226c1d08281c1aa}
+      \strng{authorbibnamehash}{dbf4e57c625778057226c1d08281c1aa}
+      \strng{authornamehash}{dbf4e57c625778057226c1d08281c1aa}
+      \strng{authorfullhash}{e9524e0083752d351be701ae56df9061}
+      \strng{authorfullhashraw}{e9524e0083752d351be701ae56df9061}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Monthly Notices of the Royal Astronomical Society}
+      \field{number}{3}
+      \field{title}{High Frequency Study of FRB 20180916B Using the 100-m Effelsberg Radio Telescope}
+      \field{volume}{524}
+      \field{year}{2023}
+      \true{nocite}
+      \field{pages}{3303\bibrangedash 3313}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1093/mnras/stad2009
+      \endverb
+    \endentry
+    \entry{Gibson1979}{inproceedings}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6a7d9102d8f63963541b88c04fa25b18}{%
+           family={Gibson},
+           familyi={G\bibinitperiod},
+           given={P.\bibnamedelimi J.},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6a7d9102d8f63963541b88c04fa25b18}
+      \strng{fullhash}{6a7d9102d8f63963541b88c04fa25b18}
+      \strng{fullhashraw}{6a7d9102d8f63963541b88c04fa25b18}
+      \strng{bibnamehash}{6a7d9102d8f63963541b88c04fa25b18}
+      \strng{authorbibnamehash}{6a7d9102d8f63963541b88c04fa25b18}
+      \strng{authornamehash}{6a7d9102d8f63963541b88c04fa25b18}
+      \strng{authorfullhash}{6a7d9102d8f63963541b88c04fa25b18}
+      \strng{authorfullhashraw}{6a7d9102d8f63963541b88c04fa25b18}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 9th European Microwave Conference}
+      \field{title}{The Vivaldi Aerial}
+      \field{year}{1979}
+      \true{nocite}
+      \field{pages}{101\bibrangedash 105}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1109/EUMA.1979.332681
+      \endverb
+    \endentry
+    \entry{Wang2010Coupling}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=1,uniquepart=given,hash=96fb575ca3e501d621aacb8925f7030e}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Min},
+           giveni={M\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=be7aad5c8ecd6ca93fdd3fc4d63505ae}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Wen},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fe09d26f4950ebf6ee1c8dc7a0244f3b}{%
+           family={Shen},
+           familyi={S\bibinitperiod},
+           given={Zhongxiang},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{72bcbca8d34dcb0061fc07122805cacb}
+      \strng{fullhash}{72bcbca8d34dcb0061fc07122805cacb}
+      \strng{fullhashraw}{72bcbca8d34dcb0061fc07122805cacb}
+      \strng{bibnamehash}{72bcbca8d34dcb0061fc07122805cacb}
+      \strng{authorbibnamehash}{72bcbca8d34dcb0061fc07122805cacb}
+      \strng{authornamehash}{72bcbca8d34dcb0061fc07122805cacb}
+      \strng{authorfullhash}{72bcbca8d34dcb0061fc07122805cacb}
+      \strng{authorfullhashraw}{72bcbca8d34dcb0061fc07122805cacb}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Antennas and Propagation}
+      \field{title}{Bandwidth Enhancement of Antenna Arrays Utilizing Mutual Coupling between Antenna Elements}
+      \field{volume}{2010}
+      \field{year}{2010}
+      \true{nocite}
+      \field{pages}{690713}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1155/2010/690713
+      \endverb
+    \endentry
+    \entry{Liu2017NEMO}{inproceedings}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=28dcf77c455b7bee7b41d166d220da13}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Lei},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=53ee122bee530220f2e4b12e73df944e}{%
+           family={Grainge},
+           familyi={G\bibinitperiod},
+           given={Keith},
+           giveni={K\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=3ae008a0f7982fcf3989cb84552dfdbc}{%
+           family={Navarrini},
+           familyi={N\bibinitperiod},
+           given={Alessandro},
+           giveni={A\bibinitperiod},
+           givenun=2}}%
+      }
+      \strng{namehash}{ec985a6672b1b170c23827c7428549c3}
+      \strng{fullhash}{ec985a6672b1b170c23827c7428549c3}
+      \strng{fullhashraw}{ec985a6672b1b170c23827c7428549c3}
+      \strng{bibnamehash}{ec985a6672b1b170c23827c7428549c3}
+      \strng{authorbibnamehash}{ec985a6672b1b170c23827c7428549c3}
+      \strng{authornamehash}{ec985a6672b1b170c23827c7428549c3}
+      \strng{authorfullhash}{ec985a6672b1b170c23827c7428549c3}
+      \strng{authorfullhashraw}{ec985a6672b1b170c23827c7428549c3}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2017 IEEE MTT-S International Conference on Numerical Electromagnetic and Multiphysics Modeling and Optimization (NEMO)}
+      \field{title}{Analysis of Vivaldi Array Antenna for Phased Array Feeds Application}
+      \field{year}{2017}
+      \true{nocite}
+      \field{pages}{233\bibrangedash 235}
+      \range{pages}{3}
+      \verb{doi}
+      \verb 10.1109/NEMO.2017.7964244
+      \endverb
+    \endentry
+    \entry{Navarrini2018PHAROS2}{inproceedings}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{5}{}{%
+        {{un=2,uniquepart=given,hash=078447074c8fd845da8c838d954420c4}{%
+           family={Navarrini},
+           familyi={N\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=3e100e27a757bcbd596841c6ad50b127}{%
+           family={Nesti},
+           familyi={N\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b00c61d41709c7efad6acfd91eb7f50e}{%
+           family={Pisanu},
+           familyi={P\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5d16bf6033b4e68ae4fc92e09e9c15b0}{%
+           family={Melis},
+           familyi={M\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=60cf2fa7cfefda50093fe18781252265}{%
+           family={Grainge},
+           familyi={G\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=2}}%
+      }
+      \strng{namehash}{de2265197faf2b6ff270bd9975b4f94d}
+      \strng{fullhash}{e43d1beef59a01d97721ae11b3da975a}
+      \strng{fullhashraw}{e43d1beef59a01d97721ae11b3da975a}
+      \strng{bibnamehash}{de2265197faf2b6ff270bd9975b4f94d}
+      \strng{authorbibnamehash}{de2265197faf2b6ff270bd9975b4f94d}
+      \strng{authornamehash}{de2265197faf2b6ff270bd9975b4f94d}
+      \strng{authorfullhash}{e43d1beef59a01d97721ae11b3da975a}
+      \strng{authorfullhashraw}{e43d1beef59a01d97721ae11b3da975a}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2018 2nd URSI Atlantic Radio Science Meeting (AT-RASC)}
+      \field{title}{Design of PHAROS2 Phased Array Feed}
+      \field{year}{2018}
+      \true{nocite}
+      \verb{doi}
+      \verb 10.23919/ursi-at-rasc.2018.8471305
+      \endverb
+    \endentry
+    \entry{McCulloch2023}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=ee5c170b0abe3bc1ee238169a4dc45f5}{%
+           family={McCulloch},
+           familyi={M\bibinitperiod},
+           given={Mark\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=07ac781e1755a4dd100e0f308f265246}{%
+           family={D'Cruze},
+           familyi={D\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=53ee122bee530220f2e4b12e73df944e}{%
+           family={Grainge},
+           familyi={G\bibinitperiod},
+           given={Keith},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f353e10d6eef98d495f4165d587a6d9}{%
+           family={Keith},
+           familyi={K\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e1e9c13be53821d7081de7dc2f71604c}{%
+           family={Melhuish},
+           familyi={M\bibinitperiod},
+           given={Simon},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{64db11c56f64ecb575d0c66d01ee59d6}
+      \strng{fullhash}{86da2d36fa59a8665ecb812e91bc174c}
+      \strng{fullhashraw}{86da2d36fa59a8665ecb812e91bc174c}
+      \strng{bibnamehash}{64db11c56f64ecb575d0c66d01ee59d6}
+      \strng{authorbibnamehash}{64db11c56f64ecb575d0c66d01ee59d6}
+      \strng{authornamehash}{64db11c56f64ecb575d0c66d01ee59d6}
+      \strng{authorfullhash}{86da2d36fa59a8665ecb812e91bc174c}
+      \strng{authorfullhashraw}{86da2d36fa59a8665ecb812e91bc174c}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{RAS Techniques and Instruments}
+      \field{number}{1}
+      \field{title}{An S-Band Cryogenic Phased Array Feed for Radio Astronomy}
+      \field{volume}{2}
+      \field{year}{2023}
+      \true{nocite}
+      \field{pages}{432\bibrangedash 440}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1093/rasti/rzad025
+      \endverb
+    \endentry
+    \entry{Maxia2025SRT}{article}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=fc0c1fc715dd4f8d59769d9dc251517d}{%
+           family={Maxia},
+           familyi={M\bibinitperiod},
+           given={Paolo},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5a10fa8877f9273b2fa1232d1d7fed36}{%
+           family={Casula},
+           familyi={C\bibinitperiod},
+           given={Giovanni\bibnamedelima Andrea},
+           giveni={G\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3ae008a0f7982fcf3989cb84552dfdbc}{%
+           family={Navarrini},
+           familyi={N\bibinitperiod},
+           given={Alessandro},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aed0e2202679a568bb5c7f0eebda5331}{%
+           family={Pisanu},
+           familyi={P\bibinitperiod},
+           given={Tonino},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b5b2a1b1257e3771b627ed9a653f82c4}{%
+           family={Valente},
+           familyi={V\bibinitperiod},
+           given={Giuseppe},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b5367aa3f70b5cd310b5e4bedd053424}{%
+           family={Muntoni},
+           familyi={M\bibinitperiod},
+           given={Giacomo},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a5a23074fca9873a3a554bbf3642eed9}{%
+           family={Montisci},
+           familyi={M\bibinitperiod},
+           given={Giorgio},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{fe38a85cd00fb46b6d4f1dd4ca97bc86}
+      \strng{fullhash}{7c3c888b810f7798da6157fd6b98e34c}
+      \strng{fullhashraw}{7c3c888b810f7798da6157fd6b98e34c}
+      \strng{bibnamehash}{fe38a85cd00fb46b6d4f1dd4ca97bc86}
+      \strng{authorbibnamehash}{fe38a85cd00fb46b6d4f1dd4ca97bc86}
+      \strng{authornamehash}{fe38a85cd00fb46b6d4f1dd4ca97bc86}
+      \strng{authorfullhash}{7c3c888b810f7798da6157fd6b98e34c}
+      \strng{authorfullhashraw}{7c3c888b810f7798da6157fd6b98e34c}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Electronics}
+      \field{note}{Preprint: doi:10.20944/preprints202412.2292.v1}
+      \field{number}{4}
+      \field{title}{Design of the New Dual-Polarized Broadband Phased Array Feed Antenna for the Sardinia Radio Telescope}
+      \field{volume}{14}
+      \field{year}{2025}
+      \true{nocite}
+      \field{pages}{807}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/electronics14040807
+      \endverb
+    \endentry
+    \entry{Warnick2010}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=2c83fccb0e9df1ec338cae8c842a485c}{%
+           family={Warnick},
+           familyi={W\bibinitperiod},
+           given={Karl\bibnamedelima F.},
+           giveni={K\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=11cb1548a4a29a4091a7c4e48679444d}{%
+           family={Ivashina},
+           familyi={I\bibinitperiod},
+           given={Marianna\bibnamedelima V.},
+           giveni={M\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0c51e1330dbfa7203d072121e00de592}{%
+           family={Maaskant},
+           familyi={M\bibinitperiod},
+           given={Rob},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=31bfa9e531441181e65458a3567a929c}{%
+           family={Woestenburg},
+           familyi={W\bibinitperiod},
+           given={Bert},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{26f1f2ff0d985ae7a691512e19b6695f}
+      \strng{fullhash}{31c2f9e01d9e08c160f47eb775fa8b13}
+      \strng{fullhashraw}{31c2f9e01d9e08c160f47eb775fa8b13}
+      \strng{bibnamehash}{26f1f2ff0d985ae7a691512e19b6695f}
+      \strng{authorbibnamehash}{26f1f2ff0d985ae7a691512e19b6695f}
+      \strng{authornamehash}{26f1f2ff0d985ae7a691512e19b6695f}
+      \strng{authorfullhash}{31c2f9e01d9e08c160f47eb775fa8b13}
+      \strng{authorfullhashraw}{31c2f9e01d9e08c160f47eb775fa8b13}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Antennas and Propagation}
+      \field{number}{6}
+      \field{title}{Unified Definitions of Efficiencies and System Noise Temperature for Receiving Arrays}
+      \field{volume}{58}
+      \field{year}{2010}
+      \true{nocite}
+      \field{pages}{2121\bibrangedash 2125}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1109/TAP.2010.2046860
+      \endverb
+    \endentry
+    \entry{BhardwajGARUDAMemo}{unpublished}{}{}
+      \name{author}{1}{}{%
+        {{un=2,uniquepart=given,hash=7cdeb96388e3b21fa6282669581cd465}{%
+           family={Bhardwaj},
+           familyi={B\bibinitperiod},
+           given={Mohit},
+           giveni={M\bibinitperiod},
+           givenun=2}}%
+      }
+      \strng{namehash}{7cdeb96388e3b21fa6282669581cd465}
+      \strng{fullhash}{7cdeb96388e3b21fa6282669581cd465}
+      \strng{fullhashraw}{7cdeb96388e3b21fa6282669581cd465}
+      \strng{bibnamehash}{7cdeb96388e3b21fa6282669581cd465}
+      \strng{authorbibnamehash}{7cdeb96388e3b21fa6282669581cd465}
+      \strng{authornamehash}{7cdeb96388e3b21fa6282669581cd465}
+      \strng{authorfullhash}{7cdeb96388e3b21fa6282669581cd465}
+      \strng{authorfullhashraw}{7cdeb96388e3b21fa6282669581cd465}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Internal GARUDA Design Study Memorandum, IIT Kanpur}
+      \field{title}{Design Study for a GHz Wide-Field Antenna Array for Detecting Bright Fast Radio Transients}
+      \field{year}{2025}
+      \true{nocite}
+    \endentry
+    \entry{MargalitMetzger2018}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=8064fdbbcc8b867a93d63662f7960de6}{%
+           family={Margalit},
+           familyi={M\bibinitperiod},
+           given={Ben},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=de23138ef5e9dda30cd87ea32947c061}{%
+           family={Metzger},
+           familyi={M\bibinitperiod},
+           given={Brian\bibnamedelima D.},
+           giveni={B\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5b1c675ba3f1046ed4c9f891623c50df}
+      \strng{fullhash}{5b1c675ba3f1046ed4c9f891623c50df}
+      \strng{fullhashraw}{5b1c675ba3f1046ed4c9f891623c50df}
+      \strng{bibnamehash}{5b1c675ba3f1046ed4c9f891623c50df}
+      \strng{authorbibnamehash}{5b1c675ba3f1046ed4c9f891623c50df}
+      \strng{authornamehash}{5b1c675ba3f1046ed4c9f891623c50df}
+      \strng{authorfullhash}{5b1c675ba3f1046ed4c9f891623c50df}
+      \strng{authorfullhashraw}{5b1c675ba3f1046ed4c9f891623c50df}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astrophysical Journal Letters}
+      \field{number}{1}
+      \field{title}{A Concordance Picture of FRB 121102 as a Flaring Magnetar Embedded in a Magnetized Ion--Electron Wind Nebula}
+      \field{volume}{868}
+      \field{year}{2018}
+      \true{nocite}
+      \field{pages}{L4}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3847/2041-8213/aaedad
+      \endverb
+    \endentry
+    \entry{Yang2020}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=2,uniquepart=given,hash=3ab8e0d327d297bc4cf43b35aaf60baf}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Yuan-Pei},
+           giveni={Y\bibinithyphendelim P\bibinitperiod},
+           givenun=2}}%
+        {{un=1,uniquepart=given,hash=11d66aa36bc0329a8bb4952ff14ed3c5}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Qiao-Chu},
+           giveni={Q\bibinithyphendelim C\bibinitperiod},
+           givenun=1}}%
+        {{un=2,uniquepart=given,hash=44d73e639c535123777db68e270b754e}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Bing},
+           giveni={B\bibinitperiod},
+           givenun=2}}%
+      }
+      \strng{namehash}{2f35b62d7ed002943db24557a5cd82fe}
+      \strng{fullhash}{2f35b62d7ed002943db24557a5cd82fe}
+      \strng{fullhashraw}{2f35b62d7ed002943db24557a5cd82fe}
+      \strng{bibnamehash}{2f35b62d7ed002943db24557a5cd82fe}
+      \strng{authorbibnamehash}{2f35b62d7ed002943db24557a5cd82fe}
+      \strng{authornamehash}{2f35b62d7ed002943db24557a5cd82fe}
+      \strng{authorfullhash}{2f35b62d7ed002943db24557a5cd82fe}
+      \strng{authorfullhashraw}{2f35b62d7ed002943db24557a5cd82fe}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astrophysical Journal}
+      \field{title}{On the Relation between Rotation Measure and Persistent Radio Emission of Fast Radio Bursts}
+      \field{volume}{895}
+      \field{year}{2020}
+      \true{nocite}
+      \field{pages}{7}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3847/1538-4357/ab88ab
+      \endverb
+    \endentry
+    \entry{Resmi2021}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=f64f2cdfcdd4775257d425a5f9b0cb39}{%
+           family={Resmi},
+           familyi={R\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d1f7019ee2867c51f2afc2172dc28d59}{%
+           family={Vink},
+           familyi={V\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7bf115612ea9ef6f5d7128e5798975f4}{%
+           family={Ishwara-Chandra},
+           familyi={I\bibinithyphendelim C\bibinitperiod},
+           given={C.\bibnamedelimi H.},
+           giveni={C\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d4e6a661b880e8d9f2d4894c136f25bd}
+      \strng{fullhash}{d4e6a661b880e8d9f2d4894c136f25bd}
+      \strng{fullhashraw}{d4e6a661b880e8d9f2d4894c136f25bd}
+      \strng{bibnamehash}{d4e6a661b880e8d9f2d4894c136f25bd}
+      \strng{authorbibnamehash}{d4e6a661b880e8d9f2d4894c136f25bd}
+      \strng{authornamehash}{d4e6a661b880e8d9f2d4894c136f25bd}
+      \strng{authorfullhash}{d4e6a661b880e8d9f2d4894c136f25bd}
+      \strng{authorfullhashraw}{d4e6a661b880e8d9f2d4894c136f25bd}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Astronomy \& Astrophysics}
+      \field{title}{Low-Frequency Radio Observations of the Persistent Source Associated with FRB 121102}
+      \field{volume}{655}
+      \field{year}{2021}
+      \true{nocite}
+      \field{pages}{A102}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1051/0004-6361/202039771
+      \endverb
+    \endentry
+    \entry{Niu2022}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{un=0,uniquepart=base,hash=93460d828a12ee82990d40ca73888e86}{%
+           family={Niu},
+           familyi={N\bibinitperiod},
+           given={C.-H.},
+           giveni={C\bibinithyphendelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3b175a270ab3a4221a8a692ce3412265}{%
+           family={Aggarwal},
+           familyi={A\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=71978c4b5986a507ef6d356436f8b574}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=30ff3ef4a89e0c6777f480da5386b053}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={X.},
+           giveni={X\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=69636b5f582dddc21efa3a5f503faa71}{%
+           family={Chatterjee},
+           familyi={C\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=3ceef38b6ab33cd051780d9430136683}{%
+           family={Tsai},
+           familyi={T\bibinitperiod},
+           given={C.-W.},
+           giveni={C\bibinithyphendelim W\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=7bb130920924a4b530cdfe30437c8d8b}{%
+           family={Yu},
+           familyi={Y\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=26f6211ffee094ff16f65a1cf69dda42}{%
+           family={Law},
+           familyi={L\bibinitperiod},
+           given={C.\bibnamedelimi J.},
+           giveni={C\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=fef3845190e471483d26054d38fe56f6}{%
+           family={Burke-Spolaor},
+           familyi={B\bibinithyphendelim S\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=4d9999dc349f301b37f10c00bcb252d9}{%
+           family={Cordes},
+           familyi={C\bibinitperiod},
+           given={J.\bibnamedelimi M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=2}}%
+      }
+      \strng{namehash}{4f119cba7ea6b49e7003cd53ceef7cf3}
+      \strng{fullhash}{b5da6d8d12987d9c257a8b9fb77c72c1}
+      \strng{fullhashraw}{b5da6d8d12987d9c257a8b9fb77c72c1}
+      \strng{bibnamehash}{4f119cba7ea6b49e7003cd53ceef7cf3}
+      \strng{authorbibnamehash}{4f119cba7ea6b49e7003cd53ceef7cf3}
+      \strng{authornamehash}{4f119cba7ea6b49e7003cd53ceef7cf3}
+      \strng{authorfullhash}{b5da6d8d12987d9c257a8b9fb77c72c1}
+      \strng{authorfullhashraw}{b5da6d8d12987d9c257a8b9fb77c72c1}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{title}{A Repeating Fast Radio Burst Associated with a Persistent Radio Source}
+      \field{volume}{606}
+      \field{year}{2022}
+      \true{nocite}
+      \field{pages}{873\bibrangedash 877}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1038/s41586-022-04755-5
+      \endverb
+    \endentry
+    \entry{SridharMetzger2022}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=368e61832448e0f88186fa223bdbd656}{%
+           family={Sridhar},
+           familyi={S\bibinitperiod},
+           given={Navin},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=de23138ef5e9dda30cd87ea32947c061}{%
+           family={Metzger},
+           familyi={M\bibinitperiod},
+           given={Brian\bibnamedelima D.},
+           giveni={B\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ae0024aa94312c519bd27c4f376e8c02}
+      \strng{fullhash}{ae0024aa94312c519bd27c4f376e8c02}
+      \strng{fullhashraw}{ae0024aa94312c519bd27c4f376e8c02}
+      \strng{bibnamehash}{ae0024aa94312c519bd27c4f376e8c02}
+      \strng{authorbibnamehash}{ae0024aa94312c519bd27c4f376e8c02}
+      \strng{authornamehash}{ae0024aa94312c519bd27c4f376e8c02}
+      \strng{authorfullhash}{ae0024aa94312c519bd27c4f376e8c02}
+      \strng{authorfullhashraw}{ae0024aa94312c519bd27c4f376e8c02}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astrophysical Journal}
+      \field{number}{1}
+      \field{title}{Radio Nebulae from Hyperaccreting X-Ray Binaries as Common-Envelope Precursors and Persistent Counterparts of Fast Radio Bursts}
+      \field{volume}{937}
+      \field{year}{2022}
+      \true{nocite}
+      \field{pages}{5}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3847/1538-4357/ac8a4a
+      \endverb
+    \endentry
+    \entry{Feng2022}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{un=0,uniquepart=base,hash=66339becd00ca8f499be8fdb5316f7b0}{%
+           family={Feng},
+           familyi={F\bibinitperiod},
+           given={Yi},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=e16c2dbc9de83b1e4abe905d2b6d3045}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Di},
+           giveni={D\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=3ab8e0d327d297bc4cf43b35aaf60baf}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Yuan-Pei},
+           giveni={Y\bibinithyphendelim P\bibinitperiod},
+           givenun=2}}%
+        {{un=1,uniquepart=given,hash=9c3a219506df1bf60535803c7f7a7a67}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Yongkun},
+           giveni={Y\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=e65b2850f1e32d8047275ae54a6f6a2e}{%
+           family={Zhu},
+           familyi={Z\bibinitperiod},
+           given={Weiwei},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=44d73e639c535123777db68e270b754e}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Bing},
+           giveni={B\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=a205db9c436a2ef1be4fd90e48aeb0a7}{%
+           family={Lu},
+           familyi={L\bibinitperiod},
+           given={Wenbin},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=1,uniquepart=given,hash=f57aebc86497dbabb1c6d95647639a1a}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Pei},
+           giveni={P\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=a5048e6dd706c3bfa0ef6cb039c6d83d}{%
+           family={Dai},
+           familyi={D\bibinitperiod},
+           given={Shi},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2c4587ced5a47fab1ab8a72aca7b5f14}{%
+           family={Lynch},
+           familyi={L\bibinitperiod},
+           given={Ryan\bibnamedelima S.},
+           giveni={R\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{732f90cef34fab12eae8cab3afbc1dfc}
+      \strng{fullhash}{bd2897497f1009d5c8799457d9edc420}
+      \strng{fullhashraw}{bd2897497f1009d5c8799457d9edc420}
+      \strng{bibnamehash}{732f90cef34fab12eae8cab3afbc1dfc}
+      \strng{authorbibnamehash}{732f90cef34fab12eae8cab3afbc1dfc}
+      \strng{authornamehash}{732f90cef34fab12eae8cab3afbc1dfc}
+      \strng{authorfullhash}{bd2897497f1009d5c8799457d9edc420}
+      \strng{authorfullhashraw}{bd2897497f1009d5c8799457d9edc420}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Science}
+      \field{title}{Frequency-Dependent Polarization of Repeating Fast Radio Bursts---Implications for Their Origin}
+      \field{volume}{375}
+      \field{year}{2022}
+      \true{nocite}
+      \field{pages}{1266\bibrangedash 1270}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1126/science.abl7759
+      \endverb
+    \endentry
+    \entry{Bruni2024Nature}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{un=2,uniquepart=given,hash=15849bd694d6a509c8b751e196db3e04}{%
+           family={Bruni},
+           familyi={B\bibinitperiod},
+           given={Gabriele},
+           giveni={G\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=1ac6d12116cbf3c98ddc60d808b7845e}{%
+           family={Piro},
+           familyi={P\bibinitperiod},
+           given={Luigi},
+           giveni={L\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=3ab8e0d327d297bc4cf43b35aaf60baf}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Yuan-Pei},
+           giveni={Y\bibinithyphendelim P\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=248120e5af369df5d7705b9a486f2582}{%
+           family={Quai},
+           familyi={Q\bibinitperiod},
+           given={Salvatore},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=44d73e639c535123777db68e270b754e}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Bing},
+           giveni={B\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=8665282b377becf213d3c4196f28ac8b}{%
+           family={Palazzi},
+           familyi={P\bibinitperiod},
+           given={Eliana},
+           giveni={E\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=eb07b5d612b937a111d755b50bf82d65}{%
+           family={Nicastro},
+           familyi={N\bibinitperiod},
+           given={Luciano},
+           giveni={L\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=87fdc1ab39abed2a291d886f2f890cc3}{%
+           family={Feruglio},
+           familyi={F\bibinitperiod},
+           given={Chiara},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a9533e8ca93ced8b86c89a459fe5d75a}{%
+           family={Tripodi},
+           familyi={T\bibinitperiod},
+           given={Roberta},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9571b2b14f23c45ebda0321a8ac01394}{%
+           family={O'Connor},
+           familyi={O\bibinitperiod},
+           given={Brendan},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f318deef95e430609365632d253daf58}
+      \strng{fullhash}{4ea6092e8ccdbe04e2e30fac7fab24c9}
+      \strng{fullhashraw}{4ea6092e8ccdbe04e2e30fac7fab24c9}
+      \strng{bibnamehash}{f318deef95e430609365632d253daf58}
+      \strng{authorbibnamehash}{f318deef95e430609365632d253daf58}
+      \strng{authornamehash}{f318deef95e430609365632d253daf58}
+      \strng{authorfullhash}{4ea6092e8ccdbe04e2e30fac7fab24c9}
+      \strng{authorfullhashraw}{4ea6092e8ccdbe04e2e30fac7fab24c9}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{title}{A Nebular Origin for the Persistent Radio Emission of Fast Radio Bursts}
+      \field{volume}{632}
+      \field{year}{2024}
+      \true{nocite}
+      \field{pages}{1014\bibrangedash 1016}
+      \range{pages}{3}
+      \verb{doi}
+      \verb 10.1038/s41586-024-07782-6
+      \endverb
+    \endentry
+    \entry{Bruni2024FRB240114}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{9}{}{%
+        {{un=2,uniquepart=given,hash=81efc38787ff1f0623290c9170a572e8}{%
+           family={Bruni},
+           familyi={B\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=7927a5d4f6a0a855a3c4d69fd0f42fcd}{%
+           family={Piro},
+           familyi={P\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=f68416df88144894444182869d7afeb0}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Y.-P.},
+           giveni={Y\bibinithyphendelim P\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=0edd9332c6ebe3a978ee44b214bc4743}{%
+           family={Palazzi},
+           familyi={P\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=63f5db6bea26cef6a04277ceb88d48da}{%
+           family={Nicastro},
+           familyi={N\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=161a28db2496421f437aa4390748e14d}{%
+           family={Rossi},
+           familyi={R\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3e579b82d32132607a15f17e54b403ce}{%
+           family={Savaglio},
+           familyi={S\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5e62f43524164265297146ded9233528}{%
+           family={Maiorano},
+           familyi={M\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=14fd6c4762d5113df9a2a4c45d09c456}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=2}}%
+      }
+      \strng{namehash}{90436e96ac9185a864facfbc768483b9}
+      \strng{fullhash}{cb65024588fb26c9986315c20affe532}
+      \strng{fullhashraw}{cb65024588fb26c9986315c20affe532}
+      \strng{bibnamehash}{90436e96ac9185a864facfbc768483b9}
+      \strng{authorbibnamehash}{90436e96ac9185a864facfbc768483b9}
+      \strng{authornamehash}{90436e96ac9185a864facfbc768483b9}
+      \strng{authorfullhash}{cb65024588fb26c9986315c20affe532}
+      \strng{authorfullhashraw}{cb65024588fb26c9986315c20affe532}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Astronomy \& Astrophysics}
+      \field{title}{Discovery of a PRS Associated with FRB 20240114A}
+      \field{volume}{695}
+      \field{year}{2025}
+      \true{nocite}
+      \field{pages}{L12}
+      \range{pages}{1}
+      \verb{eprint}
+      \verb 2412.01478
+      \endverb
+    \endentry
+    \entry{Ibik2024}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=2b93c988d34367a1f0342595ef40caaf}{%
+           family={Ibik},
+           familyi={I\bibinitperiod},
+           given={A.\bibnamedelimi L.},
+           giveni={A\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ff239f71880c1663bd10c2490be42631}{%
+           family={Drout},
+           familyi={D\bibinitperiod},
+           given={M.\bibnamedelimi R.},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a8b381550a2202e7e8e1c9c6cd16a9e7}{%
+           family={Gaensler},
+           familyi={G\bibinitperiod},
+           given={B.\bibnamedelimi M.},
+           giveni={B\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=46053055774fcb3c1ac481cbf21f9669}{%
+           family={Scholtz},
+           familyi={S\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=9da862499abe540bdfbba39dc3c85488}{%
+           family={Bhardwaj},
+           familyi={B\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=2}}%
+      }
+      \strng{namehash}{0e3173b16a04f801d3ba5f2fcf5e3422}
+      \strng{fullhash}{2a032cd9a98faf9fc6583c954a32f305}
+      \strng{fullhashraw}{2a032cd9a98faf9fc6583c954a32f305}
+      \strng{bibnamehash}{0e3173b16a04f801d3ba5f2fcf5e3422}
+      \strng{authorbibnamehash}{0e3173b16a04f801d3ba5f2fcf5e3422}
+      \strng{authornamehash}{0e3173b16a04f801d3ba5f2fcf5e3422}
+      \strng{authorfullhash}{2a032cd9a98faf9fc6583c954a32f305}
+      \strng{authorfullhashraw}{2a032cd9a98faf9fc6583c954a32f305}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astrophysical Journal}
+      \field{title}{An Extreme Magneto-Ionic Environment and Candidate Persistent Radio Source Associated with FRB 20190417A}
+      \field{volume}{961}
+      \field{year}{2024}
+      \true{nocite}
+      \field{pages}{99}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3847/1538-4357/ad0893
+      \endverb
+    \endentry
+    \entry{Bhardwaj2025}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=2,uniquepart=given,hash=9da862499abe540bdfbba39dc3c85488}{%
+           family={Bhardwaj},
+           familyi={B\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=7b724f0da9cd7e20b049b71bd879796c}{%
+           family={Balasubramanian},
+           familyi={B\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fec5772118457c956f9548fd132fb846}{%
+           family={Kaushal},
+           familyi={K\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b8c199249a08a9de141807b9fa294990}{%
+           family={Tendulkar},
+           familyi={T\bibinitperiod},
+           given={S.\bibnamedelimi P.},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{61c20499734d9bc29e2cebd585bd74d5}
+      \strng{fullhash}{bcc8ede1c507dfb1aeaacd829c68c81d}
+      \strng{fullhashraw}{bcc8ede1c507dfb1aeaacd829c68c81d}
+      \strng{bibnamehash}{61c20499734d9bc29e2cebd585bd74d5}
+      \strng{authorbibnamehash}{61c20499734d9bc29e2cebd585bd74d5}
+      \strng{authornamehash}{61c20499734d9bc29e2cebd585bd74d5}
+      \strng{authorfullhash}{bcc8ede1c507dfb1aeaacd829c68c81d}
+      \strng{authorfullhashraw}{bcc8ede1c507dfb1aeaacd829c68c81d}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Publications of the Astronomical Society of the Pacific}
+      \field{title}{Long-Term L-Band Monitoring of the Persistent Radio Source of FRB 20121102A}
+      \field{volume}{137}
+      \field{year}{2025}
+      \true{nocite}
+      \field{pages}{084202}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1538-3873/adf7dc
+      \endverb
+    \endentry
+    \entry{Balasubramanian2025}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=7b724f0da9cd7e20b049b71bd879796c}{%
+           family={Balasubramanian},
+           familyi={B\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=9da862499abe540bdfbba39dc3c85488}{%
+           family={Bhardwaj},
+           familyi={B\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=b8c199249a08a9de141807b9fa294990}{%
+           family={Tendulkar},
+           familyi={T\bibinitperiod},
+           given={S.\bibnamedelimi P.},
+           giveni={S\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9314bb7cc4665d81a2cef3376a0bb1d4}
+      \strng{fullhash}{9314bb7cc4665d81a2cef3376a0bb1d4}
+      \strng{fullhashraw}{9314bb7cc4665d81a2cef3376a0bb1d4}
+      \strng{bibnamehash}{9314bb7cc4665d81a2cef3376a0bb1d4}
+      \strng{authorbibnamehash}{9314bb7cc4665d81a2cef3376a0bb1d4}
+      \strng{authornamehash}{9314bb7cc4665d81a2cef3376a0bb1d4}
+      \strng{authorfullhash}{9314bb7cc4665d81a2cef3376a0bb1d4}
+      \strng{authorfullhashraw}{9314bb7cc4665d81a2cef3376a0bb1d4}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astrophysical Journal}
+      \field{title}{Broadband Radio Study of the Persistent Radio Source of FRB 20190520B}
+      \field{volume}{995}
+      \field{year}{2025}
+      \true{nocite}
+      \field{pages}{51}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3847/1538-4357/ae1cc4
+      \endverb
+    \endentry
+    \entry{Moroianu2026}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=ea2d7ac8d64948fb354f3577aefa83a1}{%
+           family={Moroianu},
+           familyi={M\bibinitperiod},
+           given={A.\bibnamedelimi M.},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2b655539a3c3a8b6cf601be53fb63dbb}{%
+           family={Bhandari},
+           familyi={B\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ff239f71880c1663bd10c2490be42631}{%
+           family={Drout},
+           familyi={D\bibinitperiod},
+           given={M.\bibnamedelimi R.},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{707f28cca75311cecbc3e6a47abc883c}
+      \strng{fullhash}{707f28cca75311cecbc3e6a47abc883c}
+      \strng{fullhashraw}{707f28cca75311cecbc3e6a47abc883c}
+      \strng{bibnamehash}{707f28cca75311cecbc3e6a47abc883c}
+      \strng{authorbibnamehash}{707f28cca75311cecbc3e6a47abc883c}
+      \strng{authornamehash}{707f28cca75311cecbc3e6a47abc883c}
+      \strng{authorfullhash}{707f28cca75311cecbc3e6a47abc883c}
+      \strng{authorfullhashraw}{707f28cca75311cecbc3e6a47abc883c}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{The Astrophysical Journal Letters}
+      \field{title}{A Milliarcsecond Localization Associates FRB 20190417A with a Compact Persistent Radio Source and an Extreme Magneto-Ionic Environment}
+      \field{volume}{996}
+      \field{year}{2026}
+      \true{nocite}
+      \field{pages}{L16}
+      \range{pages}{1}
+      \verb{eprint}
+      \verb 2509.05174
+      \endverb
+    \endentry
+    \entry{Bruno2026}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=5d5db8ab73308e774b45f02a1fd294fe}{%
+           family={Bruno},
+           familyi={B\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a7b5fa64f81b7c5a77f96565ba6b2a4d}{%
+           family={Pelliciari},
+           familyi={P\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=77b3dd09192a43359e92862ec60dbc7b}{%
+           family={Bernardi},
+           familyi={B\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cbbb7297f385c177ec2d8835a365f620}{%
+           family={Pilia},
+           familyi={P\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=21b19f5fe16a506646b7ddbdf3bf51f7}{%
+           family={Beduzzi},
+           familyi={B\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6769c5ff74683ec10586181e1090f6ff}{%
+           family={Esposito},
+           familyi={E\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5d5882fd5a3f2199cc99ffcb9a271f2e}
+      \strng{fullhash}{90dbeadca57eac5a01ee30d256a452ba}
+      \strng{fullhashraw}{90dbeadca57eac5a01ee30d256a452ba}
+      \strng{bibnamehash}{5d5882fd5a3f2199cc99ffcb9a271f2e}
+      \strng{authorbibnamehash}{5d5882fd5a3f2199cc99ffcb9a271f2e}
+      \strng{authornamehash}{5d5882fd5a3f2199cc99ffcb9a271f2e}
+      \strng{authorfullhash}{90dbeadca57eac5a01ee30d256a452ba}
+      \strng{authorfullhashraw}{90dbeadca57eac5a01ee30d256a452ba}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{Astronomy \& Astrophysics}
+      \field{title}{The Spectrum of the Persistent Radio Source Associated with FRB 20190417A}
+      \field{volume}{709}
+      \field{year}{2026}
+      \true{nocite}
+      \field{pages}{L1}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1051/0004-6361/202660003
+      \endverb
+      \verb{eprint}
+      \verb 2604.12791
+      \endverb
+    \endentry
+    \entry{CowieFender2026}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f400a692f2d5fbb40096f1e63a4f6671}{%
+           family={Cowie},
+           familyi={C\bibinitperiod},
+           given={F.\bibnamedelimi J.},
+           giveni={F\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=25e75bf0504a8f06d3c567f0b9d1f4fb}{%
+           family={Fender},
+           familyi={F\bibinitperiod},
+           given={R.\bibnamedelimi P.},
+           giveni={R\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c04dcc63cc3cfaa340e3506e81a56930}
+      \strng{fullhash}{c04dcc63cc3cfaa340e3506e81a56930}
+      \strng{fullhashraw}{c04dcc63cc3cfaa340e3506e81a56930}
+      \strng{bibnamehash}{c04dcc63cc3cfaa340e3506e81a56930}
+      \strng{authorbibnamehash}{c04dcc63cc3cfaa340e3506e81a56930}
+      \strng{authornamehash}{c04dcc63cc3cfaa340e3506e81a56930}
+      \strng{authorfullhash}{c04dcc63cc3cfaa340e3506e81a56930}
+      \strng{authorfullhashraw}{c04dcc63cc3cfaa340e3506e81a56930}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Monthly Notices of the Royal Astronomical Society}
+      \field{title}{Synchrotron Self-Absorption and Minimum-Energy Constraints on Compact Radio Sources}
+      \field{volume}{550}
+      \field{year}{2026}
+      \true{nocite}
+      \field{pages}{stag1113}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1093/mnras/stag1113
+      \endverb
+    \endentry
+    \entry{Kumar2026FRB190417}{unpublished}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=40faa1bc69980517511d12eb5ab3c8bb}{%
+           family={Kumar},
+           familyi={K\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=7cdeb96388e3b21fa6282669581cd465}{%
+           family={Bhardwaj},
+           familyi={B\bibinitperiod},
+           given={Mohit},
+           giveni={M\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=35c343ac0d901323dfe7d7cc95899a8b}{%
+           family={Kharat},
+           familyi={K\bibinitperiod},
+           given={Ashwin},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b07f500c2d346a94a8b43740f2b99821}
+      \strng{fullhash}{b07f500c2d346a94a8b43740f2b99821}
+      \strng{fullhashraw}{b07f500c2d346a94a8b43740f2b99821}
+      \strng{bibnamehash}{b07f500c2d346a94a8b43740f2b99821}
+      \strng{authorbibnamehash}{b07f500c2d346a94a8b43740f2b99821}
+      \strng{authornamehash}{b07f500c2d346a94a8b43740f2b99821}
+      \strng{authorfullhash}{b07f500c2d346a94a8b43740f2b99821}
+      \strng{authorfullhashraw}{b07f500c2d346a94a8b43740f2b99821}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Draft manuscript (26 December 2026), IIT Kanpur / RRI / NCRA-TIFR / WVU}
+      \field{title}{Probing the Origin of the Persistent Radio Source Associated with FRB 20190417A Using uGMRT}
+      \field{year}{2026}
+      \true{nocite}
+    \endentry
+    \entry{Rickett1990}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=cfafd26dd8bb6961a0c5d960342fbd13}{%
+           family={Rickett},
+           familyi={R\bibinitperiod},
+           given={B.\bibnamedelimi J.},
+           giveni={B\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{cfafd26dd8bb6961a0c5d960342fbd13}
+      \strng{fullhash}{cfafd26dd8bb6961a0c5d960342fbd13}
+      \strng{fullhashraw}{cfafd26dd8bb6961a0c5d960342fbd13}
+      \strng{bibnamehash}{cfafd26dd8bb6961a0c5d960342fbd13}
+      \strng{authorbibnamehash}{cfafd26dd8bb6961a0c5d960342fbd13}
+      \strng{authornamehash}{cfafd26dd8bb6961a0c5d960342fbd13}
+      \strng{authorfullhash}{cfafd26dd8bb6961a0c5d960342fbd13}
+      \strng{authorfullhashraw}{cfafd26dd8bb6961a0c5d960342fbd13}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Astronomy and Astrophysics}
+      \field{title}{Radio Propagation Through the Turbulent Interstellar Plasma}
+      \field{volume}{28}
+      \field{year}{1990}
+      \true{nocite}
+      \field{pages}{561\bibrangedash 605}
+      \range{pages}{45}
+      \verb{doi}
+      \verb 10.1146/annurev.aa.28.090190.003021
+      \endverb
+    \endentry
+    \entry{Walker1998}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e8f5c90edaf8933b2c35a024ae7ff170}{%
+           family={Walker},
+           familyi={W\bibinitperiod},
+           given={M.\bibnamedelimi A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e8f5c90edaf8933b2c35a024ae7ff170}
+      \strng{fullhash}{e8f5c90edaf8933b2c35a024ae7ff170}
+      \strng{fullhashraw}{e8f5c90edaf8933b2c35a024ae7ff170}
+      \strng{bibnamehash}{e8f5c90edaf8933b2c35a024ae7ff170}
+      \strng{authorbibnamehash}{e8f5c90edaf8933b2c35a024ae7ff170}
+      \strng{authornamehash}{e8f5c90edaf8933b2c35a024ae7ff170}
+      \strng{authorfullhash}{e8f5c90edaf8933b2c35a024ae7ff170}
+      \strng{authorfullhashraw}{e8f5c90edaf8933b2c35a024ae7ff170}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Monthly Notices of the Royal Astronomical Society}
+      \field{title}{Interstellar Scintillation of Compact Extragalactic Radio Sources}
+      \field{volume}{294}
+      \field{year}{1998}
+      \true{nocite}
+      \field{pages}{307\bibrangedash 311}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1046/j.1365-8711.1998.01238.x
+      \endverb
+    \endentry
+    \entry{CordesLazio2002}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=2,uniquepart=given,hash=4d9999dc349f301b37f10c00bcb252d9}{%
+           family={Cordes},
+           familyi={C\bibinitperiod},
+           given={J.\bibnamedelimi M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=169b7aa3ce9332e56dadbb21b4e58ce4}{%
+           family={Lazio},
+           familyi={L\bibinitperiod},
+           given={T.\bibnamedelimi J.\bibnamedelimi W.},
+           giveni={T\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bbfef20e1aaa7292dd9dd76302a127f8}
+      \strng{fullhash}{bbfef20e1aaa7292dd9dd76302a127f8}
+      \strng{fullhashraw}{bbfef20e1aaa7292dd9dd76302a127f8}
+      \strng{bibnamehash}{bbfef20e1aaa7292dd9dd76302a127f8}
+      \strng{authorbibnamehash}{bbfef20e1aaa7292dd9dd76302a127f8}
+      \strng{authornamehash}{bbfef20e1aaa7292dd9dd76302a127f8}
+      \strng{authorfullhash}{bbfef20e1aaa7292dd9dd76302a127f8}
+      \strng{authorfullhashraw}{bbfef20e1aaa7292dd9dd76302a127f8}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arXiv}
+      \field{journaltitle}{arXiv e-prints}
+      \field{title}{NE2001. I. A New Model for the Galactic Distribution of Free Electrons and Its Fluctuations}
+      \field{year}{2002}
+      \true{nocite}
+      \verb{eprint}
+      \verb astro-ph/0207156
+      \endverb
+    \endentry
+    \entry{Macquart2020}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{un=0,uniquepart=base,hash=562861376024ac373649331790dcc2fd}{%
+           family={Macquart},
+           familyi={M\bibinitperiod},
+           given={J.-P.},
+           giveni={J\bibinithyphendelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ad9eeaa2a4f039078eaf29f3802b92c8}{%
+           family={Prochaska},
+           familyi={P\bibinitperiod},
+           given={J.\bibnamedelimi X.},
+           giveni={J\bibinitperiod\bibinitdelim X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8e5a0a7faa38908e01203a2b252c6c70}{%
+           family={McQuinn},
+           familyi={M\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=35d4c6237d09f485f58c0446541d584f}{%
+           family={Bannister},
+           familyi={B\bibinitperiod},
+           given={K.\bibnamedelimi W.},
+           giveni={K\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2b655539a3c3a8b6cf601be53fb63dbb}{%
+           family={Bhandari},
+           familyi={B\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e4d5c3e72eb8a9b0f759190bd144c0e9}{%
+           family={Day},
+           familyi={D\bibinitperiod},
+           given={C.\bibnamedelimi K.},
+           giveni={C\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a1c4d3d04320ecd25e2fefb2f014f14c}{%
+           family={Deller},
+           familyi={D\bibinitperiod},
+           given={A.\bibnamedelimi T.},
+           giveni={A\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eb8c368e6f9b6ad9dd19a308ddf15f2d}{%
+           family={Ekers},
+           familyi={E\bibinitperiod},
+           given={R.\bibnamedelimi D.},
+           giveni={R\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2b2605a87ac923f20b3bf937d2ae5779}{%
+           family={James},
+           familyi={J\bibinitperiod},
+           given={C.\bibnamedelimi W.},
+           giveni={C\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=66d9cb641dea71da871f78b51a79979d}{%
+           family={Marnoch},
+           familyi={M\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7e6d9241519822baf79799747fa51e25}
+      \strng{fullhash}{d188283747fea54f31ee90384cfbc61f}
+      \strng{fullhashraw}{d188283747fea54f31ee90384cfbc61f}
+      \strng{bibnamehash}{7e6d9241519822baf79799747fa51e25}
+      \strng{authorbibnamehash}{7e6d9241519822baf79799747fa51e25}
+      \strng{authornamehash}{7e6d9241519822baf79799747fa51e25}
+      \strng{authorfullhash}{d188283747fea54f31ee90384cfbc61f}
+      \strng{authorfullhashraw}{d188283747fea54f31ee90384cfbc61f}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature}
+      \field{title}{A Census of Baryons in the Universe from Localized Fast Radio Bursts}
+      \field{volume}{581}
+      \field{year}{2020}
+      \true{nocite}
+      \field{pages}{391\bibrangedash 395}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1038/s41586-020-2300-2
+      \endverb
+    \endentry
+    \entry{Fonseca2020}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{un=0,uniquepart=base,hash=d76cad67f121c9792e9b504a68582a13}{%
+           family={Fonseca},
+           familyi={F\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a7df6a7dbd72963cc04b83aa3bb0ffad}{%
+           family={Andersen},
+           familyi={A\bibinitperiod},
+           given={B.\bibnamedelimi C.},
+           giveni={B\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=2,uniquepart=given,hash=9da862499abe540bdfbba39dc3c85488}{%
+           family={Bhardwaj},
+           familyi={B\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=2}}%
+        {{un=0,uniquepart=base,hash=7507e2af75bc8995a33449d02f47d9a9}{%
+           family={Chawla},
+           familyi={C\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6c994267fe09a602173b5a1bda34ff14}{%
+           family={Good},
+           familyi={G\bibinitperiod},
+           given={D.\bibnamedelimi C.},
+           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=971cd88e0a30fdd63f1710c871187f95}{%
+           family={Josephy},
+           familyi={J\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9edc92a46a53387fcf3db4b40e4bd7dd}{%
+           family={Kaspi},
+           familyi={K\bibinitperiod},
+           given={V.\bibnamedelimi M.},
+           giveni={V\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c00ab63b9ba1380674294af4aba54675}{%
+           family={Masui},
+           familyi={M\bibinitperiod},
+           given={K.\bibnamedelimi W.},
+           giveni={K\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7b702a769ef04a42b95160ec2e230e56}{%
+           family={Mckinven},
+           familyi={M\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=203892fc8323433114ba9b702f837296}{%
+           family={Michilli},
+           familyi={M\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{da4f96c2593c59ed5097d471cf0079ec}
+      \strng{fullhash}{9c1c2dfaf47c9bffb624ce6e6db2123b}
+      \strng{fullhashraw}{9c1c2dfaf47c9bffb624ce6e6db2123b}
+      \strng{bibnamehash}{da4f96c2593c59ed5097d471cf0079ec}
+      \strng{authorbibnamehash}{da4f96c2593c59ed5097d471cf0079ec}
+      \strng{authornamehash}{da4f96c2593c59ed5097d471cf0079ec}
+      \strng{authorfullhash}{9c1c2dfaf47c9bffb624ce6e6db2123b}
+      \strng{authorfullhashraw}{9c1c2dfaf47c9bffb624ce6e6db2123b}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astrophysical Journal Letters}
+      \field{title}{Nine New Repeating Fast Radio Burst Sources from CHIME/FRB}
+      \field{volume}{891}
+      \field{year}{2020}
+      \true{nocite}
+      \field{pages}{L6}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3847/2041-8213/ab7208
+      \endverb
+    \endentry
+    \entry{RybickiLightman1979}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a8b83f4134b8420d321b4347ac783e11}{%
+           family={Rybicki},
+           familyi={R\bibinitperiod},
+           given={George\bibnamedelima B.},
+           giveni={G\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6f630e08309226fb2a0dbdf8e0a6fdf7}{%
+           family={Lightman},
+           familyi={L\bibinitperiod},
+           given={Alan\bibnamedelima P.},
+           giveni={A\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Wiley-VCH}%
+      }
+      \strng{namehash}{5adc88be60a94c7021deb49fbe035855}
+      \strng{fullhash}{5adc88be60a94c7021deb49fbe035855}
+      \strng{fullhashraw}{5adc88be60a94c7021deb49fbe035855}
+      \strng{bibnamehash}{5adc88be60a94c7021deb49fbe035855}
+      \strng{authorbibnamehash}{5adc88be60a94c7021deb49fbe035855}
+      \strng{authornamehash}{5adc88be60a94c7021deb49fbe035855}
+      \strng{authorfullhash}{5adc88be60a94c7021deb49fbe035855}
+      \strng{authorfullhashraw}{5adc88be60a94c7021deb49fbe035855}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Radiative Processes in Astrophysics}
+      \field{year}{1979}
+      \true{nocite}
+    \endentry
+    \entry{CASA2022}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{10}{}{%
+        {{un=0,uniquepart=base,hash=d7bbe4093fa2480beadd5363f5a51b4c}{%
+           family={{CASA Team}},
+           familyi={C\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=22869604fb1c59ede0d86aaee0375f17}{%
+           family={Bean},
+           familyi={B\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b20b47a42b5cc6edc0f82c883dc87e8e}{%
+           family={Bhatnagar},
+           familyi={B\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=46ac3927eb4aabacb75d52918958dc94}{%
+           family={Castro},
+           familyi={C\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e92ef648b3b61fb64424fbf53dd29954}{%
+           family={Donovan\bibnamedelima Meyer},
+           familyi={D\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=46b9c7ebaa810d3b7c07ae346749b28b}{%
+           family={Emonts},
+           familyi={E\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b3820dfffe3fbb9b2757199936abe20b}{%
+           family={Garcia},
+           familyi={G\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ae53c6bfd60d06fdc718c1e3d2feb4c8}{%
+           family={Garwood},
+           familyi={G\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aa95ea2b5819f01a946048b0d5938e10}{%
+           family={Golap},
+           familyi={G\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2fc9c92c04bf17637f39241dae251e0d}{%
+           family={Gonzalez\bibnamedelima Villalba},
+           familyi={G\bibinitperiod\bibinitdelim V\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3ec98b97715fd4ddbf450ffecb520bb5}
+      \strng{fullhash}{59ed64aa277dbc73d695eb56aeeddc56}
+      \strng{fullhashraw}{59ed64aa277dbc73d695eb56aeeddc56}
+      \strng{bibnamehash}{3ec98b97715fd4ddbf450ffecb520bb5}
+      \strng{authorbibnamehash}{3ec98b97715fd4ddbf450ffecb520bb5}
+      \strng{authornamehash}{3ec98b97715fd4ddbf450ffecb520bb5}
+      \strng{authorfullhash}{59ed64aa277dbc73d695eb56aeeddc56}
+      \strng{authorfullhashraw}{59ed64aa277dbc73d695eb56aeeddc56}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Publications of the Astronomical Society of the Pacific}
+      \field{number}{1041}
+      \field{title}{CASA, the Common Astronomy Software Applications for Radio Astronomy}
+      \field{volume}{134}
+      \field{year}{2022}
+      \true{nocite}
+      \field{pages}{114501}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1538-3873/ac9642
+      \endverb
+    \endentry
+    \entry{ForemanMackey2013}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=297dd34bb5e0d14212907cc52b120315}{%
+           family={Foreman-Mackey},
+           familyi={F\bibinithyphendelim M\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a78b8e911ca3f3ee978a4dfb1e7c1c90}{%
+           family={Hogg},
+           familyi={H\bibinitperiod},
+           given={David\bibnamedelima W.},
+           giveni={D\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dbc20302a2076fc55584f8c8de575d05}{%
+           family={Lang},
+           familyi={L\bibinitperiod},
+           given={Dustin},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eb78632300dc5db908421b31e1bb6f0c}{%
+           family={Goodman},
+           familyi={G\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f29a0c9a5cb44c8e87cd2d854d458a22}
+      \strng{fullhash}{06867546eb33e87d8670e9dbf6671e05}
+      \strng{fullhashraw}{06867546eb33e87d8670e9dbf6671e05}
+      \strng{bibnamehash}{f29a0c9a5cb44c8e87cd2d854d458a22}
+      \strng{authorbibnamehash}{f29a0c9a5cb44c8e87cd2d854d458a22}
+      \strng{authornamehash}{f29a0c9a5cb44c8e87cd2d854d458a22}
+      \strng{authorfullhash}{06867546eb33e87d8670e9dbf6671e05}
+      \strng{authorfullhashraw}{06867546eb33e87d8670e9dbf6671e05}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Publications of the Astronomical Society of the Pacific}
+      \field{title}{emcee: The MCMC Hammer}
+      \field{volume}{125}
+      \field{year}{2013}
+      \true{nocite}
+      \field{pages}{306\bibrangedash 312}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1086/670067
+      \endverb
+    \endentry
+    \entry{Zhang2017}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=2,uniquepart=given,hash=44d73e639c535123777db68e270b754e}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Bing},
+           giveni={B\bibinitperiod},
+           givenun=2}}%
+      }
+      \strng{namehash}{44d73e639c535123777db68e270b754e}
+      \strng{fullhash}{44d73e639c535123777db68e270b754e}
+      \strng{fullhashraw}{44d73e639c535123777db68e270b754e}
+      \strng{bibnamehash}{44d73e639c535123777db68e270b754e}
+      \strng{authorbibnamehash}{44d73e639c535123777db68e270b754e}
+      \strng{authornamehash}{44d73e639c535123777db68e270b754e}
+      \strng{authorfullhash}{44d73e639c535123777db68e270b754e}
+      \strng{authorfullhashraw}{44d73e639c535123777db68e270b754e}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astrophysical Journal Letters}
+      \field{title}{A ``Cosmic Comb'' Model of Fast Radio Bursts}
+      \field{volume}{836}
+      \field{year}{2017}
+      \true{nocite}
+      \field{pages}{L32}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3847/2041-8213/aa5ded
+      \endverb
+    \endentry
+    \entry{Hester2008}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5e749224a85395c37bf16a1f02aa77d0}{%
+           family={Hester},
+           familyi={H\bibinitperiod},
+           given={J.\bibnamedelimi Jeff},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5e749224a85395c37bf16a1f02aa77d0}
+      \strng{fullhash}{5e749224a85395c37bf16a1f02aa77d0}
+      \strng{fullhashraw}{5e749224a85395c37bf16a1f02aa77d0}
+      \strng{bibnamehash}{5e749224a85395c37bf16a1f02aa77d0}
+      \strng{authorbibnamehash}{5e749224a85395c37bf16a1f02aa77d0}
+      \strng{authornamehash}{5e749224a85395c37bf16a1f02aa77d0}
+      \strng{authorfullhash}{5e749224a85395c37bf16a1f02aa77d0}
+      \strng{authorfullhashraw}{5e749224a85395c37bf16a1f02aa77d0}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Annual Review of Astronomy and Astrophysics}
+      \field{title}{The Crab Nebula: An Astrophysical Chimera}
+      \field{volume}{46}
+      \field{year}{2008}
+      \true{nocite}
+      \field{pages}{127\bibrangedash 155}
+      \range{pages}{29}
+      \verb{doi}
+      \verb 10.1146/annurev.astro.45.051806.110608
+      \endverb
+    \endentry
+    \entry{Granot2002}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=35405f082f9074a7ca9b5059a7aa565f}{%
+           family={Granot},
+           familyi={G\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cde50799635a4643d97e25b74916372d}{%
+           family={Sari},
+           familyi={S\bibinitperiod},
+           given={Re'em},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{dcd3271c03f771ea6c0e27db0d819f2c}
+      \strng{fullhash}{dcd3271c03f771ea6c0e27db0d819f2c}
+      \strng{fullhashraw}{dcd3271c03f771ea6c0e27db0d819f2c}
+      \strng{bibnamehash}{dcd3271c03f771ea6c0e27db0d819f2c}
+      \strng{authorbibnamehash}{dcd3271c03f771ea6c0e27db0d819f2c}
+      \strng{authornamehash}{dcd3271c03f771ea6c0e27db0d819f2c}
+      \strng{authorfullhash}{dcd3271c03f771ea6c0e27db0d819f2c}
+      \strng{authorfullhashraw}{dcd3271c03f771ea6c0e27db0d819f2c}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astrophysical Journal}
+      \field{title}{The Shape of Spectral Breaks in Gamma-Ray Burst Afterglows}
+      \field{volume}{568}
+      \field{year}{2002}
+      \true{nocite}
+      \field{pages}{820\bibrangedash 829}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1086/338966
+      \endverb
+    \endentry
+    \entry{Sawicki2012}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0aa7c9c18f868620b7d0246261f80072}{%
+           family={Sawicki},
+           familyi={S\bibinitperiod},
+           given={Marcin},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0aa7c9c18f868620b7d0246261f80072}
+      \strng{fullhash}{0aa7c9c18f868620b7d0246261f80072}
+      \strng{fullhashraw}{0aa7c9c18f868620b7d0246261f80072}
+      \strng{bibnamehash}{0aa7c9c18f868620b7d0246261f80072}
+      \strng{authorbibnamehash}{0aa7c9c18f868620b7d0246261f80072}
+      \strng{authornamehash}{0aa7c9c18f868620b7d0246261f80072}
+      \strng{authorfullhash}{0aa7c9c18f868620b7d0246261f80072}
+      \strng{authorfullhashraw}{0aa7c9c18f868620b7d0246261f80072}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Publications of the Astronomical Society of the Pacific}
+      \field{title}{SEDfit: Software for Spectral Energy Distribution Fitting with Upper Limits}
+      \field{volume}{124}
+      \field{year}{2012}
+      \true{nocite}
+      \field{pages}{1208\bibrangedash 1215}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1086/668636
+      \endverb
+    \endentry
+    \entry{Vaughan2003}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=07dcc3f7c86e9976b84a043abf58abc2}{%
+           family={Vaughan},
+           familyi={V\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fbd5b37857ee8049e4997717e427562c}{%
+           family={Edelson},
+           familyi={E\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=82888d07d46709167902026a06068a64}{%
+           family={Warwick},
+           familyi={W\bibinitperiod},
+           given={R.\bibnamedelimi S.},
+           giveni={R\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=384281d0bb6da7740f5e245f4c2003dd}{%
+           family={Uttley},
+           familyi={U\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{860ad877b8c50fa3d5c4d312f1f24bc7}
+      \strng{fullhash}{fe43b7a7588adf0df01e262de4ca4d41}
+      \strng{fullhashraw}{fe43b7a7588adf0df01e262de4ca4d41}
+      \strng{bibnamehash}{860ad877b8c50fa3d5c4d312f1f24bc7}
+      \strng{authorbibnamehash}{860ad877b8c50fa3d5c4d312f1f24bc7}
+      \strng{authornamehash}{860ad877b8c50fa3d5c4d312f1f24bc7}
+      \strng{authorfullhash}{fe43b7a7588adf0df01e262de4ca4d41}
+      \strng{authorfullhashraw}{fe43b7a7588adf0df01e262de4ca4d41}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Monthly Notices of the Royal Astronomical Society}
+      \field{title}{On Characterizing the Variability Properties of X-Ray Light Curves from Active Galaxies}
+      \field{volume}{345}
+      \field{year}{2003}
+      \true{nocite}
+      \field{pages}{1271\bibrangedash 1284}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1046/j.1365-2966.2003.07042.x
+      \endverb
+    \endentry
+    \entry{Zhang2023FRB190520}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{5}{}{%
+        {{un=2,uniquepart=given,hash=14965f6d4ea10e6654fac59edf0decb4}{%
+           family={Zhang},
+           familyi={Z\bibinitperiod},
+           given={Xian},
+           giveni={X\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=fada0baf5ca8a5aa03c26212ffcb55cc}{%
+           family={Yu},
+           familyi={Y\bibinitperiod},
+           given={Wenfei},
+           giveni={W\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=243055efdd43a7b35e660b814292c906}{%
+           family={Law},
+           familyi={L\bibinitperiod},
+           given={Casey\bibnamedelima J.},
+           giveni={C\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=e16c2dbc9de83b1e4abe905d2b6d3045}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Di},
+           giveni={D\bibinitperiod},
+           givenun=2}}%
+        {{un=2,uniquepart=given,hash=9fbe0cdd23f1c838d6e4514207937708}{%
+           family={Chatterjee},
+           familyi={C\bibinitperiod},
+           given={Shami},
+           giveni={S\bibinitperiod},
+           givenun=2}}%
+      }
+      \strng{namehash}{5037330c5ff70ecb3749f4ac466e1910}
+      \strng{fullhash}{1503ca450d45f81ce3573dcef28c1b59}
+      \strng{fullhashraw}{1503ca450d45f81ce3573dcef28c1b59}
+      \strng{bibnamehash}{5037330c5ff70ecb3749f4ac466e1910}
+      \strng{authorbibnamehash}{5037330c5ff70ecb3749f4ac466e1910}
+      \strng{authornamehash}{5037330c5ff70ecb3749f4ac466e1910}
+      \strng{authorfullhash}{1503ca450d45f81ce3573dcef28c1b59}
+      \strng{authorfullhashraw}{1503ca450d45f81ce3573dcef28c1b59}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Astrophysical Journal}
+      \field{number}{2}
+      \field{title}{Temporal and Spectral Properties of the Persistent Radio Source Associated with FRB 20190520B with the VLA}
+      \field{volume}{959}
+      \field{year}{2023}
+      \true{nocite}
+      \field{pages}{89}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3847/1538-4357/ad0545
+      \endverb
+    \endentry
+    \entry{NRAO_FRB_Anim}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a20221685f7afd6c0d1f7ee4513eaede}{%
+           family={{National Radio Astronomy Observatory (NRAO)}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{a20221685f7afd6c0d1f7ee4513eaede}
+      \strng{fullhash}{a20221685f7afd6c0d1f7ee4513eaede}
+      \strng{fullhashraw}{a20221685f7afd6c0d1f7ee4513eaede}
+      \strng{bibnamehash}{a20221685f7afd6c0d1f7ee4513eaede}
+      \strng{authorbibnamehash}{a20221685f7afd6c0d1f7ee4513eaede}
+      \strng{authornamehash}{a20221685f7afd6c0d1f7ee4513eaede}
+      \strng{authorfullhash}{a20221685f7afd6c0d1f7ee4513eaede}
+      \strng{authorfullhashraw}{a20221685f7afd6c0d1f7ee4513eaede}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Animation Illustrating the Random Appearance of Fast Radio Bursts on the Sky}
+      \field{year}{2018}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://www.youtube.com/watch?v=Bbv4b9be3ag
+      \endverb
+      \verb{url}
+      \verb https://www.youtube.com/watch?v=Bbv4b9be3ag
       \endverb
     \endentry
   \enddatalist
