@@ -28,10 +28,10 @@
 		
 		\begin{figure}
 			\centering
-			\includegraphics[
-			height=0.64\textheight,
+			\whitefigbox{\includegraphics[
+			height=0.6\textheight,
 			keepaspectratio
-			]{./images/motivation/single_dish.png}
+			]{./images/motivation/single_dish.png}}
 			
 			\caption{Single-dish radio telescope}
 			\vspace{-2mm}
@@ -548,91 +548,142 @@
 \end{frame}
 
 
-\begin{frame}{Transient Surveys: Frequency Versus Sky Coverage}
-	\centering
-	{\fontsize{7}{8.5}\selectfont\color{softfg}
-		Representative operating bands and nominal instantaneous FoV (not sensitivity limits)}
-	\vspace{1mm}
 
-	\begin{tikzpicture}
-		\begin{axis}[
-			width=0.92\linewidth,
-			height=5.0cm,
-			xmin=0.2,xmax=8.5,
-			ymin=10,ymax=50000,
-			ymode=log,
-			xtick={0.4,1,2,3,4,5,6,7,8},
-			xticklabels={0.4,1,2,3,4,5,6,7,8},
-			ytick={100,1000,10000},
-			yminorticks=false,
-			grid=major,
-			grid style={draw=cardborder,line width=0.35pt},
-			axis line style={draw=softfg},
-			tick style={draw=softfg},
-			tick label style={font=\fontsize{6.3}{7.2}\selectfont,text=softfg},
-			label style={font=\fontsize{6.8}{8}\selectfont,text=softfg},
-			xlabel={Frequency (GHz)},
-			ylabel={Nominal instantaneous FoV (deg$^2$)},
-			clip=false
-		]
-			\path[fill=draculayellow,opacity=0.12]
-				(axis cs:3,10) rectangle (axis cs:8,50000);
-			\node[anchor=south,font=\fontsize{6.1}{7}\selectfont\bfseries,
-				text=draculayellow] at (axis cs:5.5,50000) {GARUDA target band};
+% ==============================================================================
+% SLIDE 1: PHAROS (PHased Arrays for Reflector Observing Systems)
+% ==============================================================================
+\begin{frame}{PHAROS: Cryogenic C-Band Phased Array Feed}
 
-			\addplot[draculagreen,line width=2.4pt]
-				coordinates {(0.3,10000) (0.8,10000)};
-			\node[anchor=west,font=\fontsize{6.5}{7.4}\selectfont\bfseries,
-				text=draculagreen] at (axis cs:0.82,10000) {BURSTT};
-
-			\addplot[draculacyan,line width=2.4pt]
-				coordinates {(0.4,200) (0.8,200)};
-			\node[anchor=west,font=\fontsize{6.5}{7.4}\selectfont\bfseries,
-				text=draculacyan] at (axis cs:0.82,200) {CHIME};
-
-			\addplot[draculaorange,line width=2.4pt]
-				coordinates {(1.1,30) (1.5,30)};
-			\node[anchor=west,font=\fontsize{6.5}{7.4}\selectfont\bfseries,
-				text=draculaorange] at (axis cs:1.52,30) {ASKAP/CRAFT};
-
-			\addplot[draculapink,only marks,mark=*,mark size=2.7pt]
-				coordinates {(1.4,40000)};
-			\node[anchor=west,font=\fontsize{6.5}{7.4}\selectfont\bfseries,
-				text=draculapink] at (axis cs:1.55,40000) {STARE2};
-		\end{axis}
-	\end{tikzpicture}
-
-	\vspace{-1mm}
-	{\fontsize{5.8}{7}\selectfont\color{mutedfg}
-		Approximate survey/design FoV: BURSTT $\sim10^4$ deg$^2$; CHIME $\sim200$ deg$^2$;
-		ASKAP/CRAFT $\sim30$ deg$^2$; STARE2 is an all-sky bright-burst monitor.
-		Effective coverage depends on beam shape, observing strategy and sensitivity.}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.52\textwidth}
+		\centering
+		% Replace pharos_dome_photo.png with your own photo if preferred
+%		\darkfigbox{\includegraphics[width=0.98\linewidth]{burstt_array.jpg}}
+		\darkfigbox{\includegraphics[width=0.98\linewidth]{pharos_dome_photo}}
+		\figsrc{PHAROS Vivaldi array inside cryostat with Plexiglas vacuum dome (Liu et al.\ 2017; Hotan 2017).}
+		
+		\column{0.45\textwidth}
+		\begin{infocard}[draculacyan]{PHAROS / PHAROS2 \hfill\color{mutedfg}4.75--6 GHz}
+			\fontsize{7.1}{9.3}\selectfont
+			\begin{itemize}\setlength\itemsep{2pt}
+				\item 220-element (10$\times$11 dual-pol) Vivaldi array, 21 mm pitch
+				\item 24 active core elements (13/beam) + $50\,\Omega$ dummy loads
+				\item Cryogenic LNAs ($\sim$20 K) + 4 simultaneous beams (PHAROS2 adds digital iTPM beamformer)
+			\end{itemize}
+		\end{infocard}
+		\vspace{0.08cm}
+		\begin{infocard}[draculaorange]{Key Lessons \& Contrast with GARUDA}
+			\fontsize{7.0}{9.1}\selectfont
+			\begin{itemize}\setlength\itemsep{2pt}
+				\item \textbf{Mutual coupling:} central elements show stronger $S_{11}$ shift than edge elements; $\lambda/2$ dome perturbs band edges
+				\item \textbf{Reflector-bound:} sits at parabolic dish focus (e.g., Lovell / Pickmere); \textbf{\color{draculagreen}GARUDA} pursues a stand-alone array
+			\end{itemize}
+		\end{infocard}
+	\end{columns}
 \end{frame}
 
-\begin{frame}{Why Wide-Field Observations at 3--8 GHz?}
+% ==============================================================================
+% SLIDE 2: EMBRACE (Electronic MultiBeam Radio Astronomy ConcEpt)
+% ==============================================================================
+\begin{frame}{EMBRACE: Dense Phased-Array Telescope Demonstrator}
+	\framesubtitle{Electronic MultiBeam Radio Astronomy ConcEpt — SKA mid-frequency aperture-array pathfinder}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.52\textwidth}
+		\centering
+		% Replace example-image with your EMBRACE photo filename in images/
+		
+		\begin{overprint}
+			
+			\onslide<1>
+			\centering
+			\darkfigbox{\includegraphics[width=0.98\linewidth]{embrace.jpeg}}
+			\figsrc{EMBRACE Vivaldi aperture-array station; Torchinsky et al.\ 2016).}
+			
+			\onslide<2>
+			\centering
+			\darkfigbox{\includegraphics[width=0.75\linewidth]{embrace_2}}
+			\figsrc{EMBRACE Vivaldi aperture-array station; K. Zarb-Adami.\ 2010).}
+		\end{overprint}
+		
+	
+
+		
+		\column{0.45\textwidth}
+		\begin{infocard}[draculagreen]{EMBRACE Demonstrator \hfill\color{mutedfg}0.5--1.5 GHz}
+			\fontsize{7.1}{9.3}\selectfont
+			\begin{itemize}\setlength\itemsep{2pt}
+				\item \textbf{Stand-alone aperture array:} 64 tiles (4{,}608 active Vivaldi elements at Nançay) — \textbf{no parabolic reflector}
+				\item \textbf{4-stage analog BF:} 4-elem.\ BFIC $\rightarrow$ hexboard $\rightarrow$ tile $\rightarrow$ tileset (2 independent RF beams)
+				\item \textbf{Digital backend:} LOFAR RSP digital beams + ARTEMIS GPU transient/FRB search
+			\end{itemize}
+		\end{infocard}
+		\vspace{0.08cm}
+		\begin{infocard}[draculapurple]{Relevance to Wide-Field Transient Arrays}
+			\fontsize{7.0}{9.1}\selectfont
+			\begin{itemize}\setlength\itemsep{2pt}
+				\item Proved large-scale Vivaldi aperture arrays for all-electronic multi-beam astronomy (Torchinsky et al.\ 2016)
+				\item Exposed L-band RFI \& calibration challenges, motivating \textbf{\color{draculacyan}3--8 GHz} modular arrays like GARUDA
+			\end{itemize}
+		\end{infocard}
+	\end{columns}
+\end{frame}
+
+
+\begin{frame}{Transient Surveys: Frequency Versus Sky Coverage}
+
+	
+	\begin{overprint}
+	
+	\onslide<1>
+	\centering
+	\whitefigbox{\includegraphics[width=0.80\linewidth]{01_world_map.png}}\par\vspace{2pt}
+	
+	\onslide<2>
+	\centering
+	\whitefigbox{\includegraphics[width=0.70\linewidth]{03_fov_vs_frequency.png}}\par\vspace{2pt}
+	\end{overprint}
+	
+	\vspace{-2mm}
+	{\fontsize{4.8}{5}\selectfont\color{softfg}
+		Data compiled from published instrument paper(e.g., Lin et al., 2022; Shila et al., 2025; Bochenek et al., 2020; van Cappellen et al., 2021; Braun et al., 2019; full list in References).}
+	\vspace{-1mm}
+	{\fontsize{7.8}{5}\selectfont\color{softfg}
+		Approximate survey/design FoV: BURSTT $\sim10^4$ deg$^2$; CHIME $\sim200$ deg$^2$;
+		ASKAP/CRAFT $\sim30$ deg$^2$; STARE2 is an all-sky bright-burst monitor.}
+\end{frame}
+
+
+
+\begin{frame}{Why 3--8 GHz? The science case for GARUDA}
 	\begin{columns}[T,onlytextwidth]
 		\column{0.61\textwidth}
 		\centering
-	\whitefigbox{\includegraphics[width=0.90\linewidth]{images/motivation/transients_3_8GHz_literature_map.png}}\par\vspace{2pt}
-		{\fontsize{6.4}{7.5}\selectfont\color{softfg}
-			Known transient emission reaches into the 3--8 GHz band.}
-
+		\whitefigbox{\includegraphics[width=0.98\linewidth]{images/motivation/transients_3_8GHz_literature_map_updated.png}}\par\vspace{1pt}
+		{\fontsize{5.8}{6.8}\selectfont\color{mutedfg}
+			Selected examples show that coherent and burst-like radio emission extends into the GARUDA band.}
+		
 		\column{0.37\textwidth}
-		\centering
-	\darkfigbox{\includegraphics[height=2.65cm,width=0.95\linewidth,keepaspectratio]{images/motivation/garuda_3x3_concept.png}}\par\vspace{2pt}
-	{\fontsize{9.2}{10.5}\selectfont\bfseries\color{draculacyan}GARUDA}\par\vspace{2pt}
-		{\fontsize{6.6}{8}\selectfont\color{softfg}
-			A wide-field 3--8 GHz phased-array effort: develop and characterize
-			the antenna/beam, then enable searches for FRBs and other short-duration
-			radio transients.}
+		\begin{infocard}[draculacyan]{Science access}
+			\fontsize{6.4}{7.5}\selectfont
+			Relevant phenomena overlap 3--8~GHz: repeating FRBs, giant pulses, and magnetar emission.
+		\end{infocard}
+		\vspace{2pt}
+		\begin{infocard}[draculapurple]{Cleaner time-domain signals}
+			\fontsize{6.4}{7.5}\selectfont
+			Multipath scattering decreases approximately as $\nu^{-4}$ and dispersion delay as $\nu^{-2}$; higher frequencies preserve sharper burst structure.
+		\end{infocard}
+		\vspace{2pt}
+		\begin{infocard}[draculaorange]{Why a wide-field array?}
+			\fontsize{6.4}{7.5}\selectfont
+			At high frequency, a single beam becomes narrow. A phased array is therefore needed to recover a useful instantaneous FoV.
+		\end{infocard}
 	\end{columns}
-
+	
 	\vfill
 	\begin{tcolorbox}[enhanced,colback=greeninner,colframe=draculagreen!70!cardborder,
 		boxrule=0.6pt,arc=2.5pt,left=6pt,right=6pt,top=3pt,bottom=3pt]
 		\centering
-		{\fontsize{7.3}{8.6}\selectfont\bfseries\color{draculagreen}
-			The opportunity: combine high-frequency access with a large instantaneous
-			FoV to catch rare, bright bursts and measure how transient emission changes with frequency.}
+		{\fontsize{7.2}{8.4}\selectfont\bfseries\color{draculagreen}
+			\textbf{3--8~GHz is a science-driven window:} it accesses high-frequency transient emission, reduces propagation broadening, and motivates a wide-field instrument such as GARUDA.}
 	\end{tcolorbox}
 \end{frame}
