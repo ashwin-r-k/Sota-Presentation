@@ -1,0 +1,636 @@
+% !TeX root = ../document.tex
+
+
+\section{Garuda}
+
+% GARUDA front-end section
+% This file is designed to be included from document.tex:
+%     \include{pages/garuda}
+% It intentionally contains no preamble or document environment.
+
+%\section{Development of the GARUDA Front End}
+
+% Local helpers using the colours and card style already defined in document.tex.
+\newcommand{\garudaplaceholder}[2][0.98\linewidth]{%
+	\begin{tcolorbox}[enhanced,width=#1,height=#2,halign=center,valign=center,
+		colback=cardbg,colframe=cardborder,boxrule=0.6pt,arc=2.5pt,
+		left=3pt,right=3pt,top=3pt,bottom=3pt]
+		{\color{mutedfg}\fontsize{6.5}{7.5}\selectfont IMAGE / PLOT PLACEHOLDER}
+\end{tcolorbox}}
+\newcommand{\garudakey}[1]{\textcolor{draculacyan}{\textbf{#1}}}
+
+
+
+%------------------------------------------------
+\begin{frame}{Vivaldi Antenna : Operating Principle}
+	
+	\begin{minipage}{0.48\textwidth}
+%		\begin{figure}
+			
+			\centering
+			\vspace{-1cm}
+			\whitefigbox{\includegraphics[width=0.7\linewidth]{wang2010_vivaldi_geom}}
+			\figsrc{Exponential tapered slot antenna, Credit: Wang et al. 2010 ; Gibson (1979)}
+%			\vspace{-3mm}
+%			\tiny{Credit: Wang et al. 2010 ; Gibson (1979)}
+%		\end{figure}
+	\end{minipage}%
+	\hfill
+	\begin{minipage}{0.49\textwidth}
+		\small
+		
+		\begin{itemize}
+			\item Introduced by P. J. Gibson in 1979.
+			
+			\item A travelling-wave, end-fire antenna with an
+			exponentially tapered slot.
+			
+			\item Exponential taper profile:
+			\[
+			y(x) = \pm C e^{Rx}
+			\]
+			
+			\item Radiation occurs predominantly around the
+			\textcolor{draculacyan}{active region}, where the
+			slot width is approximately
+			\[
+			\textcolor{draculacyan}{
+				W(x) \approx \frac{\lambda_{\mathrm{eff}}}{2}}
+			\]
+			
+			\item Higher frequencies radiate closer to the feed,
+			while lower frequencies radiate closer to the aperture.
+			
+			\item Continuous variation of the active region
+			enables \textcolor{draculagreen}{ultra-wideband operation}.
+		\end{itemize}
+		
+	\end{minipage}
+	
+\end{frame}
+
+%------------------------------------------------
+\begin{frame}{How does a Vivaldi Antenna Radiate?}
+	
+	\begin{minipage}{0.49\textwidth}
+		\centering
+		
+		\small
+		\textcolor{draculacyan}{
+			\textbf{Electric Field Distribution}
+		}
+		
+		\vspace{2mm}
+		
+		\whitefigbox{%
+			\includegraphics[
+			width=0.90\linewidth,
+			height=0.28\textheight,
+			keepaspectratio
+			]{example-image}%
+		}
+		
+		\vspace{1mm}
+		
+		{\footnotesize
+			$f = 3$ GHz \quad
+			$\lambda_0 = 100$ mm
+		}
+		
+		\vspace{3mm}
+		
+		\whitefigbox{%
+			\includegraphics[
+			width=0.90\linewidth,
+			height=0.28\textheight,
+			keepaspectratio
+			]{example-image}%
+		}
+		
+		\vspace{1mm}
+		
+		{\footnotesize
+			$f = 8$ GHz \quad
+			$\lambda_0 = 37.5$ mm
+		}
+		
+		\figsrc{Electric field distribution simulated in CST.}
+		
+	\end{minipage}%
+	\hfill
+	\begin{minipage}{0.48\textwidth}
+		
+		\small
+		
+		\textcolor{draculacyan}{
+			\textbf{Travelling-Wave Mechanism}
+		}
+		
+		\vspace{1mm}
+		
+		\begin{itemize}
+			\setlength{\itemsep}{2mm}
+			
+			\item The feed excites a guided electromagnetic
+			wave between the conducting arms.
+			
+			\item As the taper widens, the fields become
+			less confined and progressively couple
+			into free space.
+			
+			\item The approximate
+			\textcolor{draculaorange}{active region}
+			is given by
+		\end{itemize}
+		
+		\vspace{-2mm}
+		
+		{\footnotesize
+			\[
+			\textcolor{draculagreen}{
+				W(x) \approx
+				\frac{\lambda_{\mathrm{eff}}}{2}
+				\approx
+				\frac{c}{2f\sqrt{\varepsilon_{\mathrm{eff}}}}
+			}
+			\]
+		}
+		
+		\vspace{-2mm}
+		
+		\begin{itemize}
+			\setlength{\itemsep}{1.5mm}
+			
+			\item \textcolor{draculacyan}{Lower frequencies}
+			-- closer to the aperture.
+			
+			\item \textcolor{draculacyan}{Higher frequencies}
+			-- closer to the feed.
+			
+			\item Progressive phase variation favours
+			\textcolor{draculagreen}{end-fire radiation}.
+			
+		\end{itemize}
+		
+	\end{minipage}
+	
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{How does a Vivaldi antenna radiate?}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.56\textwidth}
+		\begin{tikzpicture}[scale=0.78,transform shape]
+			\fill[slotbg] (0,-2.3) rectangle (6,2.3);
+			\draw[thick,draculapurple] (0.1,0.35) .. controls (1.5,0.35) and (2.2,0.45) .. (3.2,0.9)
+			.. controls (4.3,1.45) and (5.0,2.0) .. (5.9,2.15);
+			\draw[thick,draculapurple] (0.1,-0.35) .. controls (1.5,-0.35) and (2.2,-0.45) .. (3.2,-0.9)
+			.. controls (4.3,-1.45) and (5.0,-2.0) .. (5.9,-2.15);
+			\draw[-Latex,thick,draculacyan] (0.25,0) -- (2.0,0);
+			\draw[-Latex,very thick,draculaorange] (3.0,0) -- (5.65,0);
+			\draw[-Latex,draculaorange] (3.1,0.35) -- (5.3,1.35);
+			\draw[-Latex,draculaorange] (3.1,-0.35) -- (5.3,-1.35);
+			\node[text=white,align=center] at (0.9,0.9) {guided\\mode};
+			\node[text=white,align=center] at (4.0,0.35) {travelling\\wave};
+			\node[text=white,align=center] at (5.7,0.55) {radiating\\aperture};
+			\draw[<->,mutedfg] (3.45,-2.65) -- node[below,text=white] {increasing slot} (5.75,-2.65);
+		\end{tikzpicture}
+		\column{0.40\textwidth}
+		\begin{itemize}
+			\item Energy propagates along the gradually opening slot.
+			\item The smooth impedance transition reduces reflections.
+			\item Radiation is strongest from the aperture in the end-fire direction.
+			\item The aperture controls the low-frequency limit; the feed and fine geometry influence the high-frequency response.
+		\end{itemize}
+	\end{columns}
+	\vspace{-1mm}
+	\begin{center}
+		\tagpill{draculacyan}{GUIDED MODE}\hspace{3mm}
+		\tagpill{draculaorange}{TRAVELLING WAVE}\hspace{3mm}
+		\tagpill{draculapurple}{END-FIRE RADIATION}
+	\end{center}
+	\figsrc{Key idea: the Vivaldi is a travelling-wave radiator rather than a narrow-band resonant patch.}
+\end{frame}
+
+%------------------------------------------------
+\begin{frame}{Vivaldi Antenna : Taper Profiles}
+	
+	\centering
+	\vspace{-2mm}
+	
+	\begin{tabular}{@{}c@{\hspace{0.06\textwidth}}c@{}}
+		
+		%---------------- First Row : Titles ----------------
+		\small\textcolor{draculacyan}{\textbf{Exponential Taper}}
+		&
+		\small\textcolor{draculacyan}{\textbf{Elliptical Taper}}
+		\\[1mm]
+		
+		%---------------- First Row : Images ----------------
+		\whitefigbox{%
+			\includegraphics[
+			width=0.38\textwidth,
+			height=0.205\textheight,
+			keepaspectratio
+			]{exp}%
+		}
+		&
+		\whitefigbox{%
+			\includegraphics[
+			width=0.38\textwidth,
+			height=0.205\textheight,
+			keepaspectratio
+			]{elip}%
+		}
+		\\[1.5mm]
+		
+		%---------------- First Row : Equations ----------------
+		{\footnotesize
+			$\displaystyle
+			y(x) = \pm \left(C_1 e^{Rx} + C_2\right)
+			$
+		}
+		&
+		{\footnotesize
+			$\displaystyle
+			\frac{(x-x_0)^2}{a^2}
+			+ \frac{(y-y_0)^2}{b^2} = 1
+			$
+		}
+		\\[3mm]
+		
+		%---------------- Second Row : Titles ----------------
+		\small\textcolor{draculacyan}{\textbf{Hybrid Taper}}
+		&
+		\small\textcolor{draculacyan}{\textbf{Fermi--Dirac Taper}}
+		\\[1mm]
+		
+		%---------------- Second Row : Images ----------------
+		\whitefigbox{%
+			\includegraphics[
+			width=0.38\textwidth,
+			height=0.205\textheight,
+			keepaspectratio
+			]{hybrid}%
+		}
+		&
+		\whitefigbox{%
+			\includegraphics[
+			width=0.38\textwidth,
+			height=0.205\textheight,
+			keepaspectratio
+			]{fd}%
+		}
+		\\[1.5mm]
+		
+		%---------------- Second Row : Equations ----------------
+		{\scriptsize
+			$\displaystyle
+			y(x) =
+			\begin{cases}
+				y_{\mathrm{exp}}(x), & x \leq x_t \\[1pt]
+				y_{\mathrm{ell}}(x), & x > x_t
+			\end{cases}
+			$
+		}
+		&
+		{\footnotesize
+			$\displaystyle
+			y(x) = \pm \left(
+			\frac{A}{1+e^{-k(x-x_0)}} + B
+			\right)
+			$
+		}
+		
+	\end{tabular}
+	
+\end{frame}
+
+
+% --- B5: Vivaldi Antenna Theory & Geometry ------------------------------------
+\begin{frame}{ AVA \& Taper Geometry}
+
+	\begin{columns}[T,onlytextwidth]
+		\column{0.31\textwidth}\centering
+		\whitefigbox{\includegraphics[height=5.8cm,keepaspectratio]{garuda_vivaldi_geom.png}}
+		\figsrc{GARUDA AVA element (preliminary design)}
+%		\column{0.24\textwidth}\centering
+%		\whitefigbox{\includegraphics[height=4.8cm,keepaspectratio]{wang2010_vivaldi_geom.png}}
+%		\figsrc{Conventional exponential TSA \cite{Wang2010Coupling}.}
+
+		\column{0.55\textwidth}
+			\vspace{-0.5cm}
+%		\centering
+		\begin{infocard}[draculacyan]{GARUDA Taper Equations}
+			\fontsize{6.7}{8.6}\selectfont
+			\textbf{Elliptical radiating taper:}
+%			\[
+%			\begin{aligned}
+%				y(x) &= \pm\Bigl(A_{\rm up}\sqrt{1-\frac{x^2}{B_{\rm up}^2}}\\
+%				&\qquad - A_{\rm up} + \frac{B_{\rm tail}}{2}\Bigr)
+%			\end{aligned}
+%			\]
+			\[y(x) = \pm\left(A_{\rm up}\sqrt{1-\frac{x^2}{B_{\rm up}^2}} - A_{\rm up} + \frac{B_{\rm tail}}{2}\right)\]
+			\textbf{Exponential ground-tail profile:}
+			\[y_{\rm tail}(x) = \pm\left(\frac{B_{\rm tail}}{2} - 1 + e^{m_{\rm down} x}\right)\]
+			\begin{itemize}\setlength\itemsep{2pt}
+				\item Travelling wave end-fire radiation with elliptical radiating tapers and exponential ground tail
+				\item Substrate: Rogers RO4003C ($\varepsilon_r = 3.38$, $h = 0.813$ mm)
+				\item Elliptical flare keeps footprint compact for array packing
+				\item Better Radiating Characteristics. 
+			\end{itemize}
+		\end{infocard}
+	\end{columns}
+\end{frame}
+
+
+% -----------------------------------------------------------------------------
+\begin{frame}{From science requirement to hardware}
+	\begin{center}
+		\begin{tikzpicture}[node distance=0.25cm and 0.34cm]
+			\node[flowbox=draculacyan] (science) {3--8 GHz\\FRB survey};
+			\node[flowbox=draculapurple,right=of science] (req) {FoV, gain,\\polarization, noise};
+			\node[flowbox=draculaorange,right=of req] (ant) {Antipodal\\Vivaldi element};
+			\node[flowbox=draculagreen,right=of ant] (rx) {LNA + filters\\+ RF PCB};
+			\node[flowbox=draculapink,right=of rx] (test) {VNA + chamber\\validation};
+			\draw[-Latex,thick,draculacyan] (science)--(req);
+			\draw[-Latex,thick,draculapurple] (req)--(ant);
+			\draw[-Latex,thick,draculaorange] (ant)--(rx);
+			\draw[-Latex,thick,draculagreen] (rx)--(test);
+		\end{tikzpicture}
+	\end{center}
+	\vspace{1mm}
+	\begin{itemize}
+		\item GARUDA is being developed as a scalable wide-field front end for high-frequency transient searches.
+		\item The front end must be broadband, stable across frequency, dual-polarized, and practical to replicate.
+		\item The design is therefore a \garudakey{system-level trade-off}, not only an antenna optimization problem.
+	\end{itemize}
+	\figsrc{Bhardwaj et al.; URSI--RCRS 2026 summary paper.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Front-end design requirements}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.48\textwidth}
+		\begin{itemize}
+			\item Frequency coverage: \garudakey{3--8 GHz}
+			\item Wide instantaneous field of view
+			\item Broadband impedance match: target \(S_{11}<-10\,\mathrm{dB}\)
+			\item Stable gain and beam shape across the band
+			\item Dual polarization with good cross-polarization discrimination
+			\item Low receiver noise and scalable array integration
+		\end{itemize}
+		\column{0.48\textwidth}
+		\garudaplaceholder{0.54\textheight}
+	\end{columns}
+	\figsrc{Suggested visual: GARUDA front-end concept or a compact requirement diagram.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Why an antipodal Vivaldi antenna?}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.51\textwidth}
+		\begin{itemize}
+			\item Planar, end-fire antenna with naturally broadband behaviour.
+			\item Two metal arms are placed on opposite sides of the substrate and overlap near the feed.
+			\item A gradual transition transforms the guided feed mode into a free-space wave.
+			\item PCB-compatible geometry supports replication and future array integration.
+		\end{itemize}
+		\vspace{2mm}
+		\begin{tcolorbox}[enhanced,colback=purplecard,colframe=accentviolet!65!cardborder,
+			boxrule=0.6pt,arc=2.5pt,left=5pt,right=5pt,top=3pt,bottom=3pt]
+			\centering\small A travelling-wave radiator is attractive for a wide survey band.
+		\end{tcolorbox}
+		\column{0.45\textwidth}
+		\garudaplaceholder{0.56\textheight}
+	\end{columns}
+	\figsrc{Suggested visual: labelled antipodal Vivaldi geometry; Gibson (1979).}
+\end{frame}
+
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Antipodal transition: from feed to free space}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.48\textwidth}
+		\begin{enumerate}
+			\item A 50-\(\Omega\) feed launches a guided electromagnetic mode.
+			\item Opposite-side arms form a broad microstrip-to-slot transition.
+			\item The taper gradually increases the radiating aperture.
+			\item The field becomes weakly bound and couples into free space.
+		\end{enumerate}
+		\vspace{3mm}
+		\begin{tcolorbox}[enhanced,colback=ambercard,colframe=draculaorange!70!cardborder,
+			boxrule=0.6pt,arc=2.5pt,left=5pt,right=5pt,top=3pt,bottom=3pt]
+			\centering\small\garudakey{Design implication:} smooth transitions are essential for broadband matching.
+		\end{tcolorbox}
+		\column{0.48\textwidth}
+		\garudaplaceholder{0.55\textheight}
+	\end{columns}
+	\figsrc{Suggested visual: cross-section or 3-D view showing the two antipodal metal layers and current flow.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Antenna geometry and CST model}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.47\textwidth}
+		\begin{itemize}
+			\item Parameterized taper length and aperture dimensions
+			\item Throat width and feed transition
+			\item Ground-tail profile for low-frequency matching
+			\item Substrate permittivity and thickness
+			\item Port, boundary conditions, and far-field monitors in CST
+		\end{itemize}
+		\vspace{2mm}
+		\kpi{3--8}{GHz design band}{draculacyan}
+		\column{0.49\textwidth}
+		\garudaplaceholder{0.54\textheight}
+	\end{columns}
+	\figsrc{Suggested visual: CST 3-D model and labelled top view. RO4003C: \(\epsilon_r\approx3.38\), \(h=0.813\,\mathrm{mm}\).}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Sensitivity-driven design: optimize the instrument}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.53\textwidth}
+		\begin{itemize}
+			\item CST provides gain and radiation patterns for each candidate geometry.
+			\item These are converted into effective area and antenna temperature.
+			\item The receiver chain contributes noise through the feed, filters, connectors, and LNA.
+			\item The system metric is the System Equivalent Flux Density:
+			\[
+			\mathrm{SEFD}=\frac{2k_\mathrm{B}T_\mathrm{sys}}{A_\mathrm{eff}}.
+			\]
+			\item The preferred design minimizes the required number of elements over 3--8 GHz.
+		\end{itemize}
+		\column{0.43\textwidth}
+		\begin{tikzpicture}[node distance=0.19cm]
+			\node[pipebox=draculacyan] (geom) {candidate geometry};
+			\node[pipebox=draculapurple,below=of geom] (cst) {CST: \(S_{11}\), gain, patterns};
+			\node[pipebox=draculaorange,below=of cst] (sys) {\(A_\mathrm{eff}\), \(T_\mathrm{sys}\), SEFD};
+			\node[pipebox=draculagreen,below=of sys] (opt) {Bayesian optimization};
+			\draw[-Latex,thick,draculacyan] (geom)--(cst);
+			\draw[-Latex,thick,draculapurple] (cst)--(sys);
+			\draw[-Latex,thick,draculaorange] (sys)--(opt);
+			\draw[-Latex,thick,draculagreen] (opt.east) .. controls +(0.8,0) and +(0.8,0) .. (geom.east);
+		\end{tikzpicture}
+	\end{columns}
+	\figsrc{Central design idea: full-wave electromagnetic simulations are linked directly to survey sensitivity.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Simulated electromagnetic performance}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.32\textwidth}
+		\garudaplaceholder{0.31\textheight}\begin{center}\fontsize{5.8}{6.8}\selectfont\(S_{11}\) and matching\end{center}
+		\column{0.32\textwidth}
+		\garudaplaceholder{0.31\textheight}\begin{center}\fontsize{5.8}{6.8}\selectfont realized gain\end{center}
+		\column{0.32\textwidth}
+		\garudaplaceholder{0.31\textheight}\begin{center}\fontsize{5.8}{6.8}\selectfont HPBW / XPD\end{center}
+	\end{columns}
+	\vspace{1mm}
+	\begin{itemize}
+		\item Broadband matching across most of 3--8 GHz, with small departures accepted by the SEFD objective.
+		\item Mean simulated realized gain: approximately \(12.7\,\mathrm{dBi}\).
+		\item XPD exceeds 20 dB over most of the band; beamwidth decreases as the electrical aperture grows.
+	\end{itemize}
+	\figsrc{URSI--RCRS 2026 summary paper. Replace the three boxes with your CST plots.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Prototype fabrication and measurements}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.46\textwidth}
+		\begin{itemize}
+			\item A low-cost FR4 prototype was fabricated for proof-of-concept validation.
+			\item VNA measurement: input reflection coefficient across the full band.
+			\item Anechoic chamber: gain, beam patterns, beamwidth, and polarization.
+			\item Measurements are compared against the same CST observables.
+		\end{itemize}
+		\column{0.50\textwidth}
+		\begin{tikzpicture}[node distance=0.26cm]
+			\node[rfblk=draculacyan] (fab) {FR4 PCB\\fabrication};
+			\node[rfblk=draculapurple,right=of fab] (vna) {VNA\\\(S_{11}\)};
+			\node[rfblk=draculaorange,below=of vna] (ch) {anechoic chamber\\far field};
+			\node[rfblk=draculagreen,left=of ch] (cmp) {simulation vs.\\measurement};
+			\draw[-Latex,thick,draculacyan] (fab)--(vna);
+			\draw[-Latex,thick,draculapurple] (vna)--(ch);
+			\draw[-Latex,thick,draculaorange] (ch)--(cmp);
+			\draw[-Latex,thick,draculagreen] (cmp)--(fab);
+		\end{tikzpicture}
+	\end{columns}
+	\vspace{1mm}
+	\garudaplaceholder[0.92\linewidth]{0.16\textheight}
+	\figsrc{Suggested visuals: fabricated board, VNA setup, chamber setup, and measured/simulated overlay.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Simulation versus measurement}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.48\textwidth}
+		\garudaplaceholder{0.45\textheight}
+		\begin{center}\fontsize{5.8}{6.8}\selectfont measured and simulated \(S_{11}\)\end{center}
+		\column{0.48\textwidth}
+		\begin{itemize}
+			\item Resonance shifts can arise from dielectric tolerance, etching, connector launch, and soldering.
+			\item Gain and pattern differences can arise from cable loss, chamber calibration, alignment, and finite ground plane.
+			\item Agreement in the broad response is more important than exact point-by-point overlap.
+			\item The FR4 test validates the design workflow; the low-loss RO4003C version is the next hardware step.
+		\end{itemize}
+	\end{columns}
+	\figsrc{Insert the actual overlay and state the main discrepancy quantitatively during the presentation.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Low-noise amplifier: completing the receiving chain}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.46\textwidth}
+		\begin{itemize}
+			\item The antenna alone does not determine survey sensitivity.
+			\item The first active stage should provide gain while adding as little noise as possible.
+			\item The LNA must preserve the antenna match and remain stable across 3--8 GHz.
+			\item Biasing, filtering, connectors, grounding, and PCB parasitics become part of the RF design.
+		\end{itemize}
+		\column{0.50\textwidth}
+		\begin{tikzpicture}[node distance=0.16cm]
+			\node[rfblk=draculacyan] (ant) {Vivaldi};
+			\node[rfblk=draculapurple,right=of ant] (filter) {filter /\\matching};
+			\node[rfblk=draculaorange,right=of filter] (lna) {LNA};
+			\node[rfblk=draculagreen,right=of lna] (out) {digitizer /\\beamformer};
+			\draw[-Latex,thick,draculacyan] (ant)--(filter);
+			\draw[-Latex,thick,draculapurple] (filter)--(lna);
+			\draw[-Latex,thick,draculaorange] (lna)--(out);
+		\end{tikzpicture}
+		\vspace{4mm}
+		\garudaplaceholder[0.96\linewidth]{0.18\textheight}
+	\end{columns}
+	\figsrc{Suggested visual: integrated antenna--filter--LNA--digitizer chain.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{LNA design, simulation, and PCB realization}
+	\begin{columns}[T,onlytextwidth]
+		\column{0.47\textwidth}
+		\begin{itemize}
+			\item Circuit simulation: gain, input/output match, noise figure, and stability.
+			\item EM-aware PCB design: controlled-impedance lines, short return paths, and robust grounding.
+			\item Bias network: RF isolation without compromising DC stability.
+			\item Fabrication and assembly followed by VNA and receiver-chain verification.
+		\end{itemize}
+		\column{0.49\textwidth}
+		\garudaplaceholder{0.54\textheight}
+	\end{columns}
+	\figsrc{Suggested visual: LNA schematic, PCB layout, fabricated board, and simulated S-parameters/noise figure.}
+\end{frame}
+
+%% -----------------------------------------------------------------------------
+%\begin{frame}{Development status and next step}
+%	\begin{columns}[T,onlytextwidth]
+%		\column{0.49\textwidth}
+%		\begin{tabular}{@{}p{0.40\linewidth}p{0.50\linewidth}@{}}
+%			\toprule
+%			Stage & Status \\
+%			\midrule
+%			Antenna concept & Antipodal Vivaldi selected \\
+%			CST design & Broadband design optimized \\
+%			Proof of concept & FR4 prototype characterized \\
+%			System metric & SEFD-linked optimization demonstrated \\
+%			Scale-up & 3$\times$3 dual-polarized tile planned \\
+%			Future array & Larger scalable configuration \\
+%			\bottomrule
+%		\end{tabular}
+%		\column{0.46\textwidth}
+%		\begin{itemize}
+%			\item Antenna, LNA, and measurement chain must be co-designed.
+%			\item The next milestone is an integrated, dual-polarized front-end tile with repeatable calibration.
+%			\item This establishes the hardware path toward a wide-field 3--8 GHz transient survey.
+%		\end{itemize}
+%	\end{columns}
+%	\vspace{3mm}
+%	\begin{center}\tagpill{draculacyan}{ANTENNA PHYSICS}\hspace{2mm}
+%		\tagpill{draculapurple}{RF FRONT END}\hspace{2mm}
+%		\tagpill{draculaorange}{SURVEY CAPABILITY}\end{center}
+%	\figsrc{Clearly distinguish demonstrated FR4 results from proposed RO4003C and 3$\times$3 hardware.}
+%\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Take-home messages}
+	\begin{enumerate}
+		\item The antipodal Vivaldi provides a planar, broadband travelling-wave radiator suitable for 3--8 GHz.
+		\item GARUDA is designed for wide-field transient detection, so SEFD is a key optimization target.
+		\item CST simulations, PCB fabrication, VNA data, and chamber measurements form one validation loop.
+		\item The LNA and RF PCB are essential parts of the sensitivity budget, not separate afterthoughts.
+		\item The validated single element is the foundation for a scalable dual-polarized array front end.
+	\end{enumerate}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{References for this section}
+	\begin{itemize}
+		\item Gibson, P. J. (1979), ``The Vivaldi aerial,'' 9th European Microwave Conference.
+		\item Bhardwaj, M. et al., ``Design Study for a GHz Wide-Field Antenna Array.''
+		\item Kharat, A. R. et al. (2026), ``Design of a Wideband Antipodal Vivaldi Antenna Optimized for GHz-Band FRB Surveys,'' URSI--RCRS summary paper.
+		\item Liu, L. et al., ``Analysis of Vivaldi Array Antenna for Phased Array Feeds Application.''
+		\item Kharat, A. R. (2026), ``Design and Experimental Validation of a 3--8 GHz Wide-Field Antenna Prototype for High-Frequency Fast Radio Burst Detection,'' Sigma Xi GIAR proposal.
+	\end{itemize}
+\end{frame}
+
