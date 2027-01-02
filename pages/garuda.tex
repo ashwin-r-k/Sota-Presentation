@@ -69,117 +69,15 @@
 	
 \end{frame}
 
-%------------------------------------------------
 \begin{frame}{How does a Vivaldi Antenna Radiate?}
 	
-	\begin{minipage}{0.49\textwidth}
-		\centering
-		
-		\small
-		\textcolor{draculacyan}{
-			\textbf{Electric Field Distribution}
-		}
-		
-		\vspace{2mm}
-		
-		\whitefigbox{%
-			\includegraphics[
-			width=0.90\linewidth,
-			height=0.28\textheight,
-			keepaspectratio
-			]{example-image}%
-		}
-		
-		\vspace{1mm}
-		
-		{\footnotesize
-			$f = 3$ GHz \quad
-			$\lambda_0 = 100$ mm
-		}
-		
-		\vspace{3mm}
-		
-		\whitefigbox{%
-			\includegraphics[
-			width=0.90\linewidth,
-			height=0.28\textheight,
-			keepaspectratio
-			]{example-image}%
-		}
-		
-		\vspace{1mm}
-		
-		{\footnotesize
-			$f = 8$ GHz \quad
-			$\lambda_0 = 37.5$ mm
-		}
-		
-		\figsrc{Electric field distribution simulated in CST.}
-		
-	\end{minipage}%
-	\hfill
 	\begin{minipage}{0.48\textwidth}
 		
-		\small
-		
-		\textcolor{draculacyan}{
-			\textbf{Travelling-Wave Mechanism}
-		}
-		
-		\vspace{1mm}
-		
-		\begin{itemize}
-			\setlength{\itemsep}{2mm}
+		\begin{overprint}
 			
-			\item The feed excites a guided electromagnetic
-			wave between the conducting arms.
-			
-			\item As the taper widens, the fields become
-			less confined and progressively couple
-			into free space.
-			
-			\item The approximate
-			\textcolor{draculaorange}{active region}
-			is given by
-		\end{itemize}
+		\onslide<1>
+		\centering
 		
-		\vspace{-2mm}
-		
-		{\footnotesize
-			\[
-			\textcolor{draculagreen}{
-				W(x) \approx
-				\frac{\lambda_{\mathrm{eff}}}{2}
-				\approx
-				\frac{c}{2f\sqrt{\varepsilon_{\mathrm{eff}}}}
-			}
-			\]
-		}
-		
-		\vspace{-2mm}
-		
-		\begin{itemize}
-			\setlength{\itemsep}{1.5mm}
-			
-			\item \textcolor{draculacyan}{Lower frequencies}
-			-- closer to the aperture.
-			
-			\item \textcolor{draculacyan}{Higher frequencies}
-			-- closer to the feed.
-			
-			\item Progressive phase variation favours
-			\textcolor{draculagreen}{end-fire radiation}.
-			
-		\end{itemize}
-		
-	\end{minipage}
-	
-\end{frame}
-
-% -----------------------------------------------------------------------------
-\begin{frame}{How does a Vivaldi antenna radiate?}
-	\begin{columns}[T,onlytextwidth]
-		\column{0.56\textwidth}
 		\begin{tikzpicture}[scale=0.78,transform shape]
 			\fill[slotbg] (0,-2.3) rectangle (6,2.3);
 			\draw[thick,draculapurple] (0.1,0.35) .. controls (1.5,0.35) and (2.2,0.45) .. (3.2,0.9)
@@ -195,21 +93,88 @@
 			\node[text=white,align=center] at (5.7,0.55) {radiating\\aperture};
 			\draw[<->,mutedfg] (3.45,-2.65) -- node[below,text=white] {increasing slot} (5.75,-2.65);
 		\end{tikzpicture}
-		\column{0.40\textwidth}
-		\begin{itemize}
-			\item Energy propagates along the gradually opening slot.
-			\item The smooth impedance transition reduces reflections.
-			\item Radiation is strongest from the aperture in the end-fire direction.
-			\item The aperture controls the low-frequency limit; the feed and fine geometry influence the high-frequency response.
-		\end{itemize}
-	\end{columns}
-	\vspace{-1mm}
-	\begin{center}
-		\tagpill{draculacyan}{GUIDED MODE}\hspace{3mm}
-		\tagpill{draculaorange}{TRAVELLING WAVE}\hspace{3mm}
-		\tagpill{draculapurple}{END-FIRE RADIATION}
-	\end{center}
-	\figsrc{Key idea: the Vivaldi is a travelling-wave radiator rather than a narrow-band resonant patch.}
+		
+		\onslide<2>
+		\centering
+		
+		\whitefigbox{%
+			\animategraphics[
+			autoplay,
+			loop,
+			controls,
+			poster=first,
+			width=0.95\linewidth
+			]{12}{./images/garuda/animation/efield-}{000}{035}%
+		}
+		
+		\vspace{2mm}
+		
+		{\footnotesize
+			Electric field distribution.
+		}
+		
+		\figsrc{Full-wave electromagnetic simulation in CST. Credit: Ashwin}
+	\end{overprint}
+		
+	\end{minipage}%
+	\hfill
+	\begin{minipage}{0.51\textwidth}
+		
+		
+	\small
+	
+	\textcolor{draculacyan}{
+		\textbf{Travelling-Wave Mechanism}
+	}
+	
+	\vspace{1mm}
+	
+	\begin{itemize}
+		\setlength{\itemsep}{2mm}
+		
+		\item The feed excites a guided electromagnetic
+		wave between the conducting arms.
+		
+		\item As the taper widens, the fields become
+		less confined and progressively couple
+		into free space.
+		
+		\item The approximate
+		\textcolor{draculaorange}{active region}
+		is given by
+	\end{itemize}
+	
+	\vspace{-2mm}
+	
+	{\footnotesize
+		\[
+		\textcolor{draculagreen}{
+			W(x) \approx
+			\frac{\lambda_{\mathrm{eff}}}{2}
+			\approx
+			\frac{c}{2f\sqrt{\varepsilon_{\mathrm{eff}}}}
+		}
+		\]
+	}
+	
+	\vspace{-2mm}
+	
+	\begin{itemize}
+		\setlength{\itemsep}{1.5mm}
+		
+		\item \textcolor{draculacyan}{Lower frequencies}
+		-- closer to the aperture.
+		
+		\item \textcolor{draculacyan}{Higher frequencies}
+		-- closer to the feed.
+		
+		\item Progressive phase variation favours
+		\textcolor{draculagreen}{end-fire radiation}.
+		
+	\end{itemize}
+		
+	\end{minipage}
+	
 \end{frame}
 
 %------------------------------------------------
@@ -307,16 +272,13 @@
 \end{frame}
 
 
-% --- B5: Vivaldi Antenna Theory & Geometry ------------------------------------
+
 \begin{frame}{ AVA \& Taper Geometry}
 
 	\begin{columns}[T,onlytextwidth]
 		\column{0.31\textwidth}\centering
 		\whitefigbox{\includegraphics[height=5.8cm,keepaspectratio]{garuda_vivaldi_geom.png}}
-		\figsrc{GARUDA AVA element (preliminary design)}
-%		\column{0.24\textwidth}\centering
-%		\whitefigbox{\includegraphics[height=4.8cm,keepaspectratio]{wang2010_vivaldi_geom.png}}
-%		\figsrc{Conventional exponential TSA \cite{Wang2010Coupling}.}
+		\figsrc{GARUDA AVA element (preliminary). Credit: Ashwin}
 
 		\column{0.55\textwidth}
 			\vspace{-0.5cm}
@@ -324,12 +286,6 @@
 		\begin{infocard}[draculacyan]{GARUDA Taper Equations}
 			\fontsize{6.7}{8.6}\selectfont
 			\textbf{Elliptical radiating taper:}
-%			\[
-%			\begin{aligned}
-%				y(x) &= \pm\Bigl(A_{\rm up}\sqrt{1-\frac{x^2}{B_{\rm up}^2}}\\
-%				&\qquad - A_{\rm up} + \frac{B_{\rm tail}}{2}\Bigr)
-%			\end{aligned}
-%			\]
 			\[y(x) = \pm\left(A_{\rm up}\sqrt{1-\frac{x^2}{B_{\rm up}^2}} - A_{\rm up} + \frac{B_{\rm tail}}{2}\right)\]
 			\textbf{Exponential ground-tail profile:}
 			\[y_{\rm tail}(x) = \pm\left(\frac{B_{\rm tail}}{2} - 1 + e^{m_{\rm down} x}\right)\]
@@ -343,6 +299,32 @@
 	\end{columns}
 \end{frame}
 
+
+
+\begin{frame}{ Parameterize Geometry and Optimization}
+	
+	\begin{columns}[T,onlytextwidth]
+		\column{0.31\textwidth}
+		\centering
+		\whitefigbox{\includegraphics[height=5.6cm,keepaspectratio]{garuda_vivaldi_geom.png}}
+		\figsrc{GARUDA AVA element (preliminary) Credit: Ashwin}
+		
+		\column{0.65\textwidth}
+		
+		\begin{overprint}
+		\onslide<1>
+		\centering
+		\whitefigbox{\includegraphics[height=5.6cm,keepaspectratio]{parameters.png}}
+		\figsrc{Example parametric values}
+		
+		\onslide<2>
+		\centering
+		\whitefigbox{\includegraphics[height=5.6cm,keepaspectratio]{flowchart}}
+		\figsrc{Illustrative flowchart for optimization. Credit: Ashwin + OpenAI} 
+		\end{overprint}
+		
+	\end{columns}
+\end{frame}
 
 % -----------------------------------------------------------------------------
 \begin{frame}{From science requirement to hardware}

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.6.22)  2 JAN 2027 21:42
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.6.22)  2 JAN 2027 23:32
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1461,34 +1461,100 @@ Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
 \minrowclearance=\skip91
 \rownum=\count526
 )
-\@quotelevel=\count527
-\@quotereset=\count528
+(/usr/share/texlive/texmf-dist/tex/latex/animate/animate.sty
+Package: animate 2024/10/14 PDF & SVG animations from files and inline graphics
+
+
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/ifdraft.sty
+Package: ifdraft 2016/05/16 v1.4 Detect class options draft and final (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty
+Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
+\calc@Acount=\count527
+\calc@Bcount=\count528
+\calc@Adimen=\dimen370
+\calc@Bdimen=\dimen371
+\calc@Askip=\skip92
+\calc@Bskip=\skip93
+LaTeX Info: Redefining \setlength on input line 86.
+LaTeX Info: Redefining \addtolength on input line 87.
+\calc@Ccount=\count529
+\calc@Cskip=\skip94
+)
+(/usr/share/texlive/texmf-dist/tex/latex/media9/pdfbase.sty
+Package: pdfbase 2024/09/16 v0.59 driver independent access to low-level PDF fe
+atures
+\g_pbs_page_int=\count530
+\g_pbs_oc_int=\count531
+)
+(/usr/share/texlive/texmf-dist/tex/latex/zref/zref-abspage.sty
+Package: zref-abspage 2025-06-08 v2.36 Module abspage for zref (HO)
+
+(/usr/share/texlive/texmf-dist/tex/latex/zref/zref-base.sty
+Package: zref-base 2025-06-08 v2.36 Module base for zref (HO)
+
+(/usr/share/texlive/texmf-dist/tex/generic/etexcmds/etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+)
+(/usr/share/texlive/texmf-dist/tex/latex/auxhook/auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)
+Package zref Info: New property list: main on input line 767.
+Package zref Info: New property: default on input line 768.
+Package zref Info: New property: page on input line 769.
+)
+\c@abspage=\count532
+Package zref Info: New property: abspage on input line 67.
+)
+(/usr/share/texlive/texmf-dist/tex/latex/ocgx2/ocgbase.sty
+Package: ocgbase 2024/09/15 v0.24 support package for ocgx2.sty
+)
+\@anim@box=\box124
+\@anim@measbox=\box125
+\@anim@tmpdima=\dimen372
+\@anim@tmpdimb=\dimen373
+\@anim@num=\count533
+\@anim@curframe=\count534
+\@anim@curframe@zb=\count535
+\@anim@resizeflags=\count536
+\@anim@skipfram=\count537
+\@anim@mulframecnt=\count538
+\@anim@@tmlnfile=\read5
+\@anim@tmpcnt=\count539
+\c@@anim@ltxcnt=\count540
+\@anim@curlayer=\count541
+\@anim@lineno=\count542
+\@anim@curfield=\count543
+\@anim@@resizeflags=\count544
+)
+\@quotelevel=\count545
+\@quotereset=\count546
 LaTeX Font Info:    Trying to load font information for T1+lmss on input line 2
-17.
+18.
 
 (/usr/share/texmf/tex/latex/lm/t1lmss.fd
 File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 ) (./document.aux (./pages/garuda.aux))
 \openout1 = `document.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 217.
-LaTeX Font Info:    ... okay on input line 217.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 217.
-LaTeX Font Info:    ... okay on input line 217.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 217.
-LaTeX Font Info:    ... okay on input line 217.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 217.
-LaTeX Font Info:    ... okay on input line 217.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 217.
-LaTeX Font Info:    ... okay on input line 217.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 217.
-LaTeX Font Info:    ... okay on input line 217.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 217.
-LaTeX Font Info:    ... okay on input line 217.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 217.
-LaTeX Font Info:    ... okay on input line 217.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 217.
-LaTeX Font Info:    ... okay on input line 217.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 218.
+LaTeX Font Info:    ... okay on input line 218.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 218.
+LaTeX Font Info:    ... okay on input line 218.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 218.
+LaTeX Font Info:    ... okay on input line 218.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 218.
+LaTeX Font Info:    ... okay on input line 218.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 218.
+LaTeX Font Info:    ... okay on input line 218.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 218.
+LaTeX Font Info:    ... okay on input line 218.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 218.
+LaTeX Font Info:    ... okay on input line 218.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 218.
+LaTeX Font Info:    ... okay on input line 218.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 218.
+LaTeX Font Info:    ... okay on input line 218.
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
 *geometry* verbose mode - [ preamble ] result:
@@ -1525,16 +1591,16 @@ LaTeX Font Info:    ... okay on input line 217.
 
 (/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count529
-\scratchdimen=\dimen370
-\scratchbox=\box124
-\nofMPsegments=\count530
-\nofMParguments=\count531
+\scratchcounter=\count547
+\scratchdimen=\dimen374
+\scratchbox=\box126
+\nofMPsegments=\count548
+\nofMParguments=\count549
 \everyMPshowfont=\toks57
-\MPscratchCnt=\count532
-\MPscratchDim=\dimen371
-\MPnumerator=\count533
-\makeMPintoPDFobject=\count534
+\MPscratchCnt=\count550
+\MPscratchDim=\dimen375
+\MPnumerator=\count551
+\makeMPintoPDFobject=\count552
 \everyMPtoPDFconversion=\toks58
 ) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
@@ -1545,58 +1611,58 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-Package hyperref Info: Link coloring OFF on input line 217.
+Package hyperref Info: Link coloring OFF on input line 218.
 
 (./document.out) (./document.out)
 \@outlinefile=\write6
 \openout6 = `document.out'.
 
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/lmr/m/n --> OT1/cmss/m/n on input line 217.
+(Font)                  OT1/lmr/m/n --> OT1/cmss/m/n on input line 218.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/lmr/bx/n --> OT1/cmss/b/n on input line 217.
+(Font)                  OT1/lmr/bx/n --> OT1/cmss/b/n on input line 218.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmss/m/n --> OT1/lmss/m/n on input line 217.
+(Font)                  OT1/cmss/m/n --> OT1/lmss/m/n on input line 218.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmss/b/n --> OT1/lmss/b/n on input line 217.
+(Font)                  OT1/cmss/b/n --> OT1/lmss/b/n on input line 218.
 \symnumbers=\mathgroup6
 \sympureletters=\mathgroup7
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `normal'
-(Font)                  OT1/lmss/m/n --> T1/lmr/m/n on input line 217.
-LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 217.
+(Font)                  OT1/lmss/m/n --> T1/lmr/m/n on input line 218.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 218.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/lmr/bx/n --> T1/lmss/b/n on input line 217.
+(Font)                  OT1/lmr/bx/n --> T1/lmss/b/n on input line 218.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/lmr/bx/n --> T1/lmss/b/n on input line 217.
-LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 217.
+(Font)                  OT1/lmr/bx/n --> T1/lmss/b/n on input line 218.
+LaTeX Font Info:    Redeclaring math alphabet \mathsf on input line 218.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/lmss/m/n --> T1/lmss/m/n on input line 217.
+(Font)                  OT1/lmss/m/n --> T1/lmss/m/n on input line 218.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/lmss/bx/n --> T1/lmss/m/n on input line 217.
-LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 217.
+(Font)                  OT1/lmss/bx/n --> T1/lmss/m/n on input line 218.
+LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 218.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/lmr/m/it --> T1/lmss/m/it on input line 217.
+(Font)                  OT1/lmr/m/it --> T1/lmss/m/it on input line 218.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/lmr/bx/it --> T1/lmss/m/it on input line 217.
-LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 217.
+(Font)                  OT1/lmr/bx/it --> T1/lmss/m/it on input line 218.
+LaTeX Font Info:    Redeclaring math alphabet \mathtt on input line 218.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/lmtt/m/n --> T1/lmtt/m/n on input line 217.
+(Font)                  OT1/lmtt/m/n --> T1/lmtt/m/n on input line 218.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/lmtt/m/n --> T1/lmtt/m/n on input line 217.
+(Font)                  OT1/lmtt/m/n --> T1/lmtt/m/n on input line 218.
 LaTeX Font Info:    Overwriting symbol font `numbers' in version `bold'
-(Font)                  T1/lmss/m/n --> T1/lmss/b/n on input line 217.
+(Font)                  T1/lmss/m/n --> T1/lmss/b/n on input line 218.
 LaTeX Font Info:    Overwriting symbol font `pureletters' in version `bold'
-(Font)                  T1/lmss/m/it --> T1/lmss/b/it on input line 217.
+(Font)                  T1/lmss/m/it --> T1/lmss/b/it on input line 218.
 LaTeX Font Info:    Overwriting math alphabet `\mathrm' in version `bold'
-(Font)                  OT1/lmss/b/n --> T1/lmr/b/n on input line 217.
+(Font)                  OT1/lmss/b/n --> T1/lmr/b/n on input line 218.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  T1/lmss/b/n --> T1/lmss/b/n on input line 217.
+(Font)                  T1/lmss/b/n --> T1/lmss/b/n on input line 218.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  T1/lmss/m/n --> T1/lmss/b/n on input line 217.
+(Font)                  T1/lmss/m/n --> T1/lmss/b/n on input line 218.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  T1/lmss/m/it --> T1/lmss/b/it on input line 217.
+(Font)                  T1/lmss/m/it --> T1/lmss/b/it on input line 218.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  T1/lmtt/m/n --> T1/lmtt/b/n on input line 217.
+(Font)                  T1/lmtt/m/n --> T1/lmtt/b/n on input line 218.
 
 (/usr/share/texlive/texmf-dist/tex/latex/translator/translator-basic-dictionary
 -English.dict
@@ -1640,13 +1706,13 @@ Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'document.bbl' found.
 
 (./document.bbl)
-Package biblatex Info: Reference section=0 on input line 217.
-Package biblatex Info: Reference segment=0 on input line 217.
+Package biblatex Info: Reference section=0 on input line 218.
+Package biblatex Info: Reference segment=0 on input line 218.
 
 Package pgfplots notification 'compat/show suggested version=true': document ha
 s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
 
-\c@lstlisting=\count535
+\c@lstlisting=\count553
 (/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty
 Package: inputenc 2024/02/08 v1.3d Input encoding file
 \inpenc@prehook=\toks59
@@ -1743,204 +1809,482 @@ c/dvips/lm/lm-ec.enc}
 {/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share/texmf/fonts/enc/dvip
 s/lm/lm-mathsy.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathit.enc} <./image
 s/iitk_logo_w.png> <./images/garuda/wang2010_vivaldi_geom.png (PNG copy)>]
-<example-image.pdf, id=180, 321.2pt x 240.9pt>
-File: example-image.pdf Graphic file (type pdf)
-<use example-image.pdf>
-Package pdftex.def Info: example-image.pdf  used on input line 177.
-(pdftex.def)             Requested size: 88.58267pt x 66.437pt.
+<./images/garuda/animation/efield-000.png, id=183, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-000.png Graphic file (type png)
+<use ./images/garuda/animation/efield-000.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-000.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-000.png> <a0,fr0>
+<./images/garuda/animation/efield-001.png, id=187, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-001.png Graphic file (type png)
+<use ./images/garuda/animation/efield-001.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-001.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-001.png> <a0,fr1>
+<./images/garuda/animation/efield-002.png, id=191, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-002.png Graphic file (type png)
+<use ./images/garuda/animation/efield-002.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-002.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-002.png> <a0,fr2>
+<./images/garuda/animation/efield-003.png, id=195, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-003.png Graphic file (type png)
+<use ./images/garuda/animation/efield-003.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-003.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-003.png> <a0,fr3>
+<./images/garuda/animation/efield-004.png, id=199, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-004.png Graphic file (type png)
+<use ./images/garuda/animation/efield-004.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-004.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-004.png> <a0,fr4>
+<./images/garuda/animation/efield-005.png, id=203, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-005.png Graphic file (type png)
+<use ./images/garuda/animation/efield-005.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-005.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-005.png> <a0,fr5>
+<./images/garuda/animation/efield-006.png, id=207, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-006.png Graphic file (type png)
+<use ./images/garuda/animation/efield-006.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-006.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-006.png> <a0,fr6>
+<./images/garuda/animation/efield-007.png, id=211, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-007.png Graphic file (type png)
+<use ./images/garuda/animation/efield-007.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-007.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-007.png> <a0,fr7>
+<./images/garuda/animation/efield-008.png, id=215, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-008.png Graphic file (type png)
+<use ./images/garuda/animation/efield-008.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-008.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-008.png> <a0,fr8>
+<./images/garuda/animation/efield-009.png, id=219, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-009.png Graphic file (type png)
+<use ./images/garuda/animation/efield-009.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-009.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-009.png> <a0,fr9>
+<./images/garuda/animation/efield-010.png, id=223, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-010.png Graphic file (type png)
+<use ./images/garuda/animation/efield-010.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-010.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-010.png> <a0,fr10>
+<./images/garuda/animation/efield-011.png, id=227, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-011.png Graphic file (type png)
+<use ./images/garuda/animation/efield-011.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-011.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-011.png> <a0,fr11>
+<./images/garuda/animation/efield-012.png, id=231, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-012.png Graphic file (type png)
+<use ./images/garuda/animation/efield-012.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-012.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-012.png> <a0,fr12>
+<./images/garuda/animation/efield-013.png, id=235, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-013.png Graphic file (type png)
+<use ./images/garuda/animation/efield-013.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-013.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-013.png> <a0,fr13>
+<./images/garuda/animation/efield-014.png, id=239, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-014.png Graphic file (type png)
+<use ./images/garuda/animation/efield-014.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-014.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-014.png> <a0,fr14>
+<./images/garuda/animation/efield-015.png, id=243, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-015.png Graphic file (type png)
+<use ./images/garuda/animation/efield-015.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-015.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-015.png> <a0,fr15>
+<./images/garuda/animation/efield-016.png, id=247, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-016.png Graphic file (type png)
+<use ./images/garuda/animation/efield-016.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-016.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-016.png> <a0,fr16>
+<./images/garuda/animation/efield-017.png, id=251, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-017.png Graphic file (type png)
+<use ./images/garuda/animation/efield-017.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-017.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-017.png> <a0,fr17>
+<./images/garuda/animation/efield-018.png, id=255, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-018.png Graphic file (type png)
+<use ./images/garuda/animation/efield-018.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-018.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-018.png> <a0,fr18>
+<./images/garuda/animation/efield-019.png, id=259, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-019.png Graphic file (type png)
+<use ./images/garuda/animation/efield-019.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-019.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-019.png> <a0,fr19>
+<./images/garuda/animation/efield-020.png, id=263, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-020.png Graphic file (type png)
+<use ./images/garuda/animation/efield-020.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-020.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-020.png> <a0,fr20>
+<./images/garuda/animation/efield-021.png, id=267, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-021.png Graphic file (type png)
+<use ./images/garuda/animation/efield-021.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-021.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-021.png> <a0,fr21>
+<./images/garuda/animation/efield-022.png, id=271, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-022.png Graphic file (type png)
+<use ./images/garuda/animation/efield-022.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-022.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-022.png> <a0,fr22>
+<./images/garuda/animation/efield-023.png, id=275, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-023.png Graphic file (type png)
+<use ./images/garuda/animation/efield-023.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-023.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-023.png> <a0,fr23>
+<./images/garuda/animation/efield-024.png, id=279, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-024.png Graphic file (type png)
+<use ./images/garuda/animation/efield-024.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-024.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-024.png> <a0,fr24>
+<./images/garuda/animation/efield-025.png, id=283, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-025.png Graphic file (type png)
+<use ./images/garuda/animation/efield-025.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-025.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-025.png> <a0,fr25>
+<./images/garuda/animation/efield-026.png, id=287, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-026.png Graphic file (type png)
+<use ./images/garuda/animation/efield-026.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-026.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-026.png> <a0,fr26>
+<./images/garuda/animation/efield-027.png, id=291, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-027.png Graphic file (type png)
+<use ./images/garuda/animation/efield-027.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-027.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-027.png> <a0,fr27>
+<./images/garuda/animation/efield-028.png, id=295, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-028.png Graphic file (type png)
+<use ./images/garuda/animation/efield-028.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-028.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-028.png> <a0,fr28>
+<./images/garuda/animation/efield-029.png, id=299, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-029.png Graphic file (type png)
+<use ./images/garuda/animation/efield-029.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-029.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-029.png> <a0,fr29>
+<./images/garuda/animation/efield-030.png, id=303, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-030.png Graphic file (type png)
+<use ./images/garuda/animation/efield-030.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-030.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-030.png> <a0,fr30>
+<./images/garuda/animation/efield-031.png, id=307, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-031.png Graphic file (type png)
+<use ./images/garuda/animation/efield-031.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-031.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-031.png> <a0,fr31>
+<./images/garuda/animation/efield-032.png, id=311, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-032.png Graphic file (type png)
+<use ./images/garuda/animation/efield-032.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-032.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-032.png> <a0,fr32>
+<./images/garuda/animation/efield-033.png, id=315, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-033.png Graphic file (type png)
+<use ./images/garuda/animation/efield-033.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-033.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-033.png> <a0,fr33>
+<./images/garuda/animation/efield-034.png, id=319, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-034.png Graphic file (type png)
+<use ./images/garuda/animation/efield-034.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-034.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-034.png> <a0,fr34>
+<./images/garuda/animation/efield-035.png, id=323, 1256.695pt x 570.13pt>
+File: ./images/garuda/animation/efield-035.png Graphic file (type png)
+<use ./images/garuda/animation/efield-035.png>
+Package pdftex.def Info: ./images/garuda/animation/efield-035.png  used on inpu
+t line 178.
+(pdftex.def)             Requested size: 1256.69194pt x 570.12862pt.
+ <./images/garuda/animation/efield-035.png> <a0,fr35>
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <9> on input line 177.
+(Font)              <9> on input line 178.
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <9> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 177.
-File: example-image.pdf Graphic file (type pdf)
-<use example-image.pdf>
-Package pdftex.def Info: example-image.pdf  used on input line 177.
-(pdftex.def)             Requested size: 88.58267pt x 66.437pt.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 178.
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 177.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 178.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
+ [2
 
-Overfull \vbox (26.93468pt too high) detected at line 177
- []
-
-[2
-
- </usr/share/texlive/texmf-dist/tex/latex/mwe/example-image.pdf>]
+] <a1,fr0> <a1,fr1> <a1,fr2> <a1,fr3> <a1,fr4> <a1,fr5>
+<a1,fr6> <a1,fr7> <a1,fr8> <a1,fr9> <a1,fr10> <a1,fr11> <a1,fr12> <a1,fr13>
+<a1,fr14> <a1,fr15> <a1,fr16> <a1,fr17> <a1,fr18> <a1,fr19> <a1,fr20>
+<a1,fr21> <a1,fr22> <a1,fr23> <a1,fr24> <a1,fr25> <a1,fr26> <a1,fr27>
+<a1,fr28> <a1,fr29> <a1,fr30> <a1,fr31> <a1,fr32> <a1,fr33> <a1,fr34>
+<a1,fr35>
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 213.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 178.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
  [3
 
 ]
-<./images/garuda/exp.png, id=286, 602.25pt x 376.40625pt>
+<./images/garuda/exp.png, id=528, 602.25pt x 376.40625pt>
 File: ./images/garuda/exp.png Graphic file (type png)
 <use ./images/garuda/exp.png>
-Package pdftex.def Info: ./images/garuda/exp.png  used on input line 307.
+Package pdftex.def Info: ./images/garuda/exp.png  used on input line 272.
 (pdftex.def)             Requested size: 77.82657pt x 48.6416pt.
-<./images/garuda/elip.png, id=287, 602.25pt x 376.40625pt>
+<./images/garuda/elip.png, id=529, 602.25pt x 376.40625pt>
 File: ./images/garuda/elip.png Graphic file (type png)
 <use ./images/garuda/elip.png>
-Package pdftex.def Info: ./images/garuda/elip.png  used on input line 307.
+Package pdftex.def Info: ./images/garuda/elip.png  used on input line 272.
 (pdftex.def)             Requested size: 77.82657pt x 48.6416pt.
-<./images/garuda/hybrid.png, id=288, 602.25pt x 376.40625pt>
+<./images/garuda/hybrid.png, id=530, 602.25pt x 376.40625pt>
 File: ./images/garuda/hybrid.png Graphic file (type png)
 <use ./images/garuda/hybrid.png>
-Package pdftex.def Info: ./images/garuda/hybrid.png  used on input line 307.
+Package pdftex.def Info: ./images/garuda/hybrid.png  used on input line 272.
 (pdftex.def)             Requested size: 77.82657pt x 48.6416pt.
-<./images/garuda/fd.png, id=289, 602.25pt x 376.40625pt>
+<./images/garuda/fd.png, id=531, 602.25pt x 376.40625pt>
 File: ./images/garuda/fd.png Graphic file (type png)
 <use ./images/garuda/fd.png>
-Package pdftex.def Info: ./images/garuda/fd.png  used on input line 307.
+Package pdftex.def Info: ./images/garuda/fd.png  used on input line 272.
 (pdftex.def)             Requested size: 77.82657pt x 48.6416pt.
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 307.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 272.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
-
-[4
+ [4
 
 {/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc} <./images/garuda/exp.png> <
 ./images/garuda/elip.png> <./images/garuda/hybrid.png> <./images/garuda/fd.png>
 ]
-<./images/garuda/garuda_vivaldi_geom.png, id=346, 745.78625pt x 882.29625pt>
+<./images/garuda/garuda_vivaldi_geom.png, id=589, 745.78625pt x 882.29625pt>
 File: ./images/garuda/garuda_vivaldi_geom.png Graphic file (type png)
 <use ./images/garuda/garuda_vivaldi_geom.png>
 Package pdftex.def Info: ./images/garuda/garuda_vivaldi_geom.png  used on input
- line 344.
+ line 300.
 (pdftex.def)             Requested size: 139.49318pt x 165.02606pt.
 
-Overfull \hbox (21.20921pt too wide) in paragraph at lines 344--344
+Overfull \hbox (21.20921pt too wide) in paragraph at lines 300--300
  [][] 
  []
 
-LaTeX Font Info:    Calculating math sizes for size <6.7> on input line 344.
+LaTeX Font Info:    Calculating math sizes for size <6.7> on input line 300.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6.7> on input line 344.
+(Font)              <6.7> on input line 300.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <4.68997> on input line 344.
+(Font)              <4.68997> on input line 300.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <3.34999> on input line 344.
+(Font)              <3.34999> on input line 300.
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <6.7> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 344.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 300.
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <4.68997> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 344.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 300.
 LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <3.34999> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 344.
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 300.
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 344.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 300.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
 [5
 
  <./images/garuda/garuda_vivaldi_geom.png (PNG copy)>]
-Overfull \hbox (29.89835pt too wide) in paragraph at lines 369--369
+File: ./images/garuda/garuda_vivaldi_geom.png Graphic file (type png)
+<use ./images/garuda/garuda_vivaldi_geom.png>
+Package pdftex.def Info: ./images/garuda/garuda_vivaldi_geom.png  used on input
+ line 327.
+(pdftex.def)             Requested size: 134.67953pt x 159.3356pt.
+
+Overfull \hbox (16.39557pt too wide) in paragraph at lines 327--327
+ [][] 
+ []
+
+<./images/garuda/parameters.png, id=640, 348.55219pt x 309.40594pt>
+File: ./images/garuda/parameters.png Graphic file (type png)
+<use ./images/garuda/parameters.png>
+Package pdftex.def Info: ./images/garuda/parameters.png  used on input line 327
+.
+(pdftex.def)             Requested size: 179.49838pt x 159.3356pt.
+<./images/garuda/flowchart.png, id=641, 1156.32pt x 682.80093pt>
+File: ./images/garuda/flowchart.png Graphic file (type png)
+<use ./images/garuda/flowchart.png>
+Package pdftex.def Info: ./images/garuda/flowchart.png  used on input line 327.
+
+(pdftex.def)             Requested size: 269.82968pt x 159.3356pt.
+
+Overfull \hbox (16.11205pt too wide) in paragraph at lines 327--327
+ [][] 
+ []
+
+File: ./images/iitk_logo_w.png Graphic file (type png)
+<use ./images/iitk_logo_w.png>
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 327.
+(pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
+[6
+
+ <./images/garuda/parameters.png>]
+File: ./images/garuda/garuda_vivaldi_geom.png Graphic file (type png)
+<use ./images/garuda/garuda_vivaldi_geom.png>
+Package pdftex.def Info: ./images/garuda/garuda_vivaldi_geom.png  used on input
+ line 327.
+(pdftex.def)             Requested size: 134.67953pt x 159.3356pt.
+
+Overfull \hbox (16.39557pt too wide) in paragraph at lines 327--327
+ [][] 
+ []
+
+File: ./images/garuda/parameters.png Graphic file (type png)
+<use ./images/garuda/parameters.png>
+Package pdftex.def Info: ./images/garuda/parameters.png  used on input line 327
+.
+(pdftex.def)             Requested size: 179.49838pt x 159.3356pt.
+File: ./images/garuda/flowchart.png Graphic file (type png)
+<use ./images/garuda/flowchart.png>
+Package pdftex.def Info: ./images/garuda/flowchart.png  used on input line 327.
+
+(pdftex.def)             Requested size: 269.82968pt x 159.3356pt.
+
+Overfull \hbox (16.11205pt too wide) in paragraph at lines 327--327
+ [][] 
+ []
+
+File: ./images/iitk_logo_w.png Graphic file (type png)
+<use ./images/iitk_logo_w.png>
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 327.
+(pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
+[7
+
+ <./images/garuda/flowchart.png>]
+Overfull \hbox (29.89835pt too wide) in paragraph at lines 351--351
  [] 
  []
 
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 369.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 351.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
-[6
-
-]
-File: ./images/iitk_logo_w.png Graphic file (type png)
-<use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 387.
-(pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
- [7
-
-]
-File: ./images/iitk_logo_w.png Graphic file (type png)
-<use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 408.
-(pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
-
-Overfull \vbox (0.13834pt too high) detected at line 408
- []
-
 [8
 
 ]
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 430.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 369.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
  [9
 
 ]
-LaTeX Font Info:    Calculating math sizes for size <5.2> on input line 449.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5.2> on input line 449.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <3.63997> on input line 449.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <2.59999> on input line 449.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <5.2> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 449.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <3.63997> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 449.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <2.59999> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 449.
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 449.
-(pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
- [10
-
-]
-LaTeX Font Info:    Calculating math sizes for size <5.8> on input line 478.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5.8> on input line 478.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <4.05998> on input line 478.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <2.9> on input line 478.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <5.8> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 478.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <4.05998> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 478.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <2.9> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 478.
-File: ./images/iitk_logo_w.png Graphic file (type png)
-<use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 478.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 390.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
 
-Overfull \vbox (17.80632pt too high) detected at line 478
+Overfull \vbox (0.13834pt too high) detected at line 390
  []
 
-[11
+[10
 
 ]
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 497.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 412.
+(pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
+ [11
+
+]
+LaTeX Font Info:    Calculating math sizes for size <5.2> on input line 431.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5.2> on input line 431.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <3.63997> on input line 431.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <2.59999> on input line 431.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <5.2> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 431.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <3.63997> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 431.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <2.59999> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 431.
+File: ./images/iitk_logo_w.png Graphic file (type png)
+<use ./images/iitk_logo_w.png>
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 431.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
  [12
 
 ]
-LaTeX Font Info:    Calculating math sizes for size <6.3> on input line 524.
+LaTeX Font Info:    Calculating math sizes for size <5.8> on input line 460.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6.3> on input line 524.
+(Font)              <5.8> on input line 460.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <4.40997> on input line 524.
+(Font)              <4.05998> on input line 460.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <3.15> on input line 524.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <6.3> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 524.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <4.40997> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 524.
-LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <3.15> not available
-(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 524.
+(Font)              <2.9> on input line 460.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <5.8> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 460.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <4.05998> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 460.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <2.9> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 460.
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 524.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 460.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
 
-Overfull \vbox (21.54941pt too high) detected at line 524
+Overfull \vbox (17.80632pt too high) detected at line 460
  []
 
 [13
@@ -1948,48 +2292,79 @@ Overfull \vbox (21.54941pt too high) detected at line 524
 ]
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 541.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 479.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
  [14
 
 ]
-Overfull \hbox (25.22513pt too wide) in paragraph at lines 567--567
-[][] 
- []
-
+LaTeX Font Info:    Calculating math sizes for size <6.3> on input line 506.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <6.3> on input line 506.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <4.40997> on input line 506.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <3.15> on input line 506.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <6.3> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 506.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <4.40997> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 506.
+LaTeX Font Info:    Font shape `T1/lmss/m/it' in size <3.15> not available
+(Font)              Font shape `T1/lmss/m/sl' tried instead on input line 506.
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 567.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 506.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
+
+Overfull \vbox (21.54941pt too high) detected at line 506
+ []
+
 [15
 
 ]
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 583.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 523.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
  [16
 
 ]
+Overfull \hbox (25.22513pt too wide) in paragraph at lines 549--549
+[][] 
+ []
+
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 624.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 549.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
- [17
+[17
 
 ]
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 635.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 565.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
  [18
+
+]
+File: ./images/iitk_logo_w.png Graphic file (type png)
+<use ./images/iitk_logo_w.png>
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 606.
+(pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
+ [19
+
+]
+File: ./images/iitk_logo_w.png Graphic file (type png)
+<use ./images/iitk_logo_w.png>
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 617.
+(pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
+ [20
 
 ])
 File: ./images/iitk_logo_w.png Graphic file (type png)
 <use ./images/iitk_logo_w.png>
-Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 237.
+Package pdftex.def Info: ./images/iitk_logo_w.png  used on input line 238.
 (pdftex.def)             Requested size: 19.19864pt x 19.19994pt.
- [19
+ [21
 
 
 
@@ -2024,13 +2399,13 @@ Package logreq Info: Writing requests to 'document.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 70554 strings out of 467533
- 1784346 string characters out of 5422138
- 2999752 words of memory out of 5000000
- 98480 multiletter control sequences out of 15000+600000
- 900081 words of font info for 209 fonts, out of 8000000 for 9000
+ 72450 strings out of 467533
+ 1834631 string characters out of 5422138
+ 3043308 words of memory out of 5000000
+ 100339 multiletter control sequences out of 15000+600000
+ 897313 words of font info for 208 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 128i,19n,123p,729b,1242s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 128i,19n,123p,729b,1320s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/type1/public/lm/lmex10.pfb></usr/share/texmf/fonts/ty
 pe1/public/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi5.pfb></us
 r/share/texmf/fonts/type1/public/lm/lmmi7.pfb></usr/share/texmf/fonts/type1/pub
@@ -2039,19 +2414,18 @@ texmf/fonts/type1/public/lm/lmr10.pfb></usr/share/texmf/fonts/type1/public/lm/l
 mr5.pfb></usr/share/texmf/fonts/type1/public/lm/lmr6.pfb></usr/share/texmf/font
 s/type1/public/lm/lmr7.pfb></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></u
 sr/share/texmf/fonts/type1/public/lm/lmss10.pfb></usr/share/texmf/fonts/type1/p
-ublic/lm/lmss12.pfb></usr/share/texmf/fonts/type1/public/lm/lmss17.pfb></usr/sh
-are/texmf/fonts/type1/public/lm/lmss8.pfb></usr/share/texmf/fonts/type1/public/
-lm/lmss9.pfb></usr/share/texmf/fonts/type1/public/lm/lmssbx10.pfb></usr/share/t
-exmf/fonts/type1/public/lm/lmsso10.pfb></usr/share/texmf/fonts/type1/public/lm/
-lmsso8.pfb></usr/share/texmf/fonts/type1/public/lm/lmsso9.pfb></usr/share/texmf
-/fonts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy5
-.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy6.pfb></usr/share/texmf/fonts/
-type1/public/lm/lmsy7.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy8.pfb></u
-sr/share/texmf/fonts/type1/public/lm/lmsy9.pfb>
-Output written on document.pdf (19 pages, 672208 bytes).
+ublic/lm/lmss12.pfb></usr/share/texmf/fonts/type1/public/lm/lmss8.pfb></usr/sha
+re/texmf/fonts/type1/public/lm/lmss9.pfb></usr/share/texmf/fonts/type1/public/l
+m/lmssbx10.pfb></usr/share/texmf/fonts/type1/public/lm/lmsso10.pfb></usr/share/
+texmf/fonts/type1/public/lm/lmsso8.pfb></usr/share/texmf/fonts/type1/public/lm/
+lmsso9.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy10.pfb></usr/share/texmf
+/fonts/type1/public/lm/lmsy5.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy6.
+pfb></usr/share/texmf/fonts/type1/public/lm/lmsy7.pfb></usr/share/texmf/fonts/t
+ype1/public/lm/lmsy8.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy9.pfb>
+Output written on document.pdf (21 pages, 5658805 bytes).
 PDF statistics:
- 1158 PDF objects out of 1200 (max. 8388607)
- 612 compressed objects within 7 object streams
- 41 named destinations out of 1000 (max. 500000)
- 249 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1495 PDF objects out of 1728 (max. 8388607)
+ 768 compressed objects within 8 object streams
+ 45 named destinations out of 1000 (max. 500000)
+ 726 words of extra memory for PDF output out of 10000 (max. 10000000)
 
